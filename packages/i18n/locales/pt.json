@@ -681,5 +681,9 @@
  "lp.g.pet": "Pet",
  "lp.g.band": "Band",
  "lp.g.chi,elixir": "Chi & Elixirs",
- "pk.nome.comunidade-2026-12": "Prints da comunidade (dez/2026)"
+ "pk.nome.comunidade-2026-12": "Prints da comunidade (dez/2026)",
+ "bag.agrupar": "Agrupar por",
+ "bag.porTipo": "Tipo",
+ "bag.porModelo": "Modelo",
+ "bag.ordemForca": "Mais forte à esquerda (dano que o item acrescenta)"
 }

@@ -58,7 +58,7 @@ console.log("\n[5] Motor portado (ES module) × motor original da v4 (src/v3/cat
   const bO = (() => { let b = MotO.sanearBuild(CatO.migrarBuild(JSON.parse(JSON.stringify(bL)))).build; return b; })();
   ok(JSON.stringify(MotO.calcular(bO, catO, base)) === JSON.stringify(rN), "Motor3.calcular original = portado");
   // O site pode ganhar funções novas (ex.: limparBuild); nada da API da v4 pode sumir.
-  const NOVAS_SITE = ["limparBuild", "temParaLimpar", "LIMPAR_SLOTS", "LIMPAR_GRUPOS"];
+  const NOVAS_SITE = ["limparBuild", "temParaLimpar", "LIMPAR_SLOTS", "LIMPAR_GRUPOS", "forcaItem", "FORCA_TOPO"];
   const mot = Object.keys(Motor3).filter(k => !NOVAS_SITE.includes(k)).sort();
   ok(JSON.stringify(Object.keys(MotO).sort()) === JSON.stringify(mot) && JSON.stringify(Object.keys(CatO).sort()) === JSON.stringify(Object.keys(Catalogo).sort()), "mesma API pública da v4 (Motor3 e Catalogo; o site só acrescenta)");
 }

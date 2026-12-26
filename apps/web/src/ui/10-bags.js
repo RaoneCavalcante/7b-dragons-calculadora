@@ -18,12 +18,12 @@ const casaBusca = it => !busca || semAcento(it.nome + " " + (cat.set(it.set)?.no
 // Grupos de cada bag: [{k, nome, itens, set?}]
 function gruposDaBag(id) {
   const porSet = gs => gs.map(g => ({ k:g.set ? g.set.id : "_", nome:g.set ? nomeD(g.set.nome) : t("bag.semConjunto"), itens:g.itens, set:g.set }));
-  if (id === "roupa") return Catalogo.ORDEM_ROUPAS.map(t => ({ k:t, nome:t, itens:cat.porTipo(t) }));
-  if (id === "arma") { const o = cat.armasPorSubtipo(); return Object.keys(o).filter(k => o[k].length).map(k => ({ k, nome:k === "Outro" ? t("dados.outro") : k, itens:o[k] })); }
-  if (id === "belonging") return porSet(cat.relicsBelonging());
-  if (id === "relic") return porSet(cat.relicsDemais());
-  if (id === "deco") return porSet(cat.agrupadoPorSet({ tipo:"Deco" }));
-  if (id === "bag12" || id === "bag34") return porSet(cat.bagsPorPar()[id.slice(3)]);
+  if (id === "roupa") return Catalogo.ORDEM_ROUPAS.map(t => ({ k:t, nome:t, itens:ordenarForca(cat.porTipo(t)) }));
+  if (id === "arma") return gruposArmas();
+  if (id === "belonging") return ordenarGruposForca(porSet(cat.relicsBelonging()));
+  if (id === "relic") return ordenarGruposForca(porSet(cat.relicsDemais()));
+  if (id === "deco") return ordenarGruposForca(porSet(cat.agrupadoPorSet({ tipo:"Deco" })));
+  if (id === "bag12" || id === "bag34") return ordenarGruposForca(porSet(cat.bagsPorPar()[id.slice(3)]));
   if (id === "orn") return ["arma", "roupa", "ambos"].map(a => ({ k:a, nome:ALVO_ORN[a], itens:cat.ornamentos.filter(o => o.alvo === a), orn:true }));
   return [];
 }
@@ -87,7 +87,7 @@ function renderBau() {
       <div class="bagb">
         <label class="busca bs"><span aria-hidden="true">⌕</span><input id="busca" type="search" placeholder="${t("bag.buscar")}" value="${esc(busca)}" aria-label="${t("bag.buscarAria")}"></label>
         ${sel || filtro ? `<p class="para">${[sel ? (abaDoSlot(sel) === aba.id || aba.id === "orn" ? t("bag.escolhendo", { slot:esc(NOME_SLOT[sel]) }) : t("bag.naoVao", { slot:esc(NOME_SLOT[sel]), bag:esc(aba.nome) })) : "", filtro ? t("bag.mostrandoSo", { nome:esc(gs[0]?.nome || filtro) }) : ""].filter(Boolean).join(" · ")} <button class="lnk" data-act="limpasel">${t("bag.verTudo")}</button></p>` : ""}
-        ${aba.id === "orn" ? topoOrn() : ""}${corpo}
+        ${aba.id === "arma" ? seletorModoArmas() : ""}${aba.id === "orn" ? topoOrn() : ""}${corpo}
       </div>
       <div class="bagf"><small>${t(aba.id === "orn" ? "bag.nOrn" : "bag.nItens", { n:nItens })}</small><button class="cap sm" data-act="print">${t("bag.print")}</button><button class="lnk" data-act="${aba.id === "orn" ? "novoorn" : "novo"}">${t(aba.id === "orn" ? "orn.cadastrar" : "bag.cadItem")}</button><button class="lnk" data-act="pacotes">${t("bag.pacotes")}</button></div>
     </div>`;

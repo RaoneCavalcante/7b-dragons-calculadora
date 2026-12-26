@@ -533,6 +533,25 @@ const Motor3 = (() => {
   // De onde vem uma chave de efeito (ex.: "Crit").
   const contribuicoes = (resultado, chave) => resultado.fontes.filter(f => f.ef[chave]).map(f => ({ origem:f.origem, slot:f.slot, valor:f.ef[chave] }));
 
+  // ---------- Força do item (só para ordenar o baú: mais forte à esquerda) ----------
+  // Cada atributo é dividido por um valor "topo de linha" de hoje (ex.: Life 30.000 = 1 ponto) e os pontos se somam.
+  // Armas: o dano base × (1 + Weapon Dmg) pesa mais (15.000 de golpe médio = 1 ponto). Sets: cada peça recebe a sua parte do bônus.
+  // Drop, Exp, Gold, criação e refino não contam (não deixam o personagem mais forte em combate).
+  const FORCA_TOPO = { Life:30000, Vital:30000, PCKDmg:30000, DmgFlat:60000, CKDmgFlat:60000, YYSB:15000, Res:20000, ResPct:20,
+    Attr:1000, AttrPct:30, Str:1000, Ess:1000, Wis:1000, Con:1000, Dex:1000, Crit:300, CritDmg:400, CritDef:400, WD:300, WDflat:30000,
+    YinDmg:20000, YangDmg:20000, SoulDmg:20000, BodyDmg:20000, PCKDef:30000, Def:30000, CKDef:30000, AbsHP:10, AbsVE:10,
+    AtkSpd:120, Cooldown:80, CastTime:80, CC:40, MoveSpd:100, LifePct:65, VitalPct:65, MinArtPct:200, Crash:66, PhysRefl:50, CKRefl:50,
+    PvpOffset:50, PvpDmgDown:80, MinWD:12500, MaxWD:12500, YinDmgPct:7, YangDmgPct:7, SoulDmgPct:7, BodyDmgPct:7, PhysDmgPct:35, CKDmgPct:35 };
+  const forcaEf = ef => Object.entries(ef || {}).reduce((a, [k, v]) => a + (FORCA_TOPO[k] && +v > 0 ? +v / FORCA_TOPO[k] : 0), 0);
+  function forcaItem(it, cat) {
+    if (!it) return 0;
+    let f = forcaEf(it.ef) + forcaEf(it.ef_arma) + forcaEf(it.ef_roupa);
+    if (it.tipo === "arma" && it.dano_max) f += ((+it.dano_min || +it.dano_max) + +it.dano_max) / 2 * (1 + (+it.ef?.WD || 0) / 100) / 15000;
+    const set = it.set && cat?.set ? cat.set(it.set) : null;
+    if (set) { const n = Math.max(1, cat.itens.filter(x => x.set === it.set).length); f += set.linhas.reduce((a, l) => a + forcaEf(l), 0) / n; }
+    return Math.round(f * 1000) / 1000;
+  }
+
   // ---------- Limpar partes da build (vassourinha) ----------
   // Cada grupo devolve os itens para a bag e zera o que depende deles (ornamentos, refino, scroll, tipo de refino, selado).
   // "tudo" volta ao personagem vazio, mas mantém o nível e o nome da build.
@@ -566,7 +585,7 @@ const Motor3 = (() => {
   // O que um grupo limparia agora (para desligar o botão quando não há nada).
   function temParaLimpar(build, grupo) { try { return JSON.stringify(limparBuild(build, grupo)) !== JSON.stringify(sanearBuild(build).build); } catch { return false; } }
 
-  return { SEM_SELADO, temSelado, REF_MAX_ARMA, REF_MAX_ROUPA, SCROLL_MAX, refMax, SELADO_CONHECIDO, SELADO, SELADO_LISTA, SELADO_GRAUS, SELADO_MAX, COMBATE_CHAVES, seladoMax, sanearSelado, chiTotalNivel, ELIXIR_MAX, ELIXIR_MIN, PREMIUM_MAX, NIVEL_MAX, CHI_MIN, CHI_MAX, COMRADE_MAX, REF_ARMA_DANO, lerNumero, lerInt, sanearBuild, limparBuild, temParaLimpar, LIMPAR_SLOTS, LIMPAR_GRUPOS, TELAC_CHAVES, TELAC_MAX, sanearTelaC, fotoDe, baseComTelaC, distribuirTotal, TOTAL_MIN, TOTAL_MAX,
+  return { SEM_SELADO, temSelado, REF_MAX_ARMA, REF_MAX_ROUPA, SCROLL_MAX, refMax, SELADO_CONHECIDO, SELADO, SELADO_LISTA, SELADO_GRAUS, SELADO_MAX, COMBATE_CHAVES, seladoMax, sanearSelado, chiTotalNivel, ELIXIR_MAX, ELIXIR_MIN, PREMIUM_MAX, NIVEL_MAX, CHI_MIN, CHI_MAX, COMRADE_MAX, REF_ARMA_DANO, lerNumero, lerInt, sanearBuild, limparBuild, temParaLimpar, forcaItem, FORCA_TOPO, LIMPAR_SLOTS, LIMPAR_GRUPOS, TELAC_CHAVES, TELAC_MAX, sanearTelaC, fotoDe, baseComTelaC, distribuirTotal, TOTAL_MIN, TOTAL_MAX,
     ATRIBUTOS, RES, LIMITES, REFINAVEIS, ORN_QTD, EFEITOS, CONV, CONV_N0, convPara, efOrn, linhasAtivas, valorTabela,
     coletar, calcular, calibrar, calibrarCatalogo, estadoRefino, normalizarBuild, equipar, slotsDoItem, escolherSlot, proximoVazio, moverSlot, definirRefino, diferenca, simularTroca, contribuicoes };
 })();

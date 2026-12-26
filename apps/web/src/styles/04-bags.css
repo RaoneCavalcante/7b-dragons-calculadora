@@ -78,3 +78,9 @@
 #tip .tb{display:none;gap:6px;flex-wrap:wrap;margin-top:10px}#tip.fixo .tb{display:flex}
 #tip .tdica{display:none;margin:6px 0 0;font-size:11px;color:#6f737c}#tip.fixo .tdica{display:block}
 #tip.sheet{left:10px!important;right:10px;top:auto!important;bottom:84px;width:auto;max-height:58vh}
+/* Agrupar armas por tipo ou por modelo (série) */
+.ordw{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:2px 0 10px}
+.ordw>span{font-size:12.5px;font-weight:700;color:var(--gold)}
+.ordw .cap.sm.on{background:var(--ac);border-color:var(--ac);color:#fff}
+.ordw small{flex:1 1 220px;min-width:0;font-size:12px;opacity:.75}
+@media (max-width:760px){.ordw .cap.sm{min-height:44px}}
