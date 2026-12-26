@@ -23,6 +23,10 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
       - name: Build
         env:
           CALC9D_SUPABASE_URL: ${{ vars.CALC9D_SUPABASE_URL || 'https://ivjzpdlfnpzqydbomhew.supabase.co' }}
