@@ -26,6 +26,10 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
       - name: Escopo do PR (bot só toca packages/data e services/pipeline/revisoes) + miniaturas
         env:
           HEAD_REF: ${{ github.head_ref }}
