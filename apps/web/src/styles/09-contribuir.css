@@ -83,3 +83,4 @@
 @media (max-width:760px){#avisoApp{bottom:calc(80px + env(safe-area-inset-bottom,0px));border-radius:20px;padding:8px 8px 8px 14px;width:calc(100vw - 24px)}#avisoApp .x.sm{width:44px;height:44px}#avisoApp .cap{min-height:44px}}
 .ctst.st-aprovado{color:var(--up);border-color:#2f5a3a;background:#0f1a13}
 .ctdifs li{display:block;overflow-wrap:anywhere}
+.ctmform select,.ctmform textarea,.ctmform input{min-height:44px}
