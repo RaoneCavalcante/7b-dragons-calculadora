@@ -38,7 +38,7 @@ function renderJanela(A, B) {
         <p>${t("win.nota")}</p></div>${blocoCombate(A, B)}</div>
       <div class="eq">
         <div class="eqg pane"><div class="grade">${GRADE.map(celula).join("")}</div>
-          <div class="sep"><span>Relics</span><span>${nRel}/16</span></div><div class="grade">${RELICS.map(celula).join("")}</div></div>
+          <div class="sep"><span>Relics</span><span class="sepd">${nRel}/16${vassBtn("relics", "mini")}</span></div><div class="grade">${RELICS.map(celula).join("")}</div></div>
         <div class="detm">${detalheHTML()}</div>
         <div class="basew">
           <div class="at pane" aria-label="${t("win.atrBase")}">${ATRIBUTOS.map(k => `<div class="ar"><span>${k}</span><b><span class="av">${fmt(B.verde[k])}<i>+${fmt(B.elix[k])}</i></span>${dC(A.tot[k], B.tot[k])}</b></div>`).join("")}</div>

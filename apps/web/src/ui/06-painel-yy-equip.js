@@ -23,7 +23,7 @@ function renderEquip(B, A) {
   if (at && at !== "eq") {
     const c = { ref:painelRef, orn:painelOrn, elx:() => painelElx(B), yy:() => painelYY(B, A) }[at]();
     const [, nome, dica] = PAINEIS.find(p => p[0] === at);
-    corpo = `<div class="stg ${novo ? "entra" : ""}" data-p="${at}"><div class="stgh"><b>${nome}</b><small>${esc(t(dica))}</small><button class="x sm" data-pn="${at}" aria-label="${t("pn.fechar", { nome })}">×</button></div><div class="stgb">${c.corpo}</div></div>`;
+    corpo = `<div class="stg ${novo ? "entra" : ""}" data-p="${at}"><div class="stgh"><b>${nome}</b><small>${esc(t(dica))}</small>${LP_PAINEL[at] ? vassBtn(LP_PAINEL[at], "sm") : ""}<button class="x sm" data-pn="${at}" aria-label="${t("pn.fechar", { nome })}">×</button></div><div class="stgb">${c.corpo}</div></div>`;
   } else if (!at) {
     corpo = `<div class="stg vazio0 ${novo ? "entra" : ""}"><i class="dia"></i><b>${t("pn.escolha")}</b><p>${t("pn.escolhaTxt")}</p><div class="row">${PAINEIS.map(([id, nome]) => `<button class="cap ghost sm" data-pn="${id}">${nome}</button>`).join("")}</div>${sets}</div>`;
   }

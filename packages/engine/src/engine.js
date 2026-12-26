@@ -533,7 +533,40 @@ const Motor3 = (() => {
   // De onde vem uma chave de efeito (ex.: "Crit").
   const contribuicoes = (resultado, chave) => resultado.fontes.filter(f => f.ef[chave]).map(f => ({ origem:f.origem, slot:f.slot, valor:f.ef[chave] }));
 
-  return { SEM_SELADO, temSelado, REF_MAX_ARMA, REF_MAX_ROUPA, SCROLL_MAX, refMax, SELADO_CONHECIDO, SELADO, SELADO_LISTA, SELADO_GRAUS, SELADO_MAX, COMBATE_CHAVES, seladoMax, sanearSelado, chiTotalNivel, ELIXIR_MAX, ELIXIR_MIN, PREMIUM_MAX, NIVEL_MAX, CHI_MIN, CHI_MAX, COMRADE_MAX, REF_ARMA_DANO, lerNumero, lerInt, sanearBuild, TELAC_CHAVES, TELAC_MAX, sanearTelaC, fotoDe, baseComTelaC, distribuirTotal, TOTAL_MIN, TOTAL_MAX,
+  // ---------- Limpar partes da build (vassourinha) ----------
+  // Cada grupo devolve os itens para a bag e zera o que depende deles (ornamentos, refino, scroll, tipo de refino, selado).
+  // "tudo" volta ao personagem vazio, mas mantém o nível e o nome da build.
+  const LIMPAR_SLOTS = {
+    armas:["arma", "arma2"], roupas:["Hat", "Jacket", "Pants", "Wristbands", "Boots"], deco:["Deco"],
+    belongings:["Belonging1", "Belonging2"], bags:["Bag1", "Bag2", "Bag3", "Bag4"],
+    relics:Array.from({ length:16 }, (_, i) => "R" + (i + 1)),
+  };
+  LIMPAR_SLOTS.itens = [].concat(...Object.values(LIMPAR_SLOTS));
+  const LIMPAR_GRUPOS = [...Object.keys(LIMPAR_SLOTS), "epithet", "orn", "ref", "chi", "elixir", "yysb", "pet", "band", "tudo"];
+  function limparBuild(build, grupo) {
+    const b = sanearBuild(build).build;
+    const tirar = lst => lst.forEach(s => { delete b.slots[s]; delete b.orn[s]; delete b.refino[s]; delete b.scroll[s]; if (b.refTipo) delete b.refTipo[s]; if (b.sealed) delete b.sealed[s]; });
+    const zeraChi = () => { for (const a of ATRIBUTOS) b.chi[a] = CHI_MIN; };
+    const zeraElixir = () => { for (const a of ATRIBUTOS) { b.elixir[a] = Array(10).fill(0); b.elixirP[a] = Array(10).fill(false); } };
+    if (LIMPAR_SLOTS[grupo]) tirar(LIMPAR_SLOTS[grupo]);
+    else if (grupo === "epithet") b.epithet = "";
+    else if (grupo === "orn") b.orn = {};
+    else if (grupo === "ref") { b.refino = {}; b.scroll = {}; delete b.refTipo; }
+    else if (grupo === "chi") zeraChi();
+    else if (grupo === "elixir") zeraElixir();
+    else if (grupo === "yysb") b.comrade = { ...b.comrade, Res:[0, 0, 0, 0] };
+    else if (grupo === "pet") b.guardian = { pet:"none", skills:[] };
+    else if (grupo === "band") b.band = {};
+    else if (grupo === "tudo") {
+      tirar(Object.keys(b.slots)); b.slots = {}; b.orn = {}; b.refino = {}; b.scroll = {}; delete b.refTipo; delete b.sealed;
+      b.epithet = ""; zeraChi(); zeraElixir(); b.comrade = { Res:[0, 0, 0, 0] }; b.guardian = { pet:"none", skills:[] }; b.band = {};
+    } else throw new Error("grupo de limpeza desconhecido: " + grupo);
+    return b;
+  }
+  // O que um grupo limparia agora (para desligar o botão quando não há nada).
+  function temParaLimpar(build, grupo) { try { return JSON.stringify(limparBuild(build, grupo)) !== JSON.stringify(sanearBuild(build).build); } catch { return false; } }
+
+  return { SEM_SELADO, temSelado, REF_MAX_ARMA, REF_MAX_ROUPA, SCROLL_MAX, refMax, SELADO_CONHECIDO, SELADO, SELADO_LISTA, SELADO_GRAUS, SELADO_MAX, COMBATE_CHAVES, seladoMax, sanearSelado, chiTotalNivel, ELIXIR_MAX, ELIXIR_MIN, PREMIUM_MAX, NIVEL_MAX, CHI_MIN, CHI_MAX, COMRADE_MAX, REF_ARMA_DANO, lerNumero, lerInt, sanearBuild, limparBuild, temParaLimpar, LIMPAR_SLOTS, LIMPAR_GRUPOS, TELAC_CHAVES, TELAC_MAX, sanearTelaC, fotoDe, baseComTelaC, distribuirTotal, TOTAL_MIN, TOTAL_MAX,
     ATRIBUTOS, RES, LIMITES, REFINAVEIS, ORN_QTD, EFEITOS, CONV, CONV_N0, convPara, efOrn, linhasAtivas, valorTabela,
     coletar, calcular, calibrar, calibrarCatalogo, estadoRefino, normalizarBuild, equipar, slotsDoItem, escolherSlot, proximoVazio, moverSlot, definirRefino, diferenca, simularTroca, contribuicoes };
 })();

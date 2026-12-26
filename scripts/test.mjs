@@ -3,6 +3,7 @@ import { spawnSync } from "node:child_process";
 const T = [
   ["motor: test3 (prints do jogo, v2, catálogo)", "packages/engine/test/test3.test.mjs"],
   ["motor: test4 (regras v4, i18n, slots, selado)", "packages/engine/test/test4.test.mjs"],
+  ["motor: vassourinha (limpar partes da build)", "packages/engine/test/limpar.test.mjs"],
   ["contribuições: estados e ETA", "packages/contrib/test/fluxo.test.mjs"],
   ["dados: validação dos pacotes publicados", "packages/data/scripts/validate.mjs"],
   ["dados: equivalência com a v4 (pula sem o legado)", "packages/data/scripts/check-equality.mjs"],

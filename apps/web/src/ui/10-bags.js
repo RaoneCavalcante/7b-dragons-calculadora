@@ -83,7 +83,7 @@ function renderBau() {
   $("#bau").innerHTML = `${tabs}
     <div class="bagw" role="tabpanel" aria-label="${esc(aba.nome)}">
       <div class="bagt"><span class="orl" aria-hidden="true"></span><h2>${esc(aba.nome)}</h2><span class="orr" aria-hidden="true"></span>
-        <button class="bb" data-act="baghelp" aria-label="${t("comum.ajuda")}">?</button><button class="bb" data-act="bagx" aria-label="${t("bag.fecharFiltro")}">×</button></div>
+        ${LP_ABA[aba.id] ? vassBtn(LP_ABA[aba.id], "bb") : ""}<button class="bb" data-act="baghelp" aria-label="${t("comum.ajuda")}">?</button><button class="bb" data-act="bagx" aria-label="${t("bag.fecharFiltro")}">×</button></div>
       <div class="bagb">
         <label class="busca bs"><span aria-hidden="true">⌕</span><input id="busca" type="search" placeholder="${t("bag.buscar")}" value="${esc(busca)}" aria-label="${t("bag.buscarAria")}"></label>
         ${sel || filtro ? `<p class="para">${[sel ? (abaDoSlot(sel) === aba.id || aba.id === "orn" ? t("bag.escolhendo", { slot:esc(NOME_SLOT[sel]) }) : t("bag.naoVao", { slot:esc(NOME_SLOT[sel]), bag:esc(aba.nome) })) : "", filtro ? t("bag.mostrandoSo", { nome:esc(gs[0]?.nome || filtro) }) : ""].filter(Boolean).join(" · ")} <button class="lnk" data-act="limpasel">${t("bag.verTudo")}</button></p>` : ""}

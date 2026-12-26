@@ -13,3 +13,29 @@
 #langm button:hover,#langm button:focus-visible{background:var(--s3)}
 #langm button b{width:28px;font-size:12px;color:var(--mu);letter-spacing:.04em}
 #langm button[aria-checked="true"]{background:#2a1209;color:var(--ac2)}#langm button[aria-checked="true"] b{color:var(--ac2)}
+/* Vassourinha: limpar a build ou uma parte (menu no cabeçalho + botões nos painéis) */
+.vassw{position:relative;flex:none}
+#vass{gap:7px;padding:0 14px}#vass .vsvg{width:17px;height:17px}#vass b{font-size:13px}
+#vassm{position:absolute;right:0;top:calc(100% + 6px);z-index:30;width:min(300px,calc(100vw - 24px));max-height:min(70vh,560px);overflow:auto;background:var(--s2);border:1px solid var(--ln);border-radius:20px;padding:6px;box-shadow:0 14px 34px rgba(0,0,0,.6);display:flex;flex-direction:column;gap:2px}
+#vassm[hidden]{display:none}
+#vassm button{flex:none;display:flex;align-items:center;gap:12px;border:0;background:none;color:inherit;border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer;text-align:left;font:inherit;font-weight:600}
+#vassm button .vsvg{width:18px;height:18px;flex:none;color:var(--gold)}
+#vassm button span{display:flex;flex-direction:column;min-width:0}#vassm button small{font-weight:400;font-size:12px;opacity:.75;white-space:normal}
+#vassm button:hover:not([disabled]),#vassm button:focus-visible{background:var(--s3)}
+#vassm button[disabled]{opacity:.38;cursor:default}
+#vassm button.tudo{border-radius:16px;background:rgba(255,90,31,.12);margin-bottom:4px}#vassm button.tudo .vsvg{color:#ff5a1f}
+#vassm .lsec{flex:none;margin:8px 14px 2px;font-size:11.5px;font-weight:700;color:var(--gold);letter-spacing:.03em}
+.vass{display:inline-flex;align-items:center;justify-content:center;flex:none;border:1px solid #55565c;background:linear-gradient(180deg,#2f3035,#151518);color:#e6c77a;border-radius:50%;width:34px;height:34px;padding:0;cursor:pointer}
+.vass .vsvg{width:17px;height:17px}
+.vass:hover:not([disabled]){border-color:var(--gold);color:#fff}
+.vass[disabled]{opacity:.35;cursor:default}
+.vass.bb{right:74px;color:#e6c77a}.vass.bb .vsvg{width:15px;height:15px}
+.vass.mini{width:22px;height:22px;border-width:1px;margin-left:6px;vertical-align:middle}.vass.mini .vsvg{width:13px;height:13px}
+.sepd{display:inline-flex;align-items:center}
+/* "varrer": vai e volta duas vezes, inclinada como quem varre */
+@keyframes varrer{0%{transform:rotate(0) translateX(0)}20%{transform:rotate(-24deg) translateX(-3px)}45%{transform:rotate(18deg) translateX(3px)}70%{transform:rotate(-16deg) translateX(-2px)}100%{transform:rotate(0) translateX(0)}}
+.vsvg.varre{animation:varrer .42s ease-in-out;transform-origin:80% 20%}
+@media (prefers-reduced-motion:reduce){.vsvg.varre{animation:none}}
+#toast.acao{pointer-events:auto;display:flex;align-items:center;gap:12px}
+#toast.acao .lpundo{min-height:34px;padding:0 14px;flex:none}
+@media (max-width:760px){#vass{min-width:48px;padding:0 12px}#vass b{display:none}#vassm{position:fixed;left:12px;right:12px;width:auto;top:calc(64px + env(safe-area-inset-top,0px));max-height:calc(100vh - 90px)}.stgh .vass.sm{width:44px;height:44px}#toast.acao .lpundo{min-height:44px}}
