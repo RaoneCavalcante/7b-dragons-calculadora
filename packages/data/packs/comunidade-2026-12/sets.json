@@ -76,5 +76,33 @@
    }
   ],
   "nota": "Print do jogo enviado pelo dono em 26/12/2026. Caixa igual nas 4 peças. Nos prints as linhas estão apagadas (conjunto incompleto); quantas peças acendem cada linha ainda não foi visto — assumido o conjunto completo (4 peças). Pendente: print com 2 e 3 peças."
+ },
+ "cm_set_bountiful_autumn_hanbok": {
+  "nome": "[2026] Bountiful Autumn Hanbok (bônus)",
+  "categoria": "deco",
+  "ativacao": {
+   "1": 6
+  },
+  "linhas": [
+   {
+    "Life": 32500
+   },
+   {
+    "Attr": 1000
+   },
+   {
+    "WD": 1000
+   },
+   {
+    "YYSB": 10000
+   },
+   {
+    "Res": 30000
+   },
+   {
+    "ResPct": 20
+   }
+  ],
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Caixa da Deco (vale com a peça vestida)."
  }
 }

@@ -759,5 +759,53 @@
   },
   "nota": "Print do jogo enviado pelo dono em 26/12/2026. Relic (não pode usar 2 iguais); aceita Sealed Item Option.",
   "thumb": "thumbs/31d1ffbaa64d130b.webp"
+ },
+ {
+  "id": "cm_mat_peerless_champion_jade",
+  "nome": "Martial Arts Tournament Peerless Champion Jade",
+  "tipo": "arma",
+  "subtipo": "Bracer",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_tipo": "ck",
+  "dano_min": 1,
+  "dano_max": 1,
+  "ef": {
+   "Crit": 14
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Bracer de evento: CK Damage 1~1, Crit Rate 1400/10000, sem outras linhas. Requer 1 of Losing Self. Combina (4/4). Skill: Martial Arts Tournament Championship Jade.",
+  "thumb": "thumbs/951ed2e04afb84c0.webp"
+ },
+ {
+  "id": "cm_mat_champion_jade",
+  "nome": "Martial Arts Tournament Champion Jade",
+  "tipo": "arma",
+  "subtipo": "Bracer",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_tipo": "ck",
+  "dano_min": 1,
+  "dano_max": 1,
+  "ef": {
+   "Crit": 14
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Bracer de evento: CK Damage 1~1, Crit Rate 1400/10000, sem outras linhas. Requer 1 of Losing Self. Não combina e não pode ser negociada. Skill: Martial Arts Tournament Championship Jade.",
+  "thumb": "thumbs/7ab172056a6313a0.webp"
+ },
+ {
+  "id": "cm_2026_bountiful_autumn_hanbok_m",
+  "nome": "[2026] Bountiful Autumn Hanbok (M)",
+  "tipo": "Deco",
+  "orn": "roupa",
+  "set": "cm_set_bountiful_autumn_hanbok",
+  "ef": {
+   "Life": 32500,
+   "PCKDmg": 30000,
+   "CritDmg": 800,
+   "Crit": 300,
+   "PCKDef": 30000
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas da peça (rosa); as da caixa ficam no bônus da Deco, como na Scorching Flame Demon. Combina (0/4).",
+  "thumb": "thumbs/9860d24bc6458eff.webp"
  }
 ]
