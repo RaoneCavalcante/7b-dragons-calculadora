@@ -1,0 +1,180 @@
+{
+ "dz26_set_sea_bis": {
+  "nome": "[Mystic Sea] Black Iron Scale (Vagabond M, 5 peças)",
+  "categoria": "roupa",
+  "ativacao": {
+   "5": 16
+  },
+  "linhas": [
+   {
+    "Attr": 500
+   },
+   {
+    "AtkSpd": 100
+   },
+   {
+    "Cooldown": 50
+   },
+   {
+    "Life": 15000
+   },
+   {
+    "Res": 2000
+   },
+   {
+    "Crit": 180
+   },
+   {
+    "Life": 15000
+   },
+   {
+    "CritDmg": 50
+   },
+   {
+    "ResPct": 2
+   },
+   {
+    "Life": 15000
+   },
+   {
+    "PCKDmg": 18000
+   },
+   {
+    "WD": 80
+   },
+   {
+    "Life": 15000
+   },
+   {
+    "CritDmg": 80
+   },
+   {
+    "Res": 3000
+   },
+   {
+    "ResPct": 3
+   }
+  ],
+  "nota": "Caixa de bônus idêntica nas 5 peças, 16 linhas em cinza (inativas no print). O tooltip não mostra quantas peças acendem cada linha: assumido só com o conjunto completo (5 peças = 16 linhas), como nos sets XuChiang/Snow Lotus. Hipótese alternativa (não usada): 1 grupo por peça [3,3,3,3,4 linhas], cada grupo começando em Maximum Life. Membros: [Mystic Sea] Black Iron Scale Helm (M), [Mystic Sea] Black Iron Scale Armor (M), [Mystic Sea] Black Iron Scale Pants (M), [Mystic Sea] Black Iron Scale Gloves (M), [Mystic Sea] Black Iron Scale Boots (M)."
+ },
+ "dz26_set_void_bis": {
+  "nome": "[Mystic Void] Black Iron Scale (Vagabond M, 5 peças)",
+  "categoria": "roupa",
+  "ativacao": {
+   "5": 16
+  },
+  "linhas": [
+   {
+    "Attr": 800
+   },
+   {
+    "AtkSpd": 110
+   },
+   {
+    "Cooldown": 60
+   },
+   {
+    "Life": 25000
+   },
+   {
+    "Res": 3000
+   },
+   {
+    "Crit": 180
+   },
+   {
+    "Life": 25000
+   },
+   {
+    "CritDmg": 75
+   },
+   {
+    "ResPct": 4
+   },
+   {
+    "Life": 25000
+   },
+   {
+    "PCKDmg": 20000
+   },
+   {
+    "WD": 100
+   },
+   {
+    "Life": 25000
+   },
+   {
+    "CritDmg": 100
+   },
+   {
+    "Res": 5000
+   },
+   {
+    "ResPct": 6
+   }
+  ],
+  "nota": "Caixa de bônus idêntica nas 5 peças, 16 linhas em cinza (inativas no print). O tooltip não mostra quantas peças acendem cada linha: assumido só com o conjunto completo (5 peças = 16 linhas), como nos sets XuChiang/Snow Lotus. Hipótese alternativa (não usada): 1 grupo por peça [3,3,3,3,4 linhas], cada grupo começando em Maximum Life. Membros: [Mystic Void] Black Iron Scale Helm (M), [Mystic Void] Black Iron Scale Armor (M), [Mystic Void] Black Iron Scale Pants (M), [Mystic Void] Black Iron Scale Gloves (M), [Mystic Void] Black Iron Scale Boots (M)."
+ },
+ "dz26_set_dragon_bis": {
+  "nome": "[Mystic Dragon] Black Iron Scale (Vagabond M)",
+  "categoria": "roupa",
+  "ativacao": {
+   "1": 4,
+   "2": 7,
+   "3": 10,
+   "4": 13,
+   "5": 16
+  },
+  "linhas": [
+   {
+    "Attr": 1000
+   },
+   {
+    "AtkSpd": 120
+   },
+   {
+    "Cooldown": 70
+   },
+   {
+    "Life": 30000
+   },
+   {
+    "Res": 5000
+   },
+   {
+    "Crit": 250
+   },
+   {
+    "Life": 30000
+   },
+   {
+    "CritDmg": 100
+   },
+   {
+    "ResPct": 10
+   },
+   {
+    "Life": 30000
+   },
+   {
+    "PCKDmg": 25000
+   },
+   {
+    "WD": 150
+   },
+   {
+    "Life": 30000
+   },
+   {
+    "CritDmg": 150
+   },
+   {
+    "Res": 10000
+   },
+   {
+    "ResPct": 15
+   }
+  ],
+  "nota": "Caixa de bônus idêntica nas 5 peças, 16 linhas em cinza (inativas no print). O tooltip não mostra quantas peças acendem cada linha: assumido só com o conjunto completo (5 peças = 16 linhas), como nos sets XuChiang/Snow Lotus. Hipótese alternativa (não usada): 1 grupo por peça [3,3,3,3,4 linhas], cada grupo começando em Maximum Life. Membros: [Mystic Dragon] Black Iron Scale Helm (M), [Mystic Dragon] Black Iron Scale Armor (M), [Mystic Dragon] Black Iron Scale Pants (M), [Mystic Dragon] Black Iron Scale Gloves (M), [Mystic Dragon] Black Iron Scale Boots (M). O bloco de membros também lista [Dark Mystic Dragon] Black Iron Scale Hat/Armor/Pants/Waistband/Boots (M) — peças não incluídas no docx; não se sabe se contam para o mesmo conjunto."
+ }
+}

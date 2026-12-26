@@ -1,0 +1,21 @@
+{
+ "formato": "calc9d-pacote",
+ "versao_formato": 3,
+ "id": "novos-dez2026",
+ "nome": "Novos equipamentos (dez/2026)",
+ "versao": "2026.12.23",
+ "data": "2026-12-23",
+ "depende": [
+  "base"
+ ],
+ "tipos_arma": [
+  "Gloves"
+ ],
+ "descricao": "45 itens transcritos dos tooltips do docx enviado pelo usuário: armas Dark Cloud / Dark Star / Dark Heaven Dragon Fang (10 tipos cada) e roupas Vagabond (M) [Mystic Sea] / [Mystic Void] / [Mystic Dragon] Black Iron Scale com bônus de conjunto.",
+ "sets": {
+  "$arquivo": "sets.json"
+ },
+ "itens": {
+  "$arquivo": "items.json"
+ }
+}

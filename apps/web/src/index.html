@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9Dragons Attribute Calculator · v4</title>
+<meta name="claude:search" content="Calculadora e simulador de atributos para o jogo 9Dragons Awaken, no formato da janela do personagem. Atributos à esquerda, grade de equipamentos e relics com refino de 0 a +18 e Scroll +2 no centro, e bags no estilo do inventário do jogo (Weapons, Wardrobe, Deco, Belonging, Relics, Bags, Ornaments) com ícones em grade separados por categoria, tooltip com diferenças, busca e ornamentos de Weapon e Wardrobe. Visual escuro no estilo One UI com botões em cápsula e laranja. Também chamado de build planner.">
+<!--HEAD-->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap">
+</head>
+<body>
+<header class="top">
+  <img class="logo" src="assets/logo.webp" alt="7B SevenB | Dragons" width="44" height="44">
+  <div class="tt"><b class="marca" aria-label="7B SevenB | Dragons"><span>7B SevenB</span><span class="sep"> | </span><span>Dragons</span></b><small data-i18n="hdr.sub">for 9Dragons</small></div>
+  <span id="estado" role="status"></span>
+  <button class="cap ghost" id="desfazer" data-i18n="hdr.undo">Undo</button>
+  <div class="langw"><button class="cap ghost" id="lang" aria-haspopup="true" aria-expanded="false" aria-controls="langm" aria-label="Language: English"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18M12 3c-2.5 2.7-2.5 15.3 0 18"/></svg><b>EN</b><i aria-hidden="true">▾</i></button>
+    <div id="langm" role="menu" hidden></div></div>
+  <button class="cap ghost" id="mais" aria-label="More options" data-i18n-aria="hdr.more">⋯</button>
+  <input type="file" id="arq" accept=".json,.txt" hidden>
+</header>
+<main class="app">
+  <section class="col" id="janela" aria-label="Character window" data-i18n-aria="aria.window"></section>
+  <nav id="rail" aria-label="Panels" data-i18n-aria="aria.panels"></nav>
+  <section id="stage" aria-label="Active panel" data-i18n-aria="aria.stage"><div id="equip" style="display:contents"></div>
+
+  <div id="bauCol" aria-label="Bags"><div id="bau"></div><div id="setsEq" class="sets"></div></div>
+  </section>
+</main>
+<nav id="nav" aria-label="Sections" data-i18n-aria="aria.sections"><button data-view="pers" data-i18n="nav.pers">Character</button><button data-view="painel" data-i18n="nav.painel">Panels</button></nav>
+<div id="veu" hidden><div id="modal" tabindex="-1" role="dialog" aria-modal="true"></div></div>
+<div id="tip" hidden role="tooltip"></div>
+<div id="eqpop" class="gdet eqpop" hidden role="dialog" aria-modal="false"></div>
+<div id="toast" hidden role="status"></div>
+<div id="live" class="sr-only" aria-live="polite"></div>
+<!--SCRIPTS-->
+</body>
+</html>

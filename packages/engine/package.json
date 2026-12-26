@@ -1,0 +1,4 @@
+{ "name": "@calc9d/engine", "version": "4.0.0", "private": true, "type": "module",
+  "description": "Motor de cálculo (Motor3) e catálogo (Catalogo: validação/mescla de pacotes) — puro, sem DOM.",
+  "exports": { ".": "./src/index.js", "./catalog": "./src/catalog.js", "./engine": "./src/engine.js" },
+  "scripts": { "test": "node test/test3.test.mjs && node test/test4.test.mjs" } }

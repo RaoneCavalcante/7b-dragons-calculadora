@@ -1,0 +1,22 @@
+{
+ "formato": "calc9d-pacote",
+ "versao_formato": 3,
+ "id": "historico-2021-2026",
+ "nome": "Histórico Redfox 2021–2026",
+ "versao": "2026.12.23",
+ "depende": [
+  "base"
+ ],
+ "sets": {
+  "$arquivo": "sets.json"
+ },
+ "itens": {
+  "$arquivo": "items.json"
+ },
+ "ornamentos": {
+  "$arquivo": "ornaments.json"
+ },
+ "epithets": {
+  "$arquivo": "epithets.json"
+ }
+}

@@ -1,0 +1,178 @@
+[
+ {
+  "id": "b_atk",
+  "nome": "Physical/CK Attack",
+  "ef": {
+   "PCKDmg": 200
+  }
+ },
+ {
+  "id": "b_yysb",
+  "nome": "YYSB Damage",
+  "ef": {
+   "YYSB": 100
+  }
+ },
+ {
+  "id": "b_def",
+  "nome": "Physical/CK Defense",
+  "ef": {
+   "PCKDef": 200
+  }
+ },
+ {
+  "id": "b_res",
+  "nome": "All Resistance",
+  "ef": {
+   "Res": 30
+  }
+ },
+ {
+  "id": "b_crit",
+  "nome": "Critical Hit Chance",
+  "ef": {
+   "Crit": 6
+  }
+ },
+ {
+  "id": "b_critpow",
+  "nome": "Critical Hit Power",
+  "ef": {
+   "CritDmg": 6
+  }
+ },
+ {
+  "id": "b_life",
+  "nome": "Max Life",
+  "ef": {
+   "Life": 800
+  }
+ },
+ {
+  "id": "b_vital",
+  "nome": "Max Vital Energy",
+  "ef": {
+   "Vital": 600
+  }
+ },
+ {
+  "id": "b_success",
+  "nome": "Attack Success",
+  "ef": {
+   "AtkSuccess": 600
+  }
+ },
+ {
+  "id": "b_attr",
+  "nome": "Attributes",
+  "ef": {
+   "Attr": 7
+  }
+ },
+ {
+  "id": "b_evade",
+  "nome": "Evade",
+  "ef": {
+   "Evade": 6
+  }
+ },
+ {
+  "id": "b_refl",
+  "nome": "Damage Reflection",
+  "ef": {
+   "PhysRefl": 2,
+   "CKRefl": 2
+  }
+ },
+ {
+  "id": "b_pvp",
+  "nome": "Total Damage (PVP)",
+  "ef": {
+   "PvpDuel": 2
+  }
+ },
+ {
+  "id": "b_move",
+  "nome": "Movement Speed",
+  "ef": {
+   "MoveSpd": 10
+  }
+ },
+ {
+  "id": "b_aspd",
+  "nome": "Attack Speed",
+  "ef": {
+   "AtkSpd": 1
+  }
+ },
+ {
+  "id": "b_recast",
+  "nome": "Recast Time",
+  "ef": {
+   "CastTime": 1
+  }
+ },
+ {
+  "id": "b_cool",
+  "nome": "Cooldown",
+  "ef": {
+   "Cooldown": 1
+  }
+ },
+ {
+  "id": "b_offset",
+  "nome": "Offset-Shield",
+  "ef": {
+   "OffsetShield": 1
+  }
+ },
+ {
+  "id": "b_crash",
+  "nome": "Crash-Formation",
+  "ef": {
+   "Crash": 1
+  }
+ },
+ {
+  "id": "b_exp",
+  "nome": "Bonus Experience",
+  "ef": {
+   "Exp": 10
+  }
+ },
+ {
+  "id": "b_drop",
+  "nome": "Item Drop Chance",
+  "ef": {
+   "Drop": 20
+  }
+ },
+ {
+  "id": "b_gold",
+  "nome": "Gold Drop",
+  "ef": {
+   "Gold": 12
+  }
+ },
+ {
+  "id": "b_refine",
+  "nome": "Refinement Success",
+  "ef": {
+   "Refine": 10
+  }
+ },
+ {
+  "id": "b_create",
+  "nome": "Create Success",
+  "ef": {
+   "Create": 10
+  }
+ },
+ {
+  "id": "b_kfexp",
+  "nome": "Kung Fu Experience",
+  "ef": {
+   "KFExp": 10
+  }
+ }
+]

@@ -1,0 +1,1465 @@
+[
+ {
+  "id": "h15_ep_beggar_apprentice",
+  "nome": "Beggar Apprentice",
+  "ef": {
+   "Life": 30,
+   "Vital": 10,
+   "CritDodge": 3,
+   "DmgFlat": 10
+  },
+  "nota": "Clan Epithet (Apprentice) — ao entrar no clã — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_shaolin_apprentice",
+  "nome": "Shaolin Apprentice",
+  "ef": {
+   "Life": 30,
+   "Vital": 10,
+   "CritDodge": 3,
+   "PhysRefl": 2,
+   "CKRefl": 2
+  },
+  "nota": "Clan Epithet (Apprentice) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_wu_tang_apprentice",
+  "nome": "Wu-Tang Apprentice",
+  "ef": {
+   "Life": 30,
+   "Vital": 10,
+   "CritDodge": 3,
+   "Def": 20,
+   "CKDef": 20
+  },
+  "nota": "Clan Epithet (Apprentice) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_brotherhood_apprentice",
+  "nome": "Brotherhood Apprentice",
+  "ef": {
+   "Life": 30,
+   "Vital": 10,
+   "CritDodge": 3,
+   "PhysRefl": 2,
+   "CKRefl": 2
+  },
+  "nota": "Clan Epithet (Apprentice) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_flower_apprentice",
+  "nome": "Flower Apprentice",
+  "ef": {
+   "Life": 30,
+   "Vital": 10,
+   "CritDodge": 3,
+   "DmgFlat": 10
+  },
+  "nota": "Clan Epithet (Apprentice) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_demon_apprentice",
+  "nome": "Demon Apprentice",
+  "ef": {
+   "Life": 30,
+   "Vital": 10,
+   "CritDodge": 3,
+   "Def": 20,
+   "CKDef": 20
+  },
+  "nota": "Clan Epithet (Apprentice) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_one_knot_student_of_the_league",
+  "nome": "One-knot Student of The League",
+  "ef": {
+   "Life": 50,
+   "Vital": 30,
+   "CritDodge": 4,
+   "DmgFlat": 20,
+   "CKDmgFlat": 20
+  },
+  "nota": "Clan Epithet (Student) — Road To the Dragon Ep.1 — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_shaolin_acolyte",
+  "nome": "Shaolin Acolyte",
+  "ef": {
+   "Life": 50,
+   "Vital": 30,
+   "CritDodge": 4,
+   "PhysRefl": 3,
+   "CKRefl": 3
+  },
+  "nota": "Clan Epithet (Student) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_wu_tang_student",
+  "nome": "Wu-Tang Student",
+  "ef": {
+   "Life": 50,
+   "Vital": 30,
+   "CritDodge": 4,
+   "Def": 40,
+   "CKDef": 40
+  },
+  "nota": "Clan Epithet (Student) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_brotherhood_hood",
+  "nome": "Brotherhood Hood",
+  "ef": {
+   "Life": 50,
+   "Vital": 30,
+   "CritDodge": 4,
+   "PhysRefl": 3,
+   "CKRefl": 3
+  },
+  "nota": "Clan Epithet (Student) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_flower_student",
+  "nome": "Flower Student",
+  "ef": {
+   "Life": 50,
+   "Vital": 30,
+   "CritDodge": 4,
+   "DmgFlat": 20,
+   "CKDmgFlat": 20
+  },
+  "nota": "Clan Epithet (Student) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_demon_acolyte",
+  "nome": "Demon Acolyte",
+  "ef": {
+   "Life": 50,
+   "Vital": 30,
+   "CritDodge": 4,
+   "Def": 40,
+   "CKDef": 40
+  },
+  "nota": "Clan Epithet (Student) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_two_knot_student_of_the_league",
+  "nome": "Two-knot Student of The League",
+  "ef": {
+   "Life": 100,
+   "Vital": 50,
+   "CritDodge": 5,
+   "DmgFlat": 30,
+   "CKDmgFlat": 20
+  },
+  "nota": "Clan Epithet (Adept) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_wu_tang_adept",
+  "nome": "Wu-Tang Adept",
+  "ef": {
+   "Life": 100,
+   "Vital": 50,
+   "CritDodge": 5,
+   "Def": 60,
+   "CKDef": 60
+  },
+  "nota": "Clan Epithet (Adept) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_shaolin_disciple",
+  "nome": "Shaolin Disciple",
+  "ef": {
+   "Life": 100,
+   "Vital": 50,
+   "CritDodge": 5,
+   "PhysRefl": 3,
+   "CKRefl": 3
+  },
+  "nota": "Clan Epithet (Adept) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_brotherhood_white_hood",
+  "nome": "Brotherhood White Hood",
+  "ef": {
+   "Life": 100,
+   "Vital": 50,
+   "CritDodge": 5,
+   "PhysRefl": 4,
+   "CKRefl": 4
+  },
+  "nota": "Clan Epithet (Adept) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_flower_lady",
+  "nome": "Flower Lady",
+  "ef": {
+   "Life": 100,
+   "Vital": 50,
+   "CritDodge": 5,
+   "DmgFlat": 30,
+   "CKDmgFlat": 20
+  },
+  "nota": "Clan Epithet (Adept) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_demon_disciple",
+  "nome": "Demon Disciple",
+  "ef": {
+   "Life": 100,
+   "Vital": 50,
+   "CritDodge": 5,
+   "Def": 60,
+   "CKDef": 60
+  },
+  "nota": "Clan Epithet (Adept) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_three_knot_student_of_the_league",
+  "nome": "Three-knot Student of The League",
+  "ef": {
+   "Life": 150,
+   "Vital": 70,
+   "CritDodge": 5,
+   "DmgFlat": 30,
+   "CKDmgFlat": 20
+  },
+  "nota": "Clan Epithet (Senior) — FD12 — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_wu_tang_ascetic",
+  "nome": "Wu-Tang Ascetic",
+  "ef": {
+   "Life": 150,
+   "Vital": 70,
+   "CritDodge": 5,
+   "Def": 80,
+   "CKDef": 80
+  },
+  "nota": "Clan Epithet (Senior) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_shaolin_priest",
+  "nome": "Shaolin Priest",
+  "ef": {
+   "Life": 150,
+   "Vital": 70,
+   "CritDodge": 5,
+   "PhysRefl": 3,
+   "CKRefl": 3
+  },
+  "nota": "Clan Epithet (Senior) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_brotherhood_black_hood",
+  "nome": "Brotherhood Black Hood",
+  "ef": {
+   "Life": 150,
+   "Vital": 70,
+   "CritDodge": 5,
+   "PhysRefl": 3,
+   "CKRefl": 3
+  },
+  "nota": "Clan Epithet (Senior) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_flower_wise_lady",
+  "nome": "Flower Wise Lady",
+  "ef": {
+   "Life": 150,
+   "Vital": 70,
+   "CritDodge": 5,
+   "DmgFlat": 30,
+   "CKDmgFlat": 20
+  },
+  "nota": "Clan Epithet (Senior) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_demon_priest",
+  "nome": "Demon Priest",
+  "ef": {
+   "Life": 150,
+   "Vital": 70,
+   "CritDodge": 5,
+   "Def": 80,
+   "CKDef": 80
+  },
+  "nota": "Clan Epithet (Senior) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_slayer_of_thief_bear",
+  "nome": "Slayer of Thief Bear",
+  "ef": {
+   "Life": 25,
+   "Str": 2,
+   "Con": 2,
+   "Dex": 1
+  },
+  "nota": "Quest Epithet — Bamboo Village — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_way_of_chivalry",
+  "nome": "Way of Chivalry",
+  "ef": {
+   "Vital": 25,
+   "Str": 2,
+   "Ess": 2,
+   "Dex": 1
+  },
+  "nota": "Quest Epithet — Bamboo Village — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_hero_of_zhengzhou",
+  "nome": "Hero of Zhengzhou",
+  "ef": {
+   "Def": 5,
+   "CKDef": 5
+  },
+  "nota": "Quest Epithet — Road to Karma — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_courage_and_compassion",
+  "nome": "Courage and Compassion",
+  "ef": {
+   "Dodge": 30,
+   "CKDodge": 20
+  },
+  "nota": "Quest Epithet — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_secret_solver_of_the_clan_of_four_gods",
+  "nome": "Secret-solver of The Clan of Four Gods",
+  "ef": {
+   "MoveSpd": 10,
+   "Def": 20
+  },
+  "nota": "Quest Epithet; também Life Recovery +5 e Vital Recovery +5 (sem chave). 'Speed' interpretado como Move Speed — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_shanghua_healer",
+  "nome": "Shanghua Healer / Baoyang Healer",
+  "ef": {
+   "AR": 10,
+   "CKAR": 10
+  },
+  "nota": "Quest Epithet — Road To Enlightenment — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_hero_of_jinan",
+  "nome": "Hero of Jinan / Hero of Datong",
+  "ef": {
+   "Dodge": 30,
+   "CKDodge": 30
+  },
+  "nota": "Quest Epithet — RC12 — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_nanchang_exorcist",
+  "nome": "Nanchang Exorcist / Hangzhou Exorcist",
+  "ef": {
+   "Life": 150,
+   "Vital": 100
+  },
+  "nota": "Quest Epithet — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_lightning_fist",
+  "nome": "Lightning Fist",
+  "ef": {
+   "MoveSpd": 7,
+   "Life": 250,
+   "Vital": 150,
+   "PhysRefl": 2,
+   "Def": 50
+  },
+  "nota": "Quest Epithet — S&M12. 'Return 2% damage' lançado como reflexo físico; 'Speed' como Move Speed — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_new_hero",
+  "nome": "New Hero",
+  "ef": {
+   "CritDodge": 5,
+   "CritDmg": 5,
+   "MoveSpd": 5,
+   "Life": 150,
+   "Vital": 100
+  },
+  "nota": "Quest Epithet — GB6 — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_punisher_of_evil_ones_of_jiangxi",
+  "nome": "Punisher of Evil Ones of Jiangxi / Punisher of Demons of Zhejiang",
+  "ef": {
+   "CritDmg": 7,
+   "BlockC": 100,
+   "DmgFlat": 85,
+   "CKDmgFlat": 80
+  },
+  "nota": "Quest Epithet — GB12 — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_unsealed_punisher_of_snow_spirit_leader",
+  "nome": "[Unsealed] Punisher of Snow Spirit Leader",
+  "ef": {
+   "DmgFlat": 170,
+   "PhysRefl": 5
+  },
+  "nota": "Quest Epithet (Hefei). Também Defence +10% (sem chave de Def %) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_unsealed_punisher_of_ice_spirit_leader",
+  "nome": "[Unsealed] Punisher of Ice Spirit Leader",
+  "ef": {
+   "MoveSpd": 5,
+   "CKDmgFlat": 170,
+   "CKRefl": 5
+  },
+  "nota": "Quest Epithet (Hefei) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_unsealed_punisher_of_silver_spirit_leader",
+  "nome": "[Unsealed] Punisher of Silver Spirit Leader",
+  "ef": {
+   "VitalPct": 10,
+   "ARPct": 6,
+   "CKARPct": 6,
+   "AbsHP": 0.1
+  },
+  "nota": "Quest Epithet (Hefei) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_unsealed_punisher_of_gold_spirit_leader",
+  "nome": "[Unsealed] Punisher of Gold Spirit Leader",
+  "ef": {
+   "Crit": 6,
+   "AbsVE": 0.1
+  },
+  "nota": "Quest Epithet (Hefei). Também Dodge +5% (sem chave de Dodge %) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_unsealed_conqueror_of_north_sea",
+  "nome": "[Unsealed] Conqueror of North Sea",
+  "ef": {
+   "PhysRefl": 8,
+   "CKRefl": 8,
+   "AbsHP": 0.3,
+   "Crit": 10,
+   "CritDmg": 7
+  },
+  "nota": "Quest Epithet (Hefei) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_terror_of_foreign_forces",
+  "nome": "Terror of foreign forces",
+  "ef": {
+   "PCKDef": 250,
+   "MoveSpd": 7,
+   "DmgFlat": 200,
+   "Crit": 7,
+   "CKARPct": 7
+  },
+  "nota": "Killer/Quest Epithet — PS10 (Tibet) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_slayer_of_falling_flower",
+  "nome": "Slayer of Falling Flower",
+  "ef": {
+   "PCKDef": 300,
+   "MoveSpd": 8,
+   "DmgFlat": 250,
+   "Crit": 8,
+   "CKARPct": 8
+  },
+  "nota": "Killer/Quest Epithet — PS11 — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_slayer_of_an_evil_prince",
+  "nome": "Slayer of an Evil Prince",
+  "ef": {
+   "PCKDef": 350,
+   "MoveSpd": 9,
+   "DmgFlat": 280,
+   "Crit": 9,
+   "CKARPct": 9
+  },
+  "nota": "Killer/Quest Epithet — DB1 — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_king_slayer",
+  "nome": "King Slayer",
+  "ef": {
+   "PCKDef": 400,
+   "MoveSpd": 10,
+   "DmgFlat": 300,
+   "Crit": 10,
+   "CKARPct": 10
+  },
+  "nota": "Killer/Quest Epithet — DB3 — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_surprise_of_god_weeper_of_demons",
+  "nome": "Surprise of God, Weeper of Demons",
+  "ef": {
+   "PCKDmg": 600,
+   "AR": 1000,
+   "CKAR": 1000,
+   "Crit": 15
+  },
+  "nota": "Quest Epithet — IM12, Black Dragon Temple — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_moonlight_beauty",
+  "nome": "Moonlight Beauty",
+  "ef": {
+   "Def": 50,
+   "CKDef": 50,
+   "PhysRefl": 1
+  },
+  "nota": "Heroic Epithet — OC7-12, 1º no ranking — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_protector_of_professionalism",
+  "nome": "Protector of Professionalism",
+  "ef": {
+   "Dodge": 30,
+   "CKDodge": 20
+  },
+  "nota": "Heroic Epithet — RC1-6 — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_patron_of_the_hebei_couriers_guild",
+  "nome": "Patron of the Hebei Couriers Guild / Patron of the Shandong Couriers Guild",
+  "ef": {
+   "Def": 35,
+   "CKDef": 30
+  },
+  "nota": "Heroic Epithet — RC7-12 — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_saviour_of_an_innocent_ghost",
+  "nome": "Saviour of an Innocent Ghost",
+  "ef": {
+   "DmgFlat": 50,
+   "CKDmgFlat": 60
+  },
+  "nota": "Heroic Epithet — RL1-6 — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_pride_of_white_clans",
+  "nome": "Pride of White Clans / Pride of Black Clans",
+  "ef": {
+   "DmgFlat": 70,
+   "CKDmgFlat": 65,
+   "Def": 50,
+   "CKDef": 40
+  },
+  "nota": "Heroic Epithet — S&M1-6 — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_soldier_of_fortune",
+  "nome": "Soldier of Fortune",
+  "ef": {
+   "DmgFlat": 75,
+   "CKDmgFlat": 70,
+   "CritDmg": 5
+  },
+  "nota": "Heroic Epithet — S&M7-12 — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_friend_of_tiger_eyes",
+  "nome": "Friend of Tiger Eyes / Friend of Thousands Blade Hero",
+  "ef": {
+   "DmgFlat": 80,
+   "CKDmgFlat": 80,
+   "AR": 30,
+   "CKAR": 20
+  },
+  "nota": "Heroic Epithet — GB1-6 — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_studied_under_old_experienced_hero",
+  "nome": "Studied under old experienced hero",
+  "ef": {
+   "Def": 60,
+   "CKDef": 50,
+   "Life": 150,
+   "Vital": 150
+  },
+  "nota": "Heroic Epithet — GB7-12 — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_discovered_the_legend_of_gold_and_silver_flower",
+  "nome": "Discovered the legend of Gold and Silver Flower",
+  "ef": {
+   "Life": 200,
+   "Vital": 150,
+   "PhysRefl": 3,
+   "CKRefl": 2
+  },
+  "nota": "Heroic Epithet — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_revenger_of_a_commoner_s_anger",
+  "nome": "Revenger of a Commoner's Anger",
+  "ef": {
+   "DmgFlat": 55,
+   "CKDmgFlat": 60,
+   "Dodge": 15,
+   "CKDodge": 10
+  },
+  "nota": "Heroic Epithet — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_conqueror_of_death_valley",
+  "nome": "Conqueror of Death Valley",
+  "ef": {
+   "BlockC": 100,
+   "CritDmg": 3,
+   "CritDodge": 1
+  },
+  "nota": "Conqueror Epithet — Choice of Fate — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_conqueror_of_valley_of_hell",
+  "nome": "Conqueror of Valley of Hell",
+  "ef": {
+   "BlockC": 200,
+   "CritDmg": 5,
+   "CritDodge": 2
+  },
+  "nota": "Conqueror Epithet — Judgement of Hell — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_conqueror_of_wild_tower",
+  "nome": "Conqueror of Wild Tower / Conqueror of Thousand Silver Mansion",
+  "ef": {
+   "PhysRefl": 3,
+   "CKRefl": 3
+  },
+  "nota": "Conqueror Epithet. Também Dodge +5% e CK Dodge +5% (sem chave %) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_golden_coins_clan_s_sealed_gate",
+  "nome": "Golden Coins Clan's Sealed Gate / Beast Clan's Sealed Gate",
+  "ef": {
+   "PhysRefl": 4,
+   "CKRefl": 4
+  },
+  "nota": "Conqueror Epithet — Beast Tower / Mansion of Golden Coin. Também Dodge +7% e CK Dodge +7% (sem chave %) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_rising_dragon",
+  "nome": "Rising Dragon",
+  "ef": {
+   "PhysRefl": 5,
+   "CKRefl": 5
+  },
+  "nota": "Conqueror Epithet — School of Rising Sun. Também Dodge +10% e CK Dodge +10% (sem chave %) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_blood_stained_dungeon_men_easy",
+  "nome": "Blood Stained Dungeon (Men-Easy)",
+  "ef": {
+   "PCKDef": 400,
+   "Dodge": 200,
+   "CKDodge": 200,
+   "CritDodge": 12,
+   "MoveSpd": 10
+  },
+  "nota": "King Jin's Dungeon (Tibet) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_blood_stained_dungeon_men_intermediate",
+  "nome": "Blood Stained Dungeon (Men-Intermediate)",
+  "ef": {
+   "PCKDef": 425,
+   "Dodge": 225,
+   "CKDodge": 225,
+   "CritDodge": 12,
+   "MoveSpd": 13
+  },
+  "nota": "King Jin's Dungeon (Tibet) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_blood_stained_dungeon_men_expert",
+  "nome": "Blood Stained Dungeon (Men-Expert)",
+  "ef": {
+   "PCKDef": 450,
+   "Dodge": 250,
+   "CKDodge": 250,
+   "CritDodge": 12,
+   "MoveSpd": 15
+  },
+  "nota": "King Jin's Dungeon (Tibet) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_blood_stained_dungeon_earth_easy",
+  "nome": "Blood Stained Dungeon (Earth-Easy)",
+  "ef": {
+   "PCKDef": 500,
+   "Dodge": 300,
+   "CKDodge": 300,
+   "CritDodge": 14,
+   "MoveSpd": 20
+  },
+  "nota": "King Jin's Dungeon (Tibet) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_blood_stained_dungeon_earth_intermediate",
+  "nome": "Blood Stained Dungeon (Earth-Intermediate)",
+  "ef": {
+   "PCKDef": 525,
+   "Dodge": 325,
+   "CKDodge": 325,
+   "CritDodge": 14,
+   "MoveSpd": 23
+  },
+  "nota": "King Jin's Dungeon (Tibet) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_blood_stained_dungeon_earth_expert",
+  "nome": "Blood Stained Dungeon (Earth-Expert)",
+  "ef": {
+   "PCKDef": 550,
+   "Dodge": 350,
+   "CKDodge": 350,
+   "CritDodge": 14,
+   "MoveSpd": 25
+  },
+  "nota": "King Jin's Dungeon (Tibet) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_blood_stained_dungeon_heaven_easy",
+  "nome": "Blood Stained Dungeon (Heaven-Easy)",
+  "ef": {
+   "PCKDef": 600,
+   "Dodge": 400,
+   "CKDodge": 400,
+   "CritDodge": 16,
+   "MoveSpd": 30
+  },
+  "nota": "King Jin's Dungeon (Tibet) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_blood_stained_dungeon_heaven_intermediate",
+  "nome": "Blood Stained Dungeon (Heaven-Intermediate)",
+  "ef": {
+   "PCKDef": 625,
+   "Dodge": 425,
+   "CKDodge": 425,
+   "CritDodge": 16,
+   "MoveSpd": 33
+  },
+  "nota": "King Jin's Dungeon (Tibet) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_blood_stained_dungeon_heaven_expert",
+  "nome": "Blood Stained Dungeon (Heaven-Expert)",
+  "ef": {
+   "PCKDef": 650,
+   "Dodge": 450,
+   "CKDodge": 450,
+   "CritDodge": 16,
+   "MoveSpd": 35
+  },
+  "nota": "King Jin's Dungeon (Tibet) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_martial_arts_for_the_dead",
+  "nome": "Martial Arts for the Dead",
+  "ef": {
+   "BlockC": 400,
+   "AbsHP": 0.1,
+   "AbsVE": 0.1,
+   "Life": 700,
+   "Vital": 700
+  },
+  "nota": "Black Monk Dungeon (Tibet), Purple run — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_martial_arts_for_the_dead_expert",
+  "nome": "Martial Arts for the Dead <expert>",
+  "ef": {
+   "BlockC": 500,
+   "AbsHP": 0.2,
+   "AbsVE": 0.2,
+   "Life": 800,
+   "Vital": 800
+  },
+  "nota": "Black Monk Dungeon, Green run — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_martial_arts_for_the_dead_devine",
+  "nome": "Martial Arts for the Dead <devine>",
+  "ef": {
+   "BlockC": 600,
+   "AbsHP": 0.3,
+   "AbsVE": 0.3,
+   "Life": 900,
+   "Vital": 900
+  },
+  "nota": "Black Monk Dungeon, Red run — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_ice_destroying_inner_spirit",
+  "nome": "Ice Destroying Inner Spirit",
+  "ef": {
+   "PhysRefl": 7,
+   "CKRefl": 7
+  },
+  "nota": "North Sea Icy Palace. Também Dodge +15% e CK Dodge +15% (sem chave %) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_true_conqueror_of_death_valley",
+  "nome": "True Conqueror of Death Valley",
+  "ef": {
+   "PCKDef": 65,
+   "Crit": 4,
+   "Attr": 1,
+   "CritDmg": 3
+  },
+  "nota": "Superior dungeon quest — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_true_conqueror_of_valley_of_hell",
+  "nome": "True Conqueror of Valley of Hell",
+  "ef": {
+   "PCKDmg": 80,
+   "Crit": 5,
+   "Dex": 2,
+   "CritDmg": 5
+  },
+  "nota": "Superior dungeon quest — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_true_conqueror_of_vault_of_death",
+  "nome": "True Conqueror of Vault of Death",
+  "ef": {
+   "PCKDmg": 120,
+   "Crit": 6,
+   "PhysRefl": 4,
+   "CKRefl": 4
+  },
+  "nota": "Superior dungeon quest — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_true_conqueror_of_vault_of_double_dragons",
+  "nome": "True Conqueror of Vault of Double Dragons",
+  "ef": {
+   "PCKDmg": 180,
+   "Crit": 7,
+   "PhysRefl": 5,
+   "CKRefl": 5
+  },
+  "nota": "Superior dungeon quest — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_true_conqueror_of_the_school_of_rising_sun",
+  "nome": "True Conqueror of The School of Rising Sun",
+  "ef": {
+   "PCKDmg": 210,
+   "Crit": 8,
+   "PhysRefl": 6,
+   "CKRefl": 6
+  },
+  "nota": "Superior dungeon quest — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_road_of_the_conqueror",
+  "nome": "Road of the Conqueror",
+  "ef": {
+   "Life": 500,
+   "Vital": 500,
+   "Crit": 3,
+   "MoveSpd": 10
+  },
+  "nota": "Cave of the Conqueror Collection — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_true_mind_of_the_conqueror",
+  "nome": "True Mind of the Conqueror",
+  "ef": {
+   "Life": 800,
+   "Vital": 800,
+   "Crit": 5,
+   "MoveSpd": 10
+  },
+  "nota": "Cave of the Conqueror Collection — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_power_of_the_conqueror",
+  "nome": "Power of the Conqueror",
+  "ef": {
+   "Attr": 20,
+   "Crit": 7,
+   "MoveSpd": 10
+  },
+  "nota": "Cave of the Conqueror Collection — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_bloody_sky_of_the_conqueror_hg4",
+  "nome": "Bloody Sky of the Conqueror (HG4)",
+  "ef": {
+   "Attr": 25,
+   "Crit": 12,
+   "MoveSpd": 15,
+   "WD": 10,
+   "CritDmg": 5
+  },
+  "nota": "Cave of the Conqueror Collection (Cheng 4 Heaven's Gate) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_bloody_sky_of_the_conqueror_hg9",
+  "nome": "Bloody Sky of the Conqueror (HG9)",
+  "ef": {
+   "Attr": 35,
+   "Crit": 15,
+   "MoveSpd": 20,
+   "WD": 15,
+   "CritDmg": 10
+  },
+  "nota": "Cave of the Conqueror Collection (Cheng 9 Heaven's Gate) — mesmo nome do anterior no guia — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_killer_of_shuan_mian",
+  "nome": "Killer of Shuan Mian / Killer of Meng Mian",
+  "ef": {
+   "Def": 50,
+   "CKDef": 50,
+   "ARPct": 2,
+   "CKARPct": 2,
+   "Crit": 3
+  },
+  "nota": "Killer Epithet — Choice of Fate — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_killer_of_shao_yu_lang",
+  "nome": "Killer of Shao Yu-Lang / Killer of Mei San-he",
+  "ef": {
+   "Def": 70,
+   "CKDef": 70,
+   "ARPct": 3,
+   "CKARPct": 3,
+   "Crit": 4
+  },
+  "nota": "Killer Epithet — Judgement of Hell — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_killer_of_beasts",
+  "nome": "Killer of Beasts / Killer of Ghosts",
+  "ef": {
+   "DmgFlat": 100,
+   "CKDmgFlat": 100,
+   "ARPct": 5,
+   "CKARPct": 5,
+   "Crit": 5
+  },
+  "nota": "Killer Epithet — Wild Tower / Mansion of Silver Coin — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_black_dragon_fall_and_rise",
+  "nome": "Black Dragon Fall and Rise / Yellow Dragon Sword of Collapse",
+  "ef": {
+   "DmgFlat": 150,
+   "CKDmgFlat": 150,
+   "ARPct": 6,
+   "CKARPct": 6,
+   "Crit": 6
+  },
+  "nota": "Killer Epithet — Beast Tower / Mansion of Golden Coin — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_declining_sun",
+  "nome": "Declining Sun",
+  "ef": {
+   "DmgFlat": 200,
+   "CKDmgFlat": 200,
+   "ARPct": 7,
+   "CKARPct": 7,
+   "Crit": 7
+  },
+  "nota": "Killer Epithet — School of Rising Sun — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_killer_of_true_general_wei",
+  "nome": "Killer of True General Wei",
+  "ef": {
+   "Crit": 10,
+   "PhysDmgPct": 3,
+   "CKDmgPct": 3,
+   "CritDmg": 7,
+   "Life": 200
+  },
+  "nota": "Killer Epithet — Conqueror Cave — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_killer_of_shen_mo",
+  "nome": "Killer of Shen Mo",
+  "ef": {
+   "ARPct": 20,
+   "CKARPct": 20,
+   "MoveSpd": 5
+  },
+  "nota": "Killer Epithet — Jinan/Datong. 'Speed' como Move Speed — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_sealed_punisher_of_snow_spirit_leader",
+  "nome": "[Sealed] Punisher of Snow Spirit Leader",
+  "ef": {
+   "DmgFlat": 170
+  },
+  "nota": "Killer Epithet — North Sea Icy Palace. Também Defence +10% (sem chave) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_sealed_punisher_of_gold_spirit_leader",
+  "nome": "[Sealed] Punisher of Gold Spirit Leader",
+  "ef": {
+   "Crit": 6
+  },
+  "nota": "Killer Epithet. Também Dodge +6% (sem chave) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_sealed_punisher_of_ice_spirit_leader",
+  "nome": "[Sealed] Punisher of Ice Spirit Leader",
+  "ef": {
+   "MoveSpd": 5,
+   "CKDmgFlat": 150
+  },
+  "nota": "Killer Epithet — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_sealed_punisher_of_silver_spirit_leader",
+  "nome": "[Sealed] Punisher of Silver Spirit Leader",
+  "ef": {
+   "VitalPct": 10,
+   "ARPct": 6,
+   "CKARPct": 6
+  },
+  "nota": "Killer Epithet — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_sealed_conqueror_of_north_sea",
+  "nome": "[Sealed] Conqueror of North Sea",
+  "ef": {
+   "MoveSpd": 5,
+   "ARPct": 6,
+   "CKARPct": 6,
+   "Crit": 6
+  },
+  "nota": "Killer Epithet. Também Defence +10% (sem chave) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_golden_wind_smasher",
+  "nome": "Golden Wind Smasher",
+  "ef": {
+   "PCKDmg": 700,
+   "WD": 10,
+   "CritDmg": 3,
+   "Crit": 12
+  },
+  "nota": "Killer Epithet — boss de Loulan Dungeon — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_blood_writing_threat",
+  "nome": "Blood Writing Threat",
+  "ef": {
+   "PCKDmg": 700,
+   "WD": 15,
+   "CritDmg": 5,
+   "Crit": 15
+  },
+  "nota": "Killer Epithet — boss de Loulan Dungeon — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_exceptional_northern",
+  "nome": "Exceptional Northern",
+  "ef": {
+   "DmgFlat": 700,
+   "CKDmgFlat": 700,
+   "ARPct": 10,
+   "CKARPct": 10,
+   "Crit": 12
+  },
+  "nota": "Killer Epithet — rainha do North Sea Icy Palace — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_loulan_conqueror",
+  "nome": "Loulan Conqueror",
+  "ef": {
+   "PCKDef": 200,
+   "WDflat": 200,
+   "Life": 1000,
+   "Vital": 1000
+  },
+  "nota": "Loulan Epithet (7 dias). Também Physical/CK Attack +15% (sem chave exata) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_loulan_twins_of_jiangnan_executioner",
+  "nome": "Loulan Twins of Jiangnan Executioner",
+  "ef": {
+   "PhysRefl": 8,
+   "AbsHP": 0.3,
+   "AbsVE": 0.1,
+   "Life": 1500
+  },
+  "nota": "Loulan Epithet (7 dias) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_loulan_captain_executioner",
+  "nome": "Loulan Captain Executioner",
+  "ef": {
+   "Attr": 15,
+   "DmgFlat": 150,
+   "CritDodge": 10,
+   "Life": 500,
+   "Vital": 500
+  },
+  "nota": "Loulan Epithet (7 dias) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_loulan_dark_blood_executioner",
+  "nome": "Loulan Dark Blood Executioner",
+  "ef": {
+   "Attr": 15,
+   "CKDmgFlat": 150,
+   "CritDodge": 10,
+   "Life": 500,
+   "Vital": 500
+  },
+  "nota": "Loulan Epithet (7 dias) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_loulan_beast_fighter",
+  "nome": "Loulan Beast Fighter",
+  "ef": {
+   "PhysRefl": 5,
+   "CKRefl": 5,
+   "AbsHP": 0.2,
+   "AbsVE": 0.2,
+   "Life": 1500
+  },
+  "nota": "Loulan Epithet (7 dias) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_loulan_knife_of_white_executioner",
+  "nome": "Loulan Knife of White Executioner",
+  "ef": {
+   "DmgFlat": 500,
+   "WDflat": 300,
+   "Life": 1000,
+   "Vital": 2000,
+   "AbsHP": 0.5
+  },
+  "nota": "Loulan Epithet (7 dias) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_loulan_gongsunga_executioner",
+  "nome": "Loulan Gongsunga Executioner",
+  "ef": {
+   "CKDmgFlat": 500,
+   "WDflat": 300,
+   "Life": 2000,
+   "Vital": 1000,
+   "AbsVE": 0.3
+  },
+  "nota": "Loulan Epithet (7 dias) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_loulan_demon_executioner",
+  "nome": "Loulan Demon Executioner",
+  "ef": {
+   "Refine": 30
+  },
+  "nota": "Loulan Epithet (7 dias). Também Physical/CK Attack +15% (sem chave exata) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_loulan_sima_executioner",
+  "nome": "Loulan Sima Executioner",
+  "ef": {
+   "CKRefl": 8,
+   "AbsHP": 0.1,
+   "AbsVE": 0.3,
+   "Life": 1500
+  },
+  "nota": "Loulan Epithet (7 dias) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_loulan_annihilator",
+  "nome": "Loulan Annihilator",
+  "ef": {
+   "AbsHP": 0.5,
+   "AbsVE": 0.5,
+   "Life": 2000,
+   "Vital": 2000
+  },
+  "nota": "Loulan Epithet (15 dias). Também Physical/CK Attack +15% e Physical/CK Defence +15% (sem chave exata) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_guardian_of_southern_region",
+  "nome": "Guardian of Southern Region",
+  "ef": {
+   "Crit": 20,
+   "CritDmg": 10,
+   "AbsVE": 1.3,
+   "AbsHP": 1.3
+  },
+  "nota": "Kunlun Epithet (7 dias) — Phoenix — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_guardian_of_eastern_region_silver_tiger",
+  "nome": "Guardian of Eastern Region (Silver Tiger)",
+  "ef": {
+   "Crit": 10,
+   "CritDmg": 25,
+   "WD": 10,
+   "AbsHP": 2
+  },
+  "nota": "Kunlun Epithet (7 dias) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_thousand_year_fox_guardian_of_eastern_region",
+  "nome": "Thousand Year Fox (Guardian of Eastern Region)",
+  "ef": {
+   "Attr": 40,
+   "Crit": 20,
+   "CritDmg": 25,
+   "AbsVE": 2,
+   "AbsHP": 2
+  },
+  "nota": "Kunlun Epithet (7 dias) — o guia repete o nome 'Guardian of Eastern Region'; pelo texto seguinte é o epíteto 'Thousand Year Fox' — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_immune_to_deadly_poison",
+  "nome": "Immune to Deadly Poison",
+  "ef": {
+   "Res": 100,
+   "Crit": 15,
+   "CritDmg": 10,
+   "AbsHP": 1.5,
+   "LifePct": 15
+  },
+  "nota": "Kunlun Epithet (7 dias) — Demon Faced Queen — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_great_heaven_kunlun",
+  "nome": "Great Heaven : Kunlun",
+  "ef": {
+   "Attr": 50,
+   "Refine": 50
+  },
+  "nota": "Kunlun Epithet (7 dias) — Guia de jogador Fullneo (fórum oficial, Game Guides), Jan/2016 — confiança média. Valores da versão GamesCampus/KR de 2016; podem ter mudado no Awaken atual",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "h15_ep_endless_love_hope",
+  "nome": "Endless Love - Hope",
+  "ef": {
+   "Life": 13000,
+   "Cooldown": 20,
+   "Crit": 60,
+   "CritDmg": 70,
+   "WD": 260
+  },
+  "nota": "North Sea Icy Palace — adicionado em 18/12/2018 (oficial, tooltip). Lista com rolagem: 5 linhas visíveis, possivelmente completa",
+  "fonte": "https://forums.playredfox.com/index.php?threads/north-sea-icy-palace.45012/"
+ },
+ {
+  "id": "h15_ep_endless_love_faith",
+  "nome": "Endless Love - Faith",
+  "ef": {
+   "Life": 12000,
+   "AtkSpd": 35,
+   "Crit": 70,
+   "CritDmg": 60,
+   "WD": 275
+  },
+  "nota": "North Sea Icy Palace — adicionado em 18/12/2018 (oficial, tooltip)",
+  "fonte": "https://forums.playredfox.com/index.php?threads/north-sea-icy-palace.45012/"
+ },
+ {
+  "id": "h15_ep_unbreakerable_body",
+  "nome": "Unbreakerable Body",
+  "ef": {
+   "Res": 120,
+   "LifePct": 17,
+   "Crit": 17,
+   "CritDmg": 12
+  },
+  "nota": "Potala Fortress Purple (boss), out/2017 — grafia do jogo 'Unbreakerable'. Lista rolável: pode haver texto acima (descrição) — tooltip oficial",
+  "fonte": "https://forums.playredfox.com/index.php?threads/potala-palace-last-updated-6-19-18.38711/"
+ },
+ {
+  "id": "h15_ep_diamond_art_of_protection",
+  "nome": "Diamond Art of Protection",
+  "ef": {
+   "Res": 150,
+   "LifePct": 20,
+   "Crit": 20,
+   "CritDmg": 15
+  },
+  "nota": "Potala Fortress Green (boss), 2018 — tooltip oficial",
+  "fonte": "https://forums.playredfox.com/index.php?threads/potala-palace-last-updated-6-19-18.38711/"
+ },
+ {
+  "id": "h15_ep_unconquerable_strength",
+  "nome": "Unconquerable Strength",
+  "ef": {
+   "Res": 200,
+   "LifePct": 25,
+   "Crit": 25,
+   "CritDmg": 20
+  },
+  "nota": "Potala Fortress Red (boss), 2018 — tooltip oficial",
+  "fonte": "https://forums.playredfox.com/index.php?threads/potala-palace-last-updated-6-19-18.38711/"
+ },
+ {
+  "id": "h15_ep_mighty_strength",
+  "nome": "Mighty Strength",
+  "ef": {
+   "Res": 160,
+   "LifePct": 21,
+   "Crit": 21,
+   "CritDmg": 16,
+   "AbsHP": 0.1
+  },
+  "nota": "Potala Fortress — Road to Enlightenment, jun/2018 — tooltip oficial",
+  "fonte": "https://forums.playredfox.com/index.php?threads/potala-palace-last-updated-6-19-18.38711/"
+ },
+ {
+  "id": "h15_ep_close_to_immortal",
+  "nome": "Close to Immortal",
+  "ef": {
+   "Res": 210,
+   "LifePct": 26,
+   "Crit": 26,
+   "CritDmg": 21,
+   "AbsHP": 0.2
+  },
+  "nota": "Potala Fortress — Road to Enlightenment, jun/2018 — tooltip oficial",
+  "fonte": "https://forums.playredfox.com/index.php?threads/potala-palace-last-updated-6-19-18.38711/"
+ },
+ {
+  "id": "h15_ep_invincible_strength",
+  "nome": "Invincible Strength",
+  "ef": {
+   "Res": 280,
+   "LifePct": 33,
+   "Crit": 33,
+   "CritDmg": 28,
+   "AbsHP": 0.3
+  },
+  "nota": "Potala Fortress — Road to Enlightenment, jun/2018 — tooltip oficial",
+  "fonte": "https://forums.playredfox.com/index.php?threads/potala-palace-last-updated-6-19-18.38711/"
+ }
+]

@@ -1,0 +1,66 @@
+{
+ "contribuicao_id": "5eb00000-0000-4000-8000-000000000001",
+ "legivel": true,
+ "itens": [
+  {
+   "imagem": "1.png",
+   "nome": "[Mystic Sea] Black Iron Scale Helm (M)",
+   "tipo": "Hat",
+   "classes": [
+    "vagabond"
+   ],
+   "genero": "M",
+   "refino_ref": 0,
+   "linhas": [
+    "60/1000 of Damage absorbed into Life",
+    "All Resistance increases by 2000",
+    "Physical/Chi Kung Damage reflection 55% increase",
+    "Physical/Chi Kung Damage increases by 8500",
+    "Physical/Chi Kung Damage 40% increase"
+   ],
+   "linhas_base": [
+    "Dodge +10",
+    "Durability (260 / 260)",
+    "Requires 12 of Heavenly Immortal",
+    "Possible to combine an item(2/4)"
+   ],
+   "set": {
+    "nome": "[Mystic Sea] Black Iron Scale (M)",
+    "membros": [
+     "[Mystic Sea] Black Iron Scale Helm (M)",
+     "[Mystic Sea] Black Iron Scale Armor (M)",
+     "[Mystic Sea] Black Iron Scale Pants (M)",
+     "[Mystic Sea] Black Iron Scale Gloves (M)",
+     "[Mystic Sea] Black Iron Scale Boots (M)"
+    ],
+    "ativacao": null
+   },
+   "linhas_set": [
+    "All Attribution increases by 500",
+    "Attack Speed increases by 100.0%",
+    "Reduce Skill Cooldown/Recast by 50.0%",
+    "Maximum Life increases by 15000",
+    "All Resistance increases by 2000",
+    "Critical Rate increases by 18000/10000",
+    "Maximum Life increases by 15000",
+    "Damage increases by 50% on Critical Hit",
+    "All Resistance increases by 2%",
+    "Maximum Life increases by 15000",
+    "Physical/Chi Kung Damage increases by 18000",
+    "Weapon Damage increased by 80%",
+    "Maximum Life increases by 15000",
+    "Damage increases by 80% on Critical Hit",
+    "All Resistance increases by 3000",
+    "All Resistance increases by 3%"
+   ],
+   "icone": {
+    "x": 6,
+    "y": 8,
+    "w": 30,
+    "h": 30
+   },
+   "confianca": 0.95,
+   "obs": "Tipo no jogo: Vagabond Hat Male. 2 slots de ornamento. Caixa do set em cinza (inativa no print)."
+  }
+ ]
+}

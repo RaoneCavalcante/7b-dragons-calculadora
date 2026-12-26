@@ -1,0 +1,13 @@
+{
+ "formato": "calc9d-pacote",
+ "versao_formato": 3,
+ "versao": "2026.12.25",
+ "id": "orn-extra-dez2026",
+ "nome": "Ornamentos extras (prints dez/2026)",
+ "depende": [
+  "base"
+ ],
+ "ornamentos": {
+  "$arquivo": "ornaments.json"
+ }
+}

@@ -1,0 +1,44 @@
+[
+ {
+  "id": "orn_res",
+  "nome": "Ornamento YYSB 1.000 / Resist. 2.000",
+  "alvo": "roupa",
+  "ef_roupa": {
+   "YYSB": 1000,
+   "Res": 2000
+  }
+ },
+ {
+  "id": "orn_arma",
+  "nome": "Ornamento P/CK Dmg 7.500 / YYSB 2.500",
+  "alvo": "arma",
+  "ef_arma": {
+   "PCKDmg": 7500,
+   "YYSB": 2500
+  }
+ },
+ {
+  "id": "xmas_bead",
+  "nome": "Christmas Bead",
+  "alvo": "ambos",
+  "ef_arma": {
+   "YYSB": 1250
+  },
+  "ef_roupa": {
+   "Res": 850
+  }
+ },
+ {
+  "id": "xmas_snow",
+  "nome": "Christmas Snow Bead",
+  "alvo": "ambos",
+  "ef_arma": {
+   "YYSB": 3500,
+   "CritDmg": 30
+  },
+  "ef_roupa": {
+   "Res": 2500,
+   "Life": 2500
+  }
+ }
+]

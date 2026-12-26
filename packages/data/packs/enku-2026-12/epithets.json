@@ -1,0 +1,28 @@
+[
+ {
+  "id": "ek_2024_summer",
+  "nome": "2024 Summer",
+  "ef": {
+   "Life": 30000,
+   "CritDmg": 150,
+   "WD": 150,
+   "Crit": 100,
+   "Drop": 350
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Epithets\", simulador a=3654. Linhas do site: Max Life: 30,000; Critical Damage: 150%; Weapon Damage (%): 150%; Critical Rate (%): 10%; Item Drop Rate: 350%.",
+  "fonte": "https://9dragons.enku-mido.com/items/2024-summer/"
+ },
+ {
+  "id": "ek_ghost_soul",
+  "nome": "Ghost Soul",
+  "ef": {
+   "Life": 32000,
+   "CritDmg": 250,
+   "Res": 5000,
+   "YYSB": 6000,
+   "ResPct": 10
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Epithets\", simulador a=3781. Linhas do site: Max Life: 32,000; Critical Damage: 250%; All Resistance: 5,000; YYSB Damage: 6,000; All Resistence (%): 10%.",
+  "fonte": "https://9dragons.enku-mido.com/items/ghost-soul/"
+ }
+]

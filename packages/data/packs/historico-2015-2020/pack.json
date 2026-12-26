@@ -1,0 +1,37 @@
+{
+ "formato": "calc9d-pacote",
+ "versao_formato": 3,
+ "id": "historico-2015-2020",
+ "nome": "Histórico Redfox 2015–2020",
+ "versao": "2026.12.23",
+ "depende": [
+  "base"
+ ],
+ "tipos_arma": [
+  "Gloves"
+ ],
+ "sets": {
+  "$arquivo": "sets.json"
+ },
+ "itens": {
+  "$arquivo": "items.json"
+ },
+ "ornamentos": {
+  "$arquivo": "ornaments.json"
+ },
+ "epithets": {
+  "$arquivo": "epithets.json"
+ },
+ "remover": {
+  "epithets": [
+   "ep_0",
+   "ep_1",
+   "ep_4",
+   "ep_15",
+   "ep_16",
+   "ep_17",
+   "ep_18",
+   "ep_rising"
+  ]
+ }
+}

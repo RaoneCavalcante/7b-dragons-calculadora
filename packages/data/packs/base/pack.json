@@ -1,0 +1,50 @@
+{
+ "formato": "calc9d-pacote",
+ "versao_formato": 3,
+ "id": "base",
+ "nome": "Base — itens e regras medidos no jogo",
+ "versao": "2026.12.22",
+ "data": "2026-12-22",
+ "descricao": "Itens, conjuntos, ornamentos, epithets, pets e band lidos dos prints do jogo. Efeitos das peças incluem o refino de referência (roupas +15, lança +18 com scroll +2).",
+ "tipos_arma": [
+  "Spear",
+  "Axe",
+  "Sword",
+  "Saber",
+  "Staff",
+  "Polearm",
+  "Bracer",
+  "Wheel",
+  "Dagger",
+  "Fan",
+  "Bow",
+  "Outro"
+ ],
+ "classes": {
+  "$arquivo": "classes.json"
+ },
+ "sets": {
+  "$arquivo": "sets.json"
+ },
+ "itens": {
+  "$arquivo": "items.json"
+ },
+ "ornamentos": {
+  "$arquivo": "ornaments.json"
+ },
+ "epithets": {
+  "$arquivo": "epithets.json"
+ },
+ "pets": {
+  "$arquivo": "pets.json"
+ },
+ "pet_comuns": {
+  "$arquivo": "pet-commons.json"
+ },
+ "band": {
+  "$arquivo": "band.json"
+ },
+ "refino": {
+  "$arquivo": "refine.json"
+ }
+}

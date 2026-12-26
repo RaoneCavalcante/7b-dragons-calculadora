@@ -1,0 +1,836 @@
+{
+ "nome_original": "Base — medições do personagem de referência",
+ "calibracao": {
+  "nome": "Personagem de referência (tela C completa, 22/12/2026)",
+  "build": {
+   "chi": {
+    "Str": 8,
+    "Ess": 60,
+    "Wis": 295,
+    "Con": 345,
+    "Dex": 390
+   },
+   "v": 3,
+   "nome": "Personagem de referência (atual)",
+   "sealed": {
+    "Belonging1": {
+     "lines": [
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      }
+     ]
+    },
+    "Belonging2": {
+     "lines": [
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      }
+     ]
+    },
+    "R1": {
+     "lines": [
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      }
+     ]
+    },
+    "R2": {
+     "lines": [
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      }
+     ]
+    },
+    "R3": {
+     "lines": [
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      }
+     ]
+    },
+    "R4": {
+     "lines": [
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      }
+     ]
+    },
+    "R5": {
+     "lines": [
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      }
+     ]
+    },
+    "R6": {
+     "lines": [
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      }
+     ]
+    },
+    "R7": {
+     "lines": [
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      }
+     ]
+    },
+    "R8": {
+     "lines": [
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      }
+     ]
+    },
+    "R9": {
+     "lines": [
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      }
+     ]
+    },
+    "R10": {
+     "lines": [
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      }
+     ]
+    },
+    "R11": {
+     "lines": [
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      }
+     ]
+    },
+    "R12": {
+     "lines": [
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      }
+     ]
+    },
+    "R13": {
+     "lines": [
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      }
+     ]
+    },
+    "R14": {
+     "lines": [
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      }
+     ]
+    },
+    "R15": {
+     "lines": [
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      }
+     ]
+    },
+    "R16": {
+     "lines": [
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      },
+      {
+       "opt": "yin_pct",
+       "grade": "highest",
+       "val": 7
+      }
+     ]
+    }
+   },
+   "slots": {
+    "arma": "spear",
+    "arma2": "sword",
+    "Hat": "ds_hat",
+    "Jacket": "ds_jacket",
+    "Pants": "ds_pants",
+    "Boots": "ds_boots",
+    "Wristbands": "ds_wrist",
+    "Deco": "xmas_deco",
+    "Bag1": "red_bag1",
+    "Bag2": "red_bag2",
+    "Bag3": "azure3",
+    "Bag4": "azure4",
+    "Belonging1": "hohyang",
+    "Belonging2": "chulmok",
+    "R1": "dd_emblem",
+    "R2": "dd_orb",
+    "R3": "book",
+    "R4": "ice_jewel",
+    "R5": "sr_lantern",
+    "R6": "sr_fan",
+    "R7": "seo_hairpin",
+    "R8": "tp_hairpin",
+    "R9": "hainan_seal",
+    "R10": "hainan_sheath",
+    "R11": "bs_pendant",
+    "R12": "bs_ring",
+    "R13": "dd_gold",
+    "R14": "dd_iron",
+    "R15": "bs_beads",
+    "R16": "frozen_carp"
+   },
+   "orn": {
+    "arma": [
+     "orn_arma",
+     "orn_arma",
+     "orn_arma",
+     "orn_arma"
+    ],
+    "Hat": [
+     "orn_res",
+     "orn_res",
+     "orn_res",
+     "orn_res"
+    ],
+    "Jacket": [
+     "orn_res",
+     "orn_res",
+     "orn_res",
+     "orn_res"
+    ],
+    "Pants": [
+     "orn_res",
+     "orn_res",
+     "orn_res",
+     "orn_res"
+    ],
+    "Boots": [
+     "orn_res",
+     "orn_res",
+     "orn_res",
+     "orn_res"
+    ],
+    "Wristbands": [
+     "orn_res",
+     "orn_res",
+     "orn_res",
+     "orn_res"
+    ],
+    "Deco": [
+     "",
+     ""
+    ]
+   },
+   "epithet": "abyssal",
+   "elixir": {
+    "Str": [
+     500,
+     400,
+     4,
+     3,
+     0,
+     0,
+     3,
+     5,
+     6,
+     0
+    ],
+    "Ess": [
+     500,
+     500,
+     -3,
+     -9,
+     3,
+     6,
+     5,
+     6,
+     -11,
+     -11
+    ],
+    "Wis": [
+     500,
+     500,
+     4,
+     -5,
+     3,
+     4,
+     3,
+     6,
+     -3,
+     -12
+    ],
+    "Con": [
+     500,
+     500,
+     1,
+     2,
+     5,
+     5,
+     3,
+     3,
+     4,
+     -12
+    ],
+    "Dex": [
+     500,
+     400,
+     4,
+     4,
+     -8,
+     4,
+     6,
+     6,
+     -13,
+     -12
+    ]
+   },
+   "band": {
+    "b_yysb": 2,
+    "b_life": 1,
+    "b_exp": 5,
+    "b_drop": 5,
+    "b_create": 5
+   },
+   "guardian": {
+    "pet": "none",
+    "skills": []
+   },
+   "comrade": {
+    "Res": [
+     23736,
+     23627,
+     23627,
+     23627
+    ],
+    "LifeTransfer": 10000,
+    "VitalTransfer": 5000
+   },
+   "refino": {
+    "arma": 18,
+    "Hat": 15,
+    "Jacket": 15,
+    "Pants": 15,
+    "Wristbands": 15,
+    "Boots": 15
+   },
+   "scroll": {
+    "arma": 2
+   }
+  },
+  "tela": {
+   "Str": 11422,
+   "Ess": 11533,
+   "Wis": 11905,
+   "Con": 11991,
+   "Dex": 11980,
+   "Life": 1088216,
+   "Vital": 547830,
+   "CKDmg": 1305931,
+   "AR": 223985,
+   "Def": 172374,
+   "Dodge": 157187,
+   "CKAR": 287289,
+   "CKDef": 210177,
+   "CKDodge": 207971,
+   "Crit": 3690,
+   "CritDmg": 5090,
+   "CritDef": 4985,
+   "WD": 4210,
+   "AbsHP": 43,
+   "AbsVE": 7,
+   "AtkSpd": 100,
+   "CastTime": 50,
+   "Cooldown": 50,
+   "PhysRefl": 100,
+   "CKRefl": 50,
+   "CKReflDown": 55,
+   "CC": 100,
+   "MoveSpd": 125,
+   "PvpDef": 45,
+   "BlockC": 3000,
+   "Yin": 381837,
+   "Yang": 381679,
+   "Soul": 381679,
+   "Body": 381998
+  }
+ }
+}

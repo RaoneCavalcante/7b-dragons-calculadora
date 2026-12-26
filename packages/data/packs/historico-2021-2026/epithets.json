@@ -1,0 +1,98 @@
+[
+ {
+  "id": "ep_black_dragon_slayer",
+  "nome": "Black Dragon Slayer",
+  "ef": {
+   "YYSB": 10000,
+   "CritDmg": 500,
+   "WD": 200,
+   "Res": 10000,
+   "ResPct": 20
+  },
+  "fonte": "https://forums.playredfox.com/index.php?threads/blood-of-iron-chapter-9.59467/",
+  "nota": "Quest [Blood of Iron] Dragon Slaying Hero 3 (jan/2026)",
+  "thumb": "thumbs/793bd9143e2f304f.webp"
+ },
+ {
+  "id": "ep_moonlight",
+  "nome": "Moonlight",
+  "ef": {
+   "Life": 30000,
+   "WD": 100,
+   "CritDmg": 150,
+   "Crit": 100,
+   "PCKDmg": 5000
+  },
+  "fonte": "https://forums.playredfox.com/index.php?threads/moon-temple.57716/",
+  "nota": "Moon Temple (ago/2024), Moon Temple Blessing Box",
+  "thumb": "thumbs/b48bacf7fe6c89ac.webp"
+ },
+ {
+  "id": "ep_lord_fierce_flames",
+  "nome": "Lord of Fierce Flames (Flame Lord)",
+  "ef": {
+   "WD": 100,
+   "CritDmg": 200,
+   "Life": 32000,
+   "Res": 3000,
+   "YYSB": 3000
+  },
+  "fonte": "https://forums.playredfox.com/index.php?threads/hefei-heatwave.59197/",
+  "nota": "Hefei Heatwave (ago/2025). Ícone = banner do epithet.",
+  "thumb": "thumbs/38520e36e47a95f8.webp"
+ },
+ {
+  "id": "ep_ghost_ship_abyss",
+  "nome": "Ghost Ship of the Abyss",
+  "ef": {
+   "Create": 80,
+   "Drop": 150,
+   "Exp": 150
+  },
+  "fonte": "https://forums.playredfox.com/index.php?threads/ghost-ship-of-the-abyss.57160/",
+  "nota": "Ghost Ship of the Abyss (mai/2024), pacote do Marketplace. Epithet de aventura (farm). Ícone = banner.",
+  "thumb": "thumbs/124a09c0b8a2708c.webp"
+ },
+ {
+  "id": "ep_ghost_star_2024",
+  "nome": "2024 Ghost Star",
+  "ef": {
+   "CritDmg": 180,
+   "CritDef": 50,
+   "Crit": 100,
+   "Life": 30000,
+   "PCKDmg": 10000
+  },
+  "fonte": "https://forums.playredfox.com/index.php?threads/ghost-festival.57928/",
+  "nota": "Ghost Festival (out/2024), Soul Reaper Treasure Box.",
+  "thumb": "thumbs/88d4d3260f6058a3.webp"
+ },
+ {
+  "id": "ep_ghost_slayer",
+  "nome": "Ghost Slayer",
+  "ef": {
+   "YYSB": 5000,
+   "Crit": 200,
+   "CritDmg": 300,
+   "CritDef": 150,
+   "WD": 180
+  },
+  "fonte": "https://forums.playredfox.com/index.php?threads/ghost-festival.57928/",
+  "nota": "Ghost Festival (out/2024), Yaksha Treasure Chest; também [Thanksgiving] Dark Dragon Treasure Box (2025). Captura pode ter cortado linhas finais.",
+  "thumb": "thumbs/9aa44169b381ee5c.webp"
+ },
+ {
+  "id": "ep_flourishing_spring",
+  "nome": "Flourishing Spring Blossoms",
+  "ef": {
+   "WD": 70,
+   "Res": 2000,
+   "CritDmg": 60,
+   "Crit": 60,
+   "Life": 10000
+  },
+  "fonte": "https://forums.playredfox.com/index.php?threads/frozen-forest.56893/",
+  "nota": "Frozen Forest (mar/2024), Seo Hwarang Resource. Painel com barra de rolagem: pode haver linhas abaixo de Life não visíveis. Existe versão melhorada -Open- (Spring Equinox Box) sem stats publicados.",
+  "thumb": "thumbs/4dd72e149790e3cf.webp"
+ }
+]

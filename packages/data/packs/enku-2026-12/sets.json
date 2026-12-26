@@ -1,0 +1,732 @@
+{
+ "ek_set_cherry_blossom_hopeful": {
+  "nome": "Cherry Blossom Hopeful",
+  "categoria": "relic",
+  "ativacao": {
+   "1": 3,
+   "2": 5,
+   "3": 9
+  },
+  "linhas": [
+   {
+    "Res": 4750
+   },
+   {
+    "PhysRefl": 49
+   },
+   {
+    "CKRefl": 49
+   },
+   {
+    "Crit": 150
+   },
+   {
+    "PvpOffset": 27
+   },
+   {
+    "CritDmg": 250
+   },
+   {
+    "YangDmg": 30000
+   },
+   {
+    "YYSB": 4500
+   },
+   {
+    "WD": 250
+   }
+  ],
+  "nota": "Fonte: https://9dragons.enku-mido.com/sets/cherry-blossom-hopeful/ (\"Unlocked bonus tiers are added together\"). Peças: Cherry Blossom Hopeful Bracelet; Cherry Blossom Hopeful Earring; Cherry Blossom Hopeful Necklace. Faixa 2: \"Block Rate: 3,600\": unidade incerta (BlockC do motor é absoluto) — não lançado.",
+  "fonte": "https://9dragons.enku-mido.com/sets/cherry-blossom-hopeful/"
+ },
+ "ek_set_seo_hwarang": {
+  "nome": "Seo Hwarang",
+  "categoria": "relic",
+  "ativacao": {
+   "2": 6
+  },
+  "linhas": [
+   {
+    "DmgFlat": 24000
+   },
+   {
+    "CKDmgFlat": 14000
+   },
+   {
+    "Life": 28000
+   },
+   {
+    "YYSB": 13000
+   },
+   {
+    "CritDmg": 120
+   },
+   {
+    "Crit": 120
+   }
+  ],
+  "nota": "Fonte: https://9dragons.enku-mido.com/sets/seo-hwarang/ (\"Unlocked bonus tiers are added together\"). Peças: Seo Hwarang's Hairpin; Third Princess' Hairpin. Faixa 2: Damage Increase 24000 / CK Damage Increase 14000 (diferentes) → DmgFlat/CKDmgFlat.",
+  "fonte": "https://9dragons.enku-mido.com/sets/seo-hwarang/"
+ },
+ "ek_set_faded_black_rabbit_statue_dark": {
+  "nome": "Faded Rabbit (Dark)",
+  "categoria": "relic",
+  "ativacao": {
+   "1": 3
+  },
+  "linhas": [
+   {
+    "PCKDmg": 13000
+   },
+   {
+    "Res": 5000
+   },
+   {
+    "YYSB": 5000
+   }
+  ],
+  "nota": "Fonte: https://9dragons.enku-mido.com/sets/faded-black-rabbit-statue-dark/ (\"Unlocked bonus tiers are added together\"). Peças: Faded Black Rabbit Statue (Dark).",
+  "fonte": "https://9dragons.enku-mido.com/sets/faded-black-rabbit-statue-dark/"
+ },
+ "ek_set_dark_aura_rabbit_statue_dark": {
+  "nome": "Rabbit (Dark)",
+  "categoria": "relic",
+  "ativacao": {
+   "1": 3
+  },
+  "linhas": [
+   {
+    "PCKDmg": 15000
+   },
+   {
+    "Res": 5000
+   },
+   {
+    "YYSB": 6000
+   }
+  ],
+  "nota": "Fonte: https://9dragons.enku-mido.com/sets/dark-aura-rabbit-statue-dark/ (\"Unlocked bonus tiers are added together\"). Peças: Dark Aura Rabbit Statue (Dark).",
+  "fonte": "https://9dragons.enku-mido.com/sets/dark-aura-rabbit-statue-dark/"
+ },
+ "ek_set_dark_aura_rabbit_dark_high": {
+  "nome": "Rabbit (Dark, High)",
+  "categoria": "relic",
+  "ativacao": {
+   "2": 6
+  },
+  "linhas": [
+   {
+    "Exp": 24
+   },
+   {
+    "CritDmg": 270
+   },
+   {
+    "Crit": 160
+   },
+   {
+    "AbsHP": 4.5
+   },
+   {
+    "AbsVE": 4.5
+   },
+   {
+    "CC": 7
+   }
+  ],
+  "nota": "Fonte: https://9dragons.enku-mido.com/sets/dark-aura-rabbit-dark-high/ (\"Unlocked bonus tiers are added together\"). Peças: Black Rabbit Elder Costume (M/F High); Dark Aura Rabbit Statue (Dark, High). Faixa de 1 peça do site omitida: repete exatamente linhas que o site já lista nos atributos da própria Dark Aura Rabbit Statue (Dark, High) (All Resistance 5,500, YYSB 8,000, Damage/CK Damage 17,000). Só a faixa de 2 peças foi lançada.",
+  "fonte": "https://9dragons.enku-mido.com/sets/dark-aura-rabbit-dark-high/"
+ },
+ "ek_set_fullmoon": {
+  "nome": "[Full Moon] Moonlight",
+  "categoria": "relic",
+  "ativacao": {
+   "3": 8
+  },
+  "linhas": [
+   {
+    "PCKDmg": 30000
+   },
+   {
+    "PCKDef": 30000
+   },
+   {
+    "Attr": 500
+   },
+   {
+    "WD": 150
+   },
+   {
+    "Exp": 120
+   },
+   {
+    "CritDmg": 300
+   },
+   {
+    "CritDef": 300
+   },
+   {
+    "Drop": 120
+   }
+  ],
+  "nota": "Fonte: https://9dragons.enku-mido.com/sets/fullmoon/ (\"Unlocked bonus tiers are added together\"). Peças: [Full Moon] Moonlight Bracelet; [Full Moon] Moonlight Headband; [Full Moon] Moonlight Necklace.",
+  "fonte": "https://9dragons.enku-mido.com/sets/fullmoon/"
+ },
+ "ek_set_infinite_plate": {
+  "nome": "Infinite Plate",
+  "categoria": "relic",
+  "ativacao": {
+   "2": 3
+  },
+  "linhas": [
+   {
+    "Exp": 25
+   },
+   {
+    "CritDmg": 100
+   },
+   {
+    "Drop": 25
+   }
+  ],
+  "nota": "Fonte: https://9dragons.enku-mido.com/sets/infinite-plate/ (\"Unlocked bonus tiers are added together\"). Peças: Infinite Plate (High); Infinite Plate (Low).",
+  "fonte": "https://9dragons.enku-mido.com/sets/infinite-plate/"
+ },
+ "ek_set_blue_dragon_claw_ring_bone_necklace": {
+  "nome": "Blue Dragon Claw Ring / Bone Necklace",
+  "categoria": "relic",
+  "ativacao": {
+   "1": 3,
+   "2": 6
+  },
+  "linhas": [
+   {
+    "Life": 32000
+   },
+   {
+    "Attr": 500
+   },
+   {
+    "MoveSpd": 80
+   },
+   {
+    "CritDmg": 80
+   },
+   {
+    "WD": 130
+   },
+   {
+    "AbsHP": 6
+   }
+  ],
+  "nota": "Fonte: https://9dragons.enku-mido.com/sets/blue-dragon-claw-ring-bone-necklace/ (\"Unlocked bonus tiers are added together\"). Peças: Blue Dragon Bone Necklace; Blue Dragon Claw Ring.",
+  "fonte": "https://9dragons.enku-mido.com/sets/blue-dragon-claw-ring-bone-necklace/"
+ },
+ "ek_set_sun_guardian": {
+  "nome": "[Extreme] Sun Guardian",
+  "categoria": "relic",
+  "ativacao": {
+   "2": 6
+  },
+  "linhas": [
+   {
+    "PCKDmg": 15000
+   },
+   {
+    "Res": 5000
+   },
+   {
+    "Crit": 200
+   },
+   {
+    "CritDmg": 200
+   },
+   {
+    "CritDef": 300
+   },
+   {
+    "WD": 150
+   }
+  ],
+  "nota": "Fonte: https://9dragons.enku-mido.com/sets/sun-guardian/ (\"Unlocked bonus tiers are added together\"). Peças: [Extreme] Ring of the Sun Guardian; [Extreme] Plate of the Sun Guardian.",
+  "fonte": "https://9dragons.enku-mido.com/sets/sun-guardian/"
+ },
+ "ek_set_unsealed_red_earrings": {
+  "nome": "Unsealed Red Earrings",
+  "categoria": "relic",
+  "ativacao": {
+   "1": 1,
+   "2": 5
+  },
+  "linhas": [
+   {
+    "AbsHP": 3
+   },
+   {
+    "CritDmg": 100
+   },
+   {
+    "WD": 100
+   },
+   {
+    "Exp": 70
+   },
+   {
+    "Drop": 50
+   }
+  ],
+  "nota": "Fonte: https://9dragons.enku-mido.com/sets/unsealed-red-earrings/ (\"Unlocked bonus tiers are added together\"). Peças: Unsealed Red Earrings 1; Unsealed Red Earrings 2.",
+  "fonte": "https://9dragons.enku-mido.com/sets/unsealed-red-earrings/"
+ },
+ "ek_set_heavenly_demon_ring": {
+  "nome": "[Extreme] Heavenly Demon",
+  "categoria": "relic",
+  "ativacao": {
+   "1": 3,
+   "2": 6,
+   "3": 9
+  },
+  "linhas": [
+   {
+    "PCKDef": 30000
+   },
+   {
+    "WD": 150
+   },
+   {
+    "Res": 3000
+   },
+   {
+    "PCKDmg": 30000
+   },
+   {
+    "CritDmg": 150
+   },
+   {
+    "Exp": 150
+   },
+   {
+    "YYSB": 10000
+   },
+   {
+    "CritDef": 200
+   },
+   {
+    "Drop": 150
+   }
+  ],
+  "nota": "Fonte: https://9dragons.enku-mido.com/sets/heavenly-demon-ring/ (\"Unlocked bonus tiers are added together\"). Peças: [Extreme] Heavenly Demon Ring; [Extreme] Heavenly Demon Earing; [Extreme] Heavenly Demon Bracelet.",
+  "fonte": "https://9dragons.enku-mido.com/sets/heavenly-demon-ring/"
+ },
+ "ek_set_epic_jade_brooch": {
+  "nome": "[Epic] Jade Brooch",
+  "categoria": "relic",
+  "ativacao": {
+   "2": 3,
+   "3": 4,
+   "4": 7
+  },
+  "linhas": [
+   {
+    "Exp": 140
+   },
+   {
+    "Res": 5000
+   },
+   {
+    "Crit": 70
+   },
+   {
+    "YYSB": 10000
+   },
+   {
+    "CritDmg": 88
+   },
+   {
+    "Attr": 220
+   },
+   {
+    "Drop": 140
+   }
+  ],
+  "nota": "Fonte: https://9dragons.enku-mido.com/sets/epic-jade-brooch/ (\"Unlocked bonus tiers are added together\"). Peças: [Epic] Hu Yinling's Jade Brooch; [Epic] Seo Hwarang's Jade Brooch; [Epic] Seo Lu Hwa's Jade Brooch; [Epic] Three Princess's Jade Brooch.",
+  "fonte": "https://9dragons.enku-mido.com/sets/epic-jade-brooch/"
+ },
+ "ek_set_extreme_dragon_tiger": {
+  "nome": "[Extreme] Dragon Tiger",
+  "categoria": "relic",
+  "ativacao": {
+   "2": 8
+  },
+  "linhas": [
+   {
+    "PCKDmg": 25000
+   },
+   {
+    "Attr": 1000
+   },
+   {
+    "CritDmg": 300
+   },
+   {
+    "WD": 180
+   },
+   {
+    "CritDef": 250
+   },
+   {
+    "Drop": 150
+   },
+   {
+    "YYSB": 5000
+   },
+   {
+    "Res": 10000
+   }
+  ],
+  "nota": "Fonte: https://9dragons.enku-mido.com/sets/extreme-dragon-tiger/ (\"Unlocked bonus tiers are added together\"). Peças: [Extreme] Dragon Tiger Divine Token; [Extreme] Ring of the Dragon Tiger.",
+  "fonte": "https://9dragons.enku-mido.com/sets/extreme-dragon-tiger/"
+ },
+ "ek_set_dark_smoke": {
+  "nome": "Dark Smoke",
+  "categoria": "relic",
+  "ativacao": {
+   "2": 6,
+   "3": 11
+  },
+  "linhas": [
+   {
+    "PCKDmg": 30000
+   },
+   {
+    "PCKDef": 20000
+   },
+   {
+    "WD": 350
+   },
+   {
+    "Exp": 150
+   },
+   {
+    "Life": 32500
+   },
+   {
+    "Attr": 500
+   },
+   {
+    "Res": 10000
+   },
+   {
+    "YYSB": 15000
+   },
+   {
+    "CritDmg": 400
+   },
+   {
+    "CritDef": 400
+   },
+   {
+    "Drop": 250
+   }
+  ],
+  "nota": "Fonte: https://9dragons.enku-mido.com/sets/dark-smoke/ (\"Unlocked bonus tiers are added together\"). Peças: Dark Smoke Black Dragon Pauldrons; Dark Smoke Blood Crystal Necklace; Dark Smoke Soul Flask.",
+  "fonte": "https://9dragons.enku-mido.com/sets/dark-smoke/"
+ },
+ "ek_set_eulsa": {
+  "nome": "[True] Eulsa",
+  "categoria": "relic",
+  "ativacao": {
+   "1": 2,
+   "2": 7
+  },
+  "linhas": [
+   {
+    "Life": 30000
+   },
+   {
+    "Attr": 500
+   },
+   {
+    "CritDmg": 200
+   },
+   {
+    "Res": 20000
+   },
+   {
+    "WD": 200
+   },
+   {
+    "Crit": 200
+   },
+   {
+    "CritDef": 350
+   }
+  ],
+  "nota": "Fonte: https://9dragons.enku-mido.com/sets/eulsa/ (\"Unlocked bonus tiers are added together\"). Peças: [True] Eulsa's Ring; [True] Eulsa's Necklace.",
+  "fonte": "https://9dragons.enku-mido.com/sets/eulsa/"
+ },
+ "ek_set_iron_blood_hainan_black_dragon": {
+  "nome": "Iron Blood Hainan Black Dragon",
+  "categoria": "relic",
+  "ativacao": {
+   "1": 3,
+   "2": 6
+  },
+  "linhas": [
+   {
+    "Life": 32000
+   },
+   {
+    "Attr": 500
+   },
+   {
+    "MoveSpd": 80
+   },
+   {
+    "AbsHP": 6
+   },
+   {
+    "CritDmg": 80
+   },
+   {
+    "WD": 130
+   }
+  ],
+  "nota": "Fonte: https://9dragons.enku-mido.com/sets/iron-blood-hainan-black-dragon/ (\"Unlocked bonus tiers are added together\"). Peças: Iron Blood Hainan Black Dragon Hairpin; Iron Blood Hainan Sorcerer Mask.",
+  "fonte": "https://9dragons.enku-mido.com/sets/iron-blood-hainan-black-dragon/"
+ },
+ "ek_set_ultimate_soul_calming_bead_tablet": {
+  "nome": "[Ultimate] Soul Calming Bead/Tablet",
+  "categoria": "relic",
+  "ativacao": {
+   "2": 3
+  },
+  "linhas": [
+   {
+    "PCKDmg": 15000
+   },
+   {
+    "Exp": 150
+   },
+   {
+    "Drop": 150
+   }
+  ],
+  "nota": "Fonte: https://9dragons.enku-mido.com/sets/ultimate-soul-calming-bead-tablet/ (\"Unlocked bonus tiers are added together\"). Peças: [Ultimate] Soul Calming Bead; [Ultimate] Soul Calming Tablet.",
+  "fonte": "https://9dragons.enku-mido.com/sets/ultimate-soul-calming-bead-tablet/"
+ },
+ "ek_set_flower_path": {
+  "nome": "Flower Path",
+  "categoria": "relic",
+  "ativacao": {
+   "2": 8
+  },
+  "linhas": [
+   {
+    "PCKDmg": 32500
+   },
+   {
+    "CritDmg": 350
+   },
+   {
+    "Res": 20000
+   },
+   {
+    "YYSB": 15000
+   },
+   {
+    "WD": 500
+   },
+   {
+    "Attr": 1000
+   },
+   {
+    "CritDef": 450
+   },
+   {
+    "AttrPct": 30
+   }
+  ],
+  "nota": "Fonte: https://9dragons.enku-mido.com/sets/flower-path/ (\"Unlocked bonus tiers are added together\"). Peças: Pendant of the Flower Path; Hairpin of the Flower Path.",
+  "fonte": "https://9dragons.enku-mido.com/sets/flower-path/"
+ },
+ "ek_set_abundance": {
+  "nome": "Abundance",
+  "categoria": "belonging",
+  "ativacao": {
+   "1": 3,
+   "2": 9
+  },
+  "linhas": [
+   {
+    "Res": 3500
+   },
+   {
+    "Attr": 1100
+   },
+   {
+    "Drop": 40
+   },
+   {
+    "PCKDmg": 20000
+   },
+   {
+    "CritDmg": 300
+   },
+   {
+    "YYSB": 20000
+   },
+   {
+    "WD": 200
+   },
+   {
+    "Crit": 200
+   },
+   {
+    "CC": 25
+   }
+  ],
+  "nota": "Fonte: https://9dragons.enku-mido.com/sets/abundance/ (\"Unlocked bonus tiers are added together\"). Peças: Golden Drop of Abundance; Golden Jade of Abundance.",
+  "fonte": "https://9dragons.enku-mido.com/sets/abundance/"
+ },
+ "ek_set_extreme_mirisa": {
+  "nome": "[Extreme] Mirisa",
+  "categoria": "belonging",
+  "ativacao": {
+   "1": 2,
+   "2": 7
+  },
+  "linhas": [
+   {
+    "Life": 32000
+   },
+   {
+    "Attr": 500
+   },
+   {
+    "CritDmg": 50
+   },
+   {
+    "Res": 20000
+   },
+   {
+    "WD": 100
+   },
+   {
+    "CritDef": 500
+   },
+   {
+    "Drop": 100
+   }
+  ],
+  "nota": "Fonte: https://9dragons.enku-mido.com/sets/extreme-mirisa/ (\"Unlocked bonus tiers are added together\"). Peças: [Extreme] Mirisa's Broken Hairpin; [Extreme] Mirisa's Bloodstained Hair Ornament.",
+  "fonte": "https://9dragons.enku-mido.com/sets/extreme-mirisa/"
+ },
+ "ek_set_black_dragon_travel_bag": {
+  "nome": "Black Dragon Travel Bag",
+  "categoria": "bag",
+  "ativacao": {
+   "2": 3
+  },
+  "linhas": [
+   {
+    "Drop": 10
+   },
+   {
+    "Create": 10
+   },
+   {
+    "KFExp": 10
+   }
+  ],
+  "nota": "Fonte: https://9dragons.enku-mido.com/sets/black-dragon-travel-bag/ (\"Unlocked bonus tiers are added together\"). Peças: Black Dragon Travel Bag 1; Black Dragon Travel Bag 2.",
+  "fonte": "https://9dragons.enku-mido.com/sets/black-dragon-travel-bag/"
+ },
+ "ek_set_orange_halloween": {
+  "nome": "Orange Halloween Bag",
+  "categoria": "bag",
+  "ativacao": {
+   "1": 1,
+   "2": 4
+  },
+  "linhas": [
+   {
+    "YYSB": 700
+   },
+   {
+    "Res": 1000
+   },
+   {
+    "Exp": 25
+   },
+   {
+    "Crit": 48
+   }
+  ],
+  "nota": "Fonte: https://9dragons.enku-mido.com/sets/orange-halloween/ (\"Unlocked bonus tiers are added together\"). Peças: Orange Halloween Bag 3; Orange Halloween Bag 4.",
+  "fonte": "https://9dragons.enku-mido.com/sets/orange-halloween/"
+ },
+ "ek_set_bag_of_yellow_dragons_wrath": {
+  "nome": "Bag of Yellow Dragon's Wrath",
+  "categoria": "bag",
+  "ativacao": {
+   "2": 1
+  },
+  "linhas": [
+   {
+    "Crash": 10
+   }
+  ],
+  "nota": "Fonte: https://9dragons.enku-mido.com/sets/bag-of-yellow-dragons-wrath/ (\"Unlocked bonus tiers are added together\"). Peças: Bag of Yellow Dragon's Wrath 1; Bag of Yellow Dragon's Wrath 2. Faixa 2: \"Offset Physical Damage Reduce: 14%\": redação do site ambígua (no tooltip do jogo: 'Offset Physical/Chi Kung damage reflect' = CKReflDown?) — não lançado.",
+  "fonte": "https://9dragons.enku-mido.com/sets/bag-of-yellow-dragons-wrath/"
+ },
+ "ek_set_blooming_cloud_bag": {
+  "nome": "Blooming Cloud Bag",
+  "categoria": "bag",
+  "ativacao": {
+   "2": 4
+  },
+  "linhas": [
+   {
+    "Exp": 50
+   },
+   {
+    "Drop": 50
+   },
+   {
+    "Create": 15
+   },
+   {
+    "AttrPct": 20
+   }
+  ],
+  "nota": "Fonte: https://9dragons.enku-mido.com/sets/blooming-cloud-bag/ (\"Unlocked bonus tiers are added together\"). Peças: Blooming Cloud Bag 3; Blooming Cloud Bag 4.",
+  "fonte": "https://9dragons.enku-mido.com/sets/blooming-cloud-bag/"
+ },
+ "ek_set_shihui_travel_bag": {
+  "nome": "Shihui Travel Bag",
+  "categoria": "bag",
+  "ativacao": {
+   "2": 5
+  },
+  "linhas": [
+   {
+    "Exp": 20
+   },
+   {
+    "Attr": 100
+   },
+   {
+    "Drop": 20
+   },
+   {
+    "Create": 10
+   },
+   {
+    "AbsHP": 1
+   }
+  ],
+  "nota": "Fonte: https://9dragons.enku-mido.com/sets/shihui-travel-bag/ (\"Unlocked bonus tiers are added together\"). Peças: Shihui Travel Bag 1; Shihui Travel Bag 2.",
+  "fonte": "https://9dragons.enku-mido.com/sets/shihui-travel-bag/"
+ }
+}

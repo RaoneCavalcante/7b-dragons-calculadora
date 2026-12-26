@@ -1,0 +1,686 @@
+{
+ "set_celestial_yd_dark": {
+  "nome": "Celestial Yellow Dragon of Darkness Clothes (bônus)",
+  "categoria": "deco",
+  "ativacao": {
+   "1": 6
+  },
+  "linhas": [
+   {
+    "Res": 1040
+   },
+   {
+    "Life": 26000
+   },
+   {
+    "CKReflDown": 78
+   },
+   {
+    "CritDmg": 180
+   },
+   {
+    "AtkSpd": 78
+   },
+   {
+    "Cooldown": 52
+   }
+  ]
+ },
+ "set_majestic_imperial_dragon": {
+  "nome": "[Majestic] Imperial Dragon Robe Costume (bônus)",
+  "categoria": "deco",
+  "ativacao": {
+   "1": 6
+  },
+  "linhas": [
+   {
+    "Life": 32500
+   },
+   {
+    "Attr": 1000
+   },
+   {
+    "WD": 1000
+   },
+   {
+    "YYSB": 10000
+   },
+   {
+    "Res": 30000
+   },
+   {
+    "ResPct": 20
+   }
+  ]
+ },
+ "set_sky_thunder_dragon": {
+  "nome": "Sky Thunder Dragon (Orb + Crystal)",
+  "categoria": "belonging",
+  "ativacao": {
+   "2": 6
+  },
+  "linhas": [
+   {
+    "Life": 32500
+   },
+   {
+    "YYSB": 15000
+   },
+   {
+    "Res": 20000
+   },
+   {
+    "Drop": 350
+   },
+   {},
+   {
+    "ResPct": 10
+   }
+  ]
+ },
+ "set_heavenly_fate_bd": {
+  "nome": "Heavenly Fate Black Dragon (4 relics)",
+  "categoria": "relic",
+  "ativacao": {
+   "2": 2,
+   "3": 5,
+   "4": 16
+  },
+  "linhas": [
+   {
+    "Life": 30000
+   },
+   {
+    "Attr": 1000
+   },
+   {
+    "Life": 30000
+   },
+   {
+    "YYSB": 10000
+   },
+   {
+    "Res": 10000
+   },
+   {
+    "Life": 30000
+   },
+   {
+    "Attr": 1000
+   },
+   {
+    "PCKDmg": 30000
+   },
+   {
+    "CritDmg": 500
+   },
+   {
+    "WD": 400
+   },
+   {
+    "CritDef": 500
+   },
+   {
+    "CritDmg": 1000
+   },
+   {
+    "WD": 800
+   },
+   {
+    "YYSB": 30000
+   },
+   {
+    "Res": 30000
+   },
+   {}
+  ]
+ },
+ "set_bingwu_necklace": {
+  "nome": "Necklace of Bingwu (bônus próprio)",
+  "categoria": "relic",
+  "ativacao": {
+   "1": 4
+  },
+  "linhas": [
+   {
+    "Life": 32500
+   },
+   {
+    "PCKDmg": 30000
+   },
+   {
+    "WD": 400
+   },
+   {
+    "CC": 20
+   }
+  ]
+ },
+ "set_bingwu_ring": {
+  "nome": "Ring of Bingwu (bônus próprio)",
+  "categoria": "relic",
+  "ativacao": {
+   "1": 5
+  },
+  "linhas": [
+   {
+    "Attr": 900
+   },
+   {
+    "YYSB": 15000
+   },
+   {
+    "Res": 3000
+   },
+   {
+    "CritDef": 400
+   },
+   {
+    "CC": 35
+   }
+  ]
+ },
+ "set_heavens_guard_spirit": {
+  "nome": "Heaven's Guard Spirit Clothing (5 peças)",
+  "categoria": "roupa",
+  "ativacao": {
+   "2": 2,
+   "3": 4,
+   "4": 6,
+   "5": 8
+  },
+  "linhas": [
+   {
+    "Life": 10000
+   },
+   {
+    "Crit": 50
+   },
+   {
+    "CritDmg": 50
+   },
+   {
+    "AtkSpd": 50
+   },
+   {
+    "Cooldown": 30
+   },
+   {
+    "Res": 2000
+   },
+   {
+    "PCKDmg": 5000
+   },
+   {
+    "WD": 20
+   }
+  ]
+ },
+ "set_magic_xmas_wreath": {
+  "nome": "Magic Christmas Wreath (bônus próprio)",
+  "categoria": "relic",
+  "ativacao": {
+   "1": 9
+  },
+  "linhas": [
+   {
+    "PCKDmg": 20000
+   },
+   {
+    "YYSB": 9000
+   },
+   {
+    "Res": 10000
+   },
+   {
+    "Crit": 150
+   },
+   {
+    "CritDmg": 300
+   },
+   {
+    "Exp": 25
+   },
+   {
+    "AbsHP": 5
+   },
+   {
+    "AbsVE": 5
+   },
+   {
+    "CC": 10
+   }
+  ]
+ },
+ "set_ds9_white_dragon": {
+  "nome": "[Divine Star] 9th Anniversary White Dragon (5 peças)",
+  "categoria": "roupa",
+  "ativacao": {
+   "2": 2,
+   "3": 4,
+   "4": 6,
+   "5": 8
+  },
+  "linhas": [
+   {
+    "Life": 15000
+   },
+   {
+    "Crit": 80
+   },
+   {
+    "CritDmg": 70
+   },
+   {
+    "AtkSpd": 80
+   },
+   {
+    "Cooldown": 40
+   },
+   {
+    "CC": 15
+   },
+   {
+    "PCKDmg": 10000
+   },
+   {
+    "WD": 30
+   }
+  ]
+ },
+ "set_chilling_wind": {
+  "nome": "Chilling Wind Icy Radiance (Ring + Necklace)",
+  "categoria": "belonging",
+  "ativacao": {
+   "2": 5
+  },
+  "linhas": [
+   {
+    "Attr": 1000
+   },
+   {
+    "Life": 10000
+   },
+   {
+    "CritDmg": 180
+   },
+   {
+    "Exp": 80
+   },
+   {
+    "Drop": 80
+   }
+  ]
+ },
+ "set_ice_soul_ext": {
+  "nome": "[Ice Soul] Ring + Necklace (Extreme)",
+  "categoria": "belonging",
+  "ativacao": {
+   "2": 6
+  },
+  "linhas": [
+   {
+    "Attr": 500
+   },
+   {
+    "Life": 30000
+   },
+   {
+    "Crit": 100
+   },
+   {
+    "CritDmg": 150
+   },
+   {
+    "YYSB": 5000
+   },
+   {
+    "Res": 7000
+   }
+  ]
+ },
+ "set_scorching_flame_demon": {
+  "nome": "Scorching Flame Demon (bônus)",
+  "categoria": "deco",
+  "ativacao": {
+   "1": 5
+  },
+  "linhas": [
+   {
+    "Life": 30000
+   },
+   {
+    "CritDef": 400
+   },
+   {
+    "CritDmg": 400
+   },
+   {
+    "ResPct": 15
+   },
+   {
+    "CC": 20
+   }
+  ]
+ },
+ "set_pirate_costume": {
+  "nome": "Pirate Costume (bônus)",
+  "categoria": "deco",
+  "ativacao": {
+   "1": 6
+  },
+  "linhas": [
+   {
+    "Res": 1500
+   },
+   {
+    "CritDmg": 500
+   },
+   {
+    "YYSB": 5000
+   },
+   {
+    "CritDef": 50
+   },
+   {
+    "AtkSpd": 80
+   },
+   {
+    "Cooldown": 50
+   }
+  ]
+ },
+ "set_hermit_sage_bag": {
+  "nome": "[Extreme] Hermit Sage Bag (3+4)",
+  "categoria": "bag",
+  "ativacao": {
+   "2": 4
+  },
+  "linhas": [
+   {
+    "Attr": 200
+   },
+   {
+    "Res": 2500
+   },
+   {
+    "WD": 50
+   },
+   {
+    "Crit": 75
+   }
+  ]
+ },
+ "set_forgotten_hainan_bag": {
+  "nome": "Forgotten Hainan Bag (1+2)",
+  "categoria": "bag",
+  "ativacao": {
+   "2": 4
+  },
+  "linhas": [
+   {
+    "Res": 1000
+   },
+   {
+    "WD": 50
+   },
+   {
+    "Drop": 20
+   },
+   {
+    "CritDef": 75
+   }
+  ]
+ },
+ "set_golden_dragon_scale_bag": {
+  "nome": "Golden Dragon Scale Bag (1+2)",
+  "categoria": "bag",
+  "ativacao": {
+   "2": 4
+  },
+  "linhas": [
+   {
+    "YYSB": 800
+   },
+   {
+    "Res": 1500
+   },
+   {
+    "Create": 10
+   },
+   {
+    "Crit": 50
+   }
+  ]
+ },
+ "set_ring_judgement_c": {
+  "nome": "Ring of Judgement [Complete] (bônus próprio)",
+  "categoria": "relic",
+  "ativacao": {
+   "1": 3
+  },
+  "linhas": [
+   {
+    "CritDmg": 200
+   },
+   {
+    "Life": 32500
+   },
+   {
+    "CC": 20
+   }
+  ]
+ },
+ "set_ring_judgement_3": {
+  "nome": "Ring of Judgement [3] (bônus próprio)",
+  "categoria": "relic",
+  "ativacao": {
+   "1": 2
+  },
+  "linhas": [
+   {
+    "CritDmg": 100
+   },
+   {
+    "CC": 10
+   }
+  ]
+ },
+ "set_ring_judgement_2": {
+  "nome": "Ring of Judgement [2] (bônus próprio)",
+  "categoria": "relic",
+  "ativacao": {
+   "1": 2
+  },
+  "linhas": [
+   {
+    "CritDmg": 50
+   },
+   {
+    "CC": 5
+   }
+  ]
+ },
+ "set_ring_judgement_1": {
+  "nome": "Ring of Judgement [1] (bônus próprio)",
+  "categoria": "relic",
+  "ativacao": {
+   "1": 1
+  },
+  "linhas": [
+   {
+    "CritDmg": 30
+   }
+  ]
+ },
+ "set_bloodline_red_immortal": {
+  "nome": "[Bloodline] Red Immortal (bônus)",
+  "categoria": "deco",
+  "ativacao": {
+   "1": 6
+  },
+  "linhas": [
+   {
+    "Life": 30000
+   },
+   {
+    "Vital": 30000
+   },
+   {
+    "Res": 5000
+   },
+   {
+    "CritDmg": 500
+   },
+   {
+    "CritDef": 100
+   },
+   {
+    "PCKDef": 10000
+   }
+  ]
+ },
+ "set_bloodline_black_immortal": {
+  "nome": "[Bloodline] Black Immortal (bônus)",
+  "categoria": "deco",
+  "ativacao": {
+   "1": 4
+  },
+  "linhas": [
+   {
+    "Res": 2000
+   },
+   {
+    "CritDmg": 300
+   },
+   {
+    "CritDef": 50
+   },
+   {
+    "PCKDef": 7500
+   }
+  ]
+ },
+ "set_true_flawless_silver": {
+  "nome": "[True] Flawless Silver Outfit (bônus)",
+  "categoria": "deco",
+  "ativacao": {
+   "1": 5
+  },
+  "linhas": [
+   {
+    "Life": 20000
+   },
+   {
+    "CritDef": 100
+   },
+   {
+    "CritDmg": 350
+   },
+   {
+    "PCKDef": 5000
+   },
+   {
+    "CC": 10
+   }
+  ]
+ },
+ "set_extreme_flawless_silver": {
+  "nome": "[Extreme] Flawless Silver Outfit (bônus)",
+  "categoria": "deco",
+  "ativacao": {
+   "1": 5
+  },
+  "linhas": [
+   {
+    "Life": 30000
+   },
+   {
+    "CritDef": 180
+   },
+   {
+    "CritDmg": 450
+   },
+   {
+    "PCKDef": 15000
+   },
+   {
+    "CC": 20
+   }
+  ]
+ },
+ "set_newmoon_celestial_movement": {
+  "nome": "[New Moon] Celestial Movement Outfit (bônus)",
+  "categoria": "deco",
+  "ativacao": {
+   "1": 5
+  },
+  "linhas": [
+   {
+    "Life": 30000
+   },
+   {
+    "CritDef": 100
+   },
+   {
+    "CritDmg": 450
+   },
+   {
+    "ResPct": 10
+   },
+   {
+    "CC": 10
+   }
+  ]
+ },
+ "set_ult_azure_orb": {
+  "nome": "[Ultimate] Azure Dragon Orb — Accessories (Humble Master 6)",
+  "categoria": "relic",
+  "ativacao": {
+   "1": 5
+  },
+  "linhas": [
+   {
+    "Crit": 150
+   },
+   {
+    "CritDmg": 180
+   },
+   {
+    "AbsHP": 7
+   },
+   {
+    "AbsVE": 7
+   },
+   {
+    "Attr": 500
+   }
+  ],
+  "nota": "Requer Humble Master 6 (condição não modelada)."
+ },
+ "set_ult_azure_scroll": {
+  "nome": "[Ultimate] Azure Dragon Scroll — Accessories (Humble Master 6)",
+  "categoria": "relic",
+  "ativacao": {
+   "1": 5
+  },
+  "linhas": [
+   {
+    "WD": 200
+   },
+   {
+    "PCKDmg": 10000
+   },
+   {
+    "Life": 30000
+   },
+   {
+    "Res": 3000
+   },
+   {
+    "CritDef": 150
+   }
+  ],
+  "nota": "Requer Humble Master 6 (condição não modelada)."
+ }
+}

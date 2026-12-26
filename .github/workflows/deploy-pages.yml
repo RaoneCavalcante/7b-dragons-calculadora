@@ -1,0 +1,72 @@
+# Deploy: build → GitHub Pages (site estático). Dispara no push para main (código ou dados aprovados) e manualmente.
+# Configuração pública opcional em Settings → Secrets and variables → Actions → Variables (NÃO são segredos:
+# vão para config.js, visível a qualquer visitante): CALC9D_SUPABASE_URL, CALC9D_SUPABASE_ANON_KEY.
+name: deploy-pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Build
+        env:
+          CALC9D_SUPABASE_URL: ${{ vars.CALC9D_SUPABASE_URL || 'https://ivjzpdlfnpzqydbomhew.supabase.co' }}
+          CALC9D_SUPABASE_ANON_KEY: ${{ vars.CALC9D_SUPABASE_ANON_KEY || 'sb_publishable_zlw5ZsXpe9_AlO1rEgOJbQ_AZ1WuETV' }}
+        run: npm run build
+      - name: Testes e conferência do build (não publica se falhar)
+        run: |
+          npm test
+          npm run check:dist
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+  # Pós-deploy: ÚNICO passo que marca contribuições como "publicado" — e só as que estão nos dados deste commit
+  # (services/pipeline/scripts/post-deploy.mjs confere item a item). Sem os secrets do Supabase, é pulado.
+  # Permissões mínimas: só lê o repositório; a service role vem dos secrets e nunca vai para o site.
+  post-deploy:
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    env:
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        if: env.SUPABASE_URL != '' && env.SUPABASE_SERVICE_ROLE_KEY != ''
+      - uses: actions/setup-node@v4
+        if: env.SUPABASE_URL != '' && env.SUPABASE_SERVICE_ROLE_KEY != ''
+        with:
+          node-version: 22
+          cache: npm
+      - name: Marca publicadas (aguardando_revisao/aprovado → publicado, se o item está no ar)
+        if: env.SUPABASE_URL != '' && env.SUPABASE_SERVICE_ROLE_KEY != ''
+        run: |
+          npm ci --no-audit --no-fund
+          node services/pipeline/scripts/post-deploy.mjs

@@ -1,0 +1,118 @@
+[
+ {
+  "id": "abyssal",
+  "nome": "Abyssal Hell Epithet",
+  "ef": {
+   "YYSB": 6000,
+   "Crit": 200,
+   "CritDmg": 350,
+   "ResPct": 10,
+   "WD": 200
+  }
+ },
+ {
+  "id": "ep_0",
+  "nome": "Diamond Art of Protection",
+  "ef": null
+ },
+ {
+  "id": "ep_1",
+  "nome": "Unconquerable Strength",
+  "ef": null
+ },
+ {
+  "id": "ep_2",
+  "nome": "[2024] Christmas Epithet",
+  "ef": null
+ },
+ {
+  "id": "ep_3",
+  "nome": "2024 Ghost Star Epithet",
+  "ef": null
+ },
+ {
+  "id": "ep_4",
+  "nome": "Ice Destroying Inner Spirit",
+  "ef": null
+ },
+ {
+  "id": "ep_5",
+  "nome": "Blood Stained Dungeon",
+  "ef": null
+ },
+ {
+  "id": "ep_6",
+  "nome": "Conqueror of Thousand",
+  "ef": null
+ },
+ {
+  "id": "ep_7",
+  "nome": "Beast Clan's Sealed Gate",
+  "ef": null
+ },
+ {
+  "id": "ep_8",
+  "nome": "2025 New Year Epithet",
+  "ef": null
+ },
+ {
+  "id": "ep_9",
+  "nome": "Ghost Ship of the ...",
+  "ef": null
+ },
+ {
+  "id": "ep_10",
+  "nome": "Infinite Spring Epithet",
+  "ef": null
+ },
+ {
+  "id": "ep_11",
+  "nome": "Nirvana Epithet",
+  "ef": null
+ },
+ {
+  "id": "ep_12",
+  "nome": "Slaying Epithet",
+  "ef": null
+ },
+ {
+  "id": "ep_13",
+  "nome": "Killer of Shuan Mian",
+  "ef": null
+ },
+ {
+  "id": "ep_14",
+  "nome": "Killer of Shao Yu-Lang",
+  "ef": null
+ },
+ {
+  "id": "ep_15",
+  "nome": "Golden Wind Smasher",
+  "ef": null
+ },
+ {
+  "id": "ep_16",
+  "nome": "Blood Writing Threat",
+  "ef": null
+ },
+ {
+  "id": "ep_17",
+  "nome": "Killer of True General Wei",
+  "ef": null
+ },
+ {
+  "id": "ep_18",
+  "nome": "Martial Arts for the Dead",
+  "ef": null
+ },
+ {
+  "id": "ep_19",
+  "nome": "Killer of Beasts",
+  "ef": null
+ },
+ {
+  "id": "ep_20",
+  "nome": "Exceptional Northern Sky",
+  "ef": null
+ }
+]

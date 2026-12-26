@@ -1,0 +1,1 @@
+{"name":"@calc9d/web","version":"4.0.0","private":true,"type":"module","description":"Site: casca HTML/CSS, interface (src/ui, script clássico), boot de dados, cliente de contribuições. Build em ../../scripts/build.mjs.","dependencies":{"@supabase/supabase-js":"^2.121.0"}}

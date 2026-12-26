@@ -1,0 +1,759 @@
+[
+ {
+  "id": "h15_bead_plate_of_the_school_of_rising_sun",
+  "nome": "Bead Plate of the School of Rising Sun",
+  "tipo": "Relic",
+  "set": "h15_set_bead_plates",
+  "ef": {
+   "AtkSpd": 15,
+   "Exp": 8
+  },
+  "nota": "School of Rising Sun revamp (abr/2018), Collective Master Xiaolongnu. Relic (Cannot equip again). Fonte: https://forums.playredfox.com/index.php?threads/the-school-of-rising-sun.42391/",
+  "fonte": "https://forums.playredfox.com/index.php?threads/north-sea-icy-palace.45012/",
+  "thumb": "thumbs/d2d03a01285a27b4.webp"
+ },
+ {
+  "id": "h15_bead_plate_of_icy_palace",
+  "nome": "Bead Plate of Icy Palace",
+  "tipo": "Relic",
+  "set": "h15_set_bead_plates",
+  "ef": {
+   "Cooldown": 20
+  },
+  "nota": "North Sea Icy Palace (out/2018). Relic (Cannot equip again): Reduce Skill Cooldown/Recast 20%. Sealed Extension 1/6.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/north-sea-icy-palace.45012/",
+  "thumb": "thumbs/71fc0c968032bb6a.webp"
+ },
+ {
+  "id": "h15_dark_ghost_blood_sorcerer_hat",
+  "nome": "Dark Ghost Blood Sorcerer Hat",
+  "tipo": "Hat",
+  "set": "h15_set_dark_ghost_blood_sorcerer",
+  "ef": {
+   "AbsHP": 2,
+   "AbsVE": 2,
+   "PhysRefl": 8,
+   "CKRefl": 8,
+   "Dodge": 10
+  },
+  "nota": "Potala Fortress Red (Patch 132, 2018), Dark Ghost Blood Sorcerer's Clothes Box. Requer Heaven's Gate 9. Combinar 2/4. Também 'Maximum Martial Art Damage +15%' (sem chave). Dodge +10 base.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/potala-palace-last-updated-6-19-18.38711/",
+  "thumb": "thumbs/522c5d01aa22675f.webp"
+ },
+ {
+  "id": "h15_dark_ghost_blood_sorcerer_garment",
+  "nome": "Dark Ghost Blood Sorcerer Garment",
+  "tipo": "Jacket",
+  "set": "h15_set_dark_ghost_blood_sorcerer",
+  "ef": {
+   "CritDmg": 24,
+   "BlockC": 800,
+   "CritDef": 30,
+   "Con": 40,
+   "Life": 2500
+  },
+  "nota": "Potala Fortress Red (Patch 132, 2018), Dark Ghost Blood Sorcerer's Clothes Box. Requer Heaven's Gate 9. Combinar 2/4. 4 Pockets.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/potala-palace-last-updated-6-19-18.38711/",
+  "thumb": "thumbs/066e818835dee258.webp"
+ },
+ {
+  "id": "h15_dark_ghost_blood_sorcerer_wristbands",
+  "nome": "Dark Ghost Blood Sorcerer Wristbands",
+  "tipo": "Wristbands",
+  "set": "h15_set_dark_ghost_blood_sorcerer",
+  "ef": {
+   "DmgFlat": 1500,
+   "CKDmgFlat": 1500,
+   "AR": 800,
+   "CKAR": 800,
+   "Str": 40
+  },
+  "nota": "Potala Fortress Red (Patch 132, 2018), Dark Ghost Blood Sorcerer's Clothes Box. Requer Heaven's Gate 9. Combinar 2/4. 'Chi Kung Success Rate +800' lançado como CKAR.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/potala-palace-last-updated-6-19-18.38711/",
+  "thumb": "thumbs/49232a4191555cb9.webp"
+ },
+ {
+  "id": "h15_dark_ghost_blood_sorcerer_pants",
+  "nome": "Dark Ghost Blood Sorcerer Pants",
+  "tipo": "Pants",
+  "set": "h15_set_dark_ghost_blood_sorcerer",
+  "ef": {
+   "Crit": 25,
+   "DmgTakenDown": 10,
+   "PvpDmgDown": 10,
+   "PCKDef": 1000,
+   "Dex": 40
+  },
+  "nota": "Potala Fortress Red (Patch 132, 2018), Dark Ghost Blood Sorcerer's Clothes Box. Requer Heaven's Gate 9. Combinar 2/4. 4 Pockets.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/potala-palace-last-updated-6-19-18.38711/",
+  "thumb": "thumbs/d3d4c5f0ad6c1b04.webp"
+ },
+ {
+  "id": "h15_dark_ghost_blood_sorcerer_boots",
+  "nome": "Dark Ghost Blood Sorcerer Boots",
+  "tipo": "Boots",
+  "set": "h15_set_dark_ghost_blood_sorcerer",
+  "ef": {
+   "MoveSpd": 70,
+   "Res": 200,
+   "Wis": 40,
+   "Dodge": 600,
+   "CKDodge": 600
+  },
+  "nota": "Potala Fortress Red (Patch 132, 2018), Dark Ghost Blood Sorcerer's Clothes Box. Requer Heaven's Gate 9. Combinar 2/4.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/potala-palace-last-updated-6-19-18.38711/",
+  "thumb": "thumbs/408c0a44a4c77300.webp"
+ },
+ {
+  "id": "h15_flag_of_chaos",
+  "nome": "Flag of Chaos",
+  "tipo": "Relic",
+  "set": "h15_set_flag_of_chaos",
+  "ef": {
+   "Attr": 30,
+   "CritDmg": 50,
+   "WD": 40,
+   "Crit": 15,
+   "CritDodge": 20
+  },
+  "nota": "Four Guardians Box (Item Mall), jul/2016. Sealed Extension 1/3",
+  "fonte": "https://forums.playredfox.com/index.php?threads/four-guardians-box.23192/",
+  "thumb": "thumbs/5ee33c9f899aba3b.webp"
+ },
+ {
+  "id": "h15_beads_of_phoenix",
+  "nome": "Beads of Pheonix",
+  "tipo": "Relic",
+  "set": "h15_set_four_guardians_beads",
+  "ef": {
+   "Attr": 30,
+   "Life": 3000,
+   "LifePct": 10,
+   "AbsHP": 2
+  },
+  "nota": "Four Guardians Box, jul/2016 (grafia do jogo: 'Pheonix'). Sealed Extension 1/4",
+  "fonte": "https://forums.playredfox.com/index.php?threads/four-guardians-box.23192/",
+  "thumb": "thumbs/8f810c33869a255d.webp"
+ },
+ {
+  "id": "h15_beads_of_silver_tiger",
+  "nome": "Beads of Silver Tiger",
+  "tipo": "Relic",
+  "set": "h15_set_four_guardians_beads",
+  "ef": {
+   "Crit": 40,
+   "CritDmg": 40,
+   "AbsVE": 2
+  },
+  "nota": "Four Guardians Box, jul/2016. Também 'Maximum Martial Art Damage +25%' (sem chave de dano máx.)",
+  "fonte": "https://forums.playredfox.com/index.php?threads/four-guardians-box.23192/",
+  "thumb": "thumbs/14046c5874b51cb3.webp"
+ },
+ {
+  "id": "h15_beads_of_black_tortoise",
+  "nome": "Beads of Black Tortoise",
+  "tipo": "Relic",
+  "set": "h15_set_four_guardians_beads",
+  "ef": {
+   "CritDef": 50,
+   "DmgTakenDown": 10,
+   "BlockC": 1000,
+   "Life": 2000
+  },
+  "nota": "Four Guardians Box, jul/2016. Também Physical/CK Defense +20% (sem chave de Def %). 'Critical Defense increases by 50%' = CritDef 50",
+  "fonte": "https://forums.playredfox.com/index.php?threads/four-guardians-box.23192/",
+  "thumb": "thumbs/bb1ee11160759ca5.webp"
+ },
+ {
+  "id": "h15_beads_of_blue_dragon",
+  "nome": "Beads of Blue Dragon",
+  "tipo": "Relic",
+  "set": "h15_set_four_guardians_beads",
+  "ef": {
+   "Attr": 60,
+   "Res": 50,
+   "AbsHP": 1,
+   "PhysRefl": 8,
+   "CKRefl": 8
+  },
+  "nota": "Four Guardians Box, jul/2016",
+  "fonte": "https://forums.playredfox.com/index.php?threads/four-guardians-box.23192/",
+  "thumb": "thumbs/8a85641fdd3f47d2.webp"
+ },
+ {
+  "id": "h15_frozen_overlord_spade",
+  "nome": "[Epic] Frozen Overlord Spade",
+  "tipo": "arma",
+  "subtipo": "Polearm",
+  "ef": {
+   "MinWD": 1208,
+   "MaxWD": 2216,
+   "Crit": 5,
+   "AR": -22,
+   "CritDmg": 40
+  },
+  "nota": "[Epic] North Sea Icy Palace (revamp out/2018). Requer HG4. Também 'Physical Balance +20%' (sem chave; Balance base 25). Durab. 580/620, Hardness 0/3, combinar 3/4.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/north-sea-icy-palace.45012/",
+  "thumb": "thumbs/6384654d62be397f.webp"
+ },
+ {
+  "id": "h15_frozen_overlord_spear",
+  "nome": "[Epic] Frozen Overlord Spear",
+  "tipo": "arma",
+  "subtipo": "Spear",
+  "ef": {
+   "MinWD": 1208,
+   "MaxWD": 2216,
+   "Crit": 5,
+   "AR": -22,
+   "CritDmg": 40
+  },
+  "nota": "[Epic] North Sea Icy Palace (revamp out/2018). Requer HG4. Também 'Physical Balance +20%' (sem chave; Balance base 25). Durab. 580/620, Hardness 0/3, combinar 3/4.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/north-sea-icy-palace.45012/",
+  "thumb": "thumbs/2574aa7015f122a2.webp"
+ },
+ {
+  "id": "h15_frozen_overlord_staff",
+  "nome": "[Epic] Frozen Overlord Staff",
+  "tipo": "arma",
+  "subtipo": "Staff",
+  "ef": {
+   "MinWD": 1618,
+   "MaxWD": 2010,
+   "Crit": 20,
+   "AR": -22,
+   "CritDmg": 40
+  },
+  "nota": "[Epic] North Sea Icy Palace (revamp out/2018). Requer HG4. Também 'Physical Balance +20%' (sem chave; Balance base 10). Durab. 580/620, Hardness 0/3, combinar 3/4.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/north-sea-icy-palace.45012/",
+  "thumb": "thumbs/440e90013b04d3b4.webp"
+ },
+ {
+  "id": "h15_frozen_overlord_sword",
+  "nome": "[Epic] Frozen Overlord Sword",
+  "tipo": "arma",
+  "subtipo": "Sword",
+  "ef": {
+   "MinWD": 1447,
+   "MaxWD": 2104,
+   "Crit": 15,
+   "AR": -22,
+   "CritDmg": 40
+  },
+  "nota": "[Epic] North Sea Icy Palace (revamp out/2018). Requer HG4. Também 'Physical Balance +20%' (sem chave; Balance base 15). Durab. 580/620, Hardness 0/3, combinar 3/4.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/north-sea-icy-palace.45012/",
+  "thumb": "thumbs/fdf8dabe8c96deff.webp"
+ },
+ {
+  "id": "h15_frozen_overlord_wheels",
+  "nome": "[Epic] Frozen Overlord Wheels",
+  "tipo": "arma",
+  "subtipo": "Wheel",
+  "ef": {
+   "MinWD": 1618,
+   "MaxWD": 2010,
+   "Crit": 20,
+   "AR": -22,
+   "CritDmg": 40
+  },
+  "nota": "[Epic] North Sea Icy Palace (revamp out/2018). Requer HG4. Também 'Physical Balance +20%' (sem chave; Balance base 10). Durab. 580/620, Hardness 0/3, combinar 3/4.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/north-sea-icy-palace.45012/",
+  "thumb": "thumbs/379b9282ee1f2c53.webp"
+ },
+ {
+  "id": "h15_frozen_overlord_axe",
+  "nome": "[Epic] Frozen Overlord Axe",
+  "tipo": "arma",
+  "subtipo": "Axe",
+  "ef": {
+   "MinWD": 1352,
+   "MaxWD": 2107,
+   "Crit": 15,
+   "AR": -22,
+   "CritDmg": 40
+  },
+  "nota": "[Epic] North Sea Icy Palace (revamp out/2018). Requer HG4. Também 'Physical Balance +20%' (sem chave; Balance base 15). Durab. 580/620, Hardness 0/3, combinar 3/4.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/north-sea-icy-palace.45012/",
+  "thumb": "thumbs/20d73c4951f00e46.webp"
+ },
+ {
+  "id": "h15_frozen_overlord_saber",
+  "nome": "[Epic] Frozen Overlord Saber",
+  "tipo": "arma",
+  "subtipo": "Saber",
+  "ef": {
+   "MinWD": 1447,
+   "MaxWD": 2104,
+   "Crit": 15,
+   "AR": -22,
+   "CritDmg": 40
+  },
+  "nota": "[Epic] North Sea Icy Palace (revamp out/2018). Requer HG4. Também 'Physical Balance +20%' (sem chave; Balance base 15). Durab. 580/620, Hardness 0/3, combinar 3/4.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/north-sea-icy-palace.45012/",
+  "thumb": "thumbs/f37f336bfe6588ae.webp"
+ },
+ {
+  "id": "h15_frozen_overlord_gloves",
+  "nome": "[Epic] Frozen Overlord Gloves",
+  "tipo": "arma",
+  "subtipo": "Gloves",
+  "ef": {
+   "MinWD": 1352,
+   "MaxWD": 2107,
+   "Crit": 15,
+   "AR": -22,
+   "CritDmg": 40
+  },
+  "nota": "[Epic] North Sea Icy Palace (revamp out/2018). Requer HG4. Também 'Physical Balance +20%' (sem chave; Balance base 15). Durab. 580/620, Hardness 0/3, combinar 3/4.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/north-sea-icy-palace.45012/",
+  "thumb": "thumbs/88cdc12e21a3fd25.webp"
+ },
+ {
+  "id": "h15_frozen_overlord_dagger",
+  "nome": "[Epic] Frozen Overlord Dagger",
+  "tipo": "arma",
+  "subtipo": "Dagger",
+  "ef": {
+   "MinWD": 1352,
+   "MaxWD": 2107,
+   "Crit": 15,
+   "AR": -22,
+   "CritDmg": 40
+  },
+  "nota": "[Epic] North Sea Icy Palace (revamp out/2018). Requer HG4. Também 'Physical Balance +20%' (sem chave; Balance base 15). Durab. 580/620, Hardness 0/3, combinar 3/4.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/north-sea-icy-palace.45012/",
+  "thumb": "thumbs/236c3846fd5c10c8.webp"
+ },
+ {
+  "id": "h15_frozen_overlord_bracers",
+  "nome": "[Epic] Frozen Overlord Bracers",
+  "tipo": "arma",
+  "subtipo": "Bracer",
+  "ef": {
+   "MinWD": 1686,
+   "MaxWD": 2186,
+   "Crit": 10,
+   "CritDmg": 40,
+   "CKBalance": 20
+  },
+  "nota": "[Epic] North Sea Icy Palace (out/2018). Dano é CK Damage 1686–2186 (lançado em MinWD/MaxWD). Requer HG4, Wis 135, Dex 215.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/north-sea-icy-palace.45012/",
+  "thumb": "thumbs/a511e41790e6c666.webp"
+ },
+ {
+  "id": "h15_ghost_blood_sorcerer_hat",
+  "nome": "Ghost Blood Sorcerer Hat",
+  "tipo": "Hat",
+  "set": "h15_set_ghost_blood_sorcerer",
+  "ef": {
+   "AbsHP": 1.5,
+   "AbsVE": 1.5,
+   "PhysRefl": 7,
+   "CKRefl": 7,
+   "Dodge": 10
+  },
+  "nota": "Potala Fortress Green (Patch 126, 2018), Kang So Kyo em Hefei. Requer Heaven's Gate 9. Combinar 2/4. Também 'Maximum Martial Art Damage +7%' (sem chave). Dodge +10 base.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/potala-palace-last-updated-6-19-18.38711/",
+  "thumb": "thumbs/5472d9a28d0af3cf.webp"
+ },
+ {
+  "id": "h15_ghost_blood_sorcerer_garment",
+  "nome": "Ghost Blood Sorcerer Garment",
+  "tipo": "Jacket",
+  "set": "h15_set_ghost_blood_sorcerer",
+  "ef": {
+   "CritDmg": 19,
+   "BlockC": 600,
+   "CritDef": 15,
+   "Con": 30,
+   "Life": 1000
+  },
+  "nota": "Potala Fortress Green (Patch 126, 2018), Kang So Kyo em Hefei. Requer Heaven's Gate 9. Combinar 2/4. 4 Pockets.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/potala-palace-last-updated-6-19-18.38711/",
+  "thumb": "thumbs/db77ba335dd2e565.webp"
+ },
+ {
+  "id": "h15_ghost_blood_sorcerer_wristbands",
+  "nome": "Ghost Blood Sorcerer Wristbands",
+  "tipo": "Wristbands",
+  "set": "h15_set_ghost_blood_sorcerer",
+  "ef": {
+   "DmgFlat": 1000,
+   "CKDmgFlat": 1000,
+   "AR": 500,
+   "CKAR": 500,
+   "Str": 30
+  },
+  "nota": "Potala Fortress Green (Patch 126, 2018), Kang So Kyo em Hefei. Requer Heaven's Gate 9. Combinar 2/4. 'Chi Kung Success Rate +500' lançado como CKAR.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/potala-palace-last-updated-6-19-18.38711/",
+  "thumb": "thumbs/d3bec0857e82cf99.webp"
+ },
+ {
+  "id": "h15_ghost_blood_sorcerer_pants",
+  "nome": "Ghost Blood Sorcerer Pants",
+  "tipo": "Pants",
+  "set": "h15_set_ghost_blood_sorcerer",
+  "ef": {
+   "Crit": 17,
+   "DmgTakenDown": 7,
+   "PvpDmgDown": 7,
+   "PCKDef": 600,
+   "Dex": 30
+  },
+  "nota": "Potala Fortress Green (Patch 126, 2018), Kang So Kyo em Hefei. Requer Heaven's Gate 9. Combinar 2/4. 'Damage decreased by 7%' = dano recebido; '(PVP) 700/10000 dmg decrease' = PvpDmgDown 7. 4 Pockets.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/potala-palace-last-updated-6-19-18.38711/",
+  "thumb": "thumbs/f7ba0e4e82700eaf.webp"
+ },
+ {
+  "id": "h15_ghost_blood_sorcerer_boots",
+  "nome": "Ghost Blood Sorcerer Boots",
+  "tipo": "Boots",
+  "set": "h15_set_ghost_blood_sorcerer",
+  "ef": {
+   "MoveSpd": 60,
+   "Res": 150,
+   "Wis": 30,
+   "Dodge": 400,
+   "CKDodge": 400
+  },
+  "nota": "Potala Fortress Green (Patch 126, 2018), Kang So Kyo em Hefei. Requer Heaven's Gate 9. Combinar 2/4.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/potala-palace-last-updated-6-19-18.38711/",
+  "thumb": "thumbs/c748a25374d1aac5.webp"
+ },
+ {
+  "id": "h15_heavenly_yellow_dragon_clothes",
+  "nome": "Heavenly Yellow Dragon Clothes",
+  "tipo": "Deco",
+  "set": "h15_set_heavenly_yellow_dragon",
+  "ef": {
+   "Attr": 150,
+   "DmgFlat": 8000,
+   "CKDmgFlat": 8000,
+   "CritDmg": 110,
+   "Crit": 75
+  },
+  "nota": "Relic Box of Heavenly Dragons / Shard Box (Item Mall, mai–jul/2019; 4th of July Sale). Versão 30 dias. Tooltip da versão (M). Heavenly Fire/Blue/Black Dragon existem mas só a Yellow teve tooltip.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/4th-of-july-sale.47956/",
+  "thumb": "thumbs/00a5bf91d2fce3e3.webp"
+ },
+ {
+  "id": "h15_heavenly_yellow_dragon_bag1",
+  "nome": "Heavenly Yellow Dragon Bag 1",
+  "tipo": "Bag",
+  "par": "12",
+  "set": "h15_set_heavenly_yellow_dragon",
+  "ef": {
+   "Crit": 15,
+   "CritDmg": 12,
+   "CritDef": 10,
+   "Exp": 20,
+   "Life": 1500
+  },
+  "nota": "Relic Box of Heavenly Dragons / Shard Box (Item Mall, mai–jul/2019; 4th of July Sale). Versão 30 dias. Tooltip da versão (M). Heavenly Fire/Blue/Black Dragon existem mas só a Yellow teve tooltip.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/4th-of-july-sale.47956/",
+  "thumb": "thumbs/9e14ec0c509bf59f.webp"
+ },
+ {
+  "id": "h15_heavenly_yellow_dragon_bag2",
+  "nome": "Heavenly Yellow Dragon Bag 2",
+  "tipo": "Bag",
+  "par": "12",
+  "set": "h15_set_heavenly_yellow_dragon",
+  "ef": {
+   "Crit": 15,
+   "CritDmg": 12,
+   "CritDef": 10,
+   "Exp": 20,
+   "Life": 1500
+  },
+  "nota": "Relic Box of Heavenly Dragons / Shard Box (Item Mall, mai–jul/2019; 4th of July Sale). Versão 30 dias. Tooltip da versão (M). Heavenly Fire/Blue/Black Dragon existem mas só a Yellow teve tooltip.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/4th-of-july-sale.47956/",
+  "thumb": "thumbs/94ccb1ff0e4c737c.webp"
+ },
+ {
+  "id": "h15_demon_faced_soul_plate",
+  "nome": "Demon-faced Soul Plate",
+  "tipo": "Relic",
+  "set": "h15_set_demon_faced_plates",
+  "ef": {
+   "Life": 2200,
+   "PCKDef": 1100
+  },
+  "nota": "Potala Fortress (out/2017), NPC La Zhuo Disguised as Beggar — Create List oficial. Criada a partir do Flag of Chaos; falha preserva. Cannot equip again.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/potala-palace-last-updated-6-19-18.38711/",
+  "thumb": "thumbs/18e82129fff1fa0f.webp"
+ },
+ {
+  "id": "h15_demon_faced_risen_plate",
+  "nome": "Demon-faced Risen Plate",
+  "tipo": "Relic",
+  "set": "h15_set_demon_faced_plates",
+  "ef": {
+   "Life": 2200,
+   "PCKDef": 1100
+  },
+  "nota": "Potala Fortress (out/2017), NPC La Zhuo Disguised as Beggar — Create List oficial. Criada a partir do Rising Bead of Kylin; falha preserva.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/potala-palace-last-updated-6-19-18.38711/",
+  "thumb": "thumbs/dcd9e041c2e780fc.webp"
+ },
+ {
+  "id": "h15_double_spirit_circuit_orb",
+  "nome": "Double-spirit Circuit Orb",
+  "tipo": "Relic",
+  "ef": {
+   "Life": 1000,
+   "Vital": 500
+  },
+  "nota": "Potala Fortress (out/2017), NPC La Zhuo Disguised as Beggar — Create List oficial. Criado a partir do Bead of Chaos; falha consome materiais. Tipo de slot presumido (Relic).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/potala-palace-last-updated-6-19-18.38711/",
+  "thumb": "thumbs/e999a089ed8c7def.webp"
+ },
+ {
+  "id": "h15_double_spirit_rising_orb",
+  "nome": "Double-spirit Rising Orb",
+  "tipo": "Relic",
+  "ef": {
+   "Life": 1000,
+   "Vital": 500
+  },
+  "nota": "Potala Fortress (out/2017), NPC La Zhuo Disguised as Beggar — Create List oficial. Criado de essências de Kylin; falha consome materiais. Tipo de slot presumido (Relic).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/potala-palace-last-updated-6-19-18.38711/",
+  "thumb": "thumbs/0cc26cc4909cb03b.webp"
+ },
+ {
+  "id": "h15_flag_of_emptiness",
+  "nome": "Flag of Emptiness",
+  "tipo": "Relic",
+  "set": "h15_set_flag_of_emptiness",
+  "ef": {
+   "PhysRefl": 8,
+   "CKRefl": 8,
+   "PvpDmgDown": 10
+  },
+  "nota": "Potala Fortress (out/2017), NPC La Zhuo Disguised as Beggar — Create List oficial. Criada a partir da Demon-faced Soul Plate (100%). Cannot equip again.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/potala-palace-last-updated-6-19-18.38711/",
+  "thumb": "thumbs/3cee825f5baa8405.webp"
+ },
+ {
+  "id": "h15_four_spirits_orb",
+  "nome": "Four Spirits Orb",
+  "tipo": "Relic",
+  "set": "h15_set_flag_of_emptiness",
+  "ef": {
+   "PhysRefl": 8,
+   "CKRefl": 8,
+   "Life": 5000,
+   "Res": 70,
+   "CritDef": 20,
+   "PCKDef": 2000
+  },
+  "nota": "Potala Fortress (out/2017), NPC La Zhuo Disguised as Beggar — Create List oficial. 100% de sucesso. Na tabela não há separação entre stats próprios e de conjunto para este item; tudo lançado como próprio.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/potala-palace-last-updated-6-19-18.38711/",
+  "thumb": "thumbs/889cdc369af4a7a5.webp"
+ },
+ {
+  "id": "h15_god_of_wind",
+  "nome": "God of Wind",
+  "tipo": "Relic",
+  "set": "h15_set_god_of_wind_rain",
+  "ef": {
+   "AtkSpd": 15,
+   "CastTime": 10,
+   "Cooldown": 20
+  },
+  "nota": "Potala Fortress (out/2017), NPC La Zhuo Disguised as Beggar — Create List oficial. 100% de sucesso.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/potala-palace-last-updated-6-19-18.38711/",
+  "thumb": "thumbs/b236fb17004170a3.webp"
+ },
+ {
+  "id": "h15_god_of_rain",
+  "nome": "God of Rain",
+  "tipo": "Relic",
+  "set": "h15_set_god_of_wind_rain",
+  "ef": {
+   "AtkSpd": 15,
+   "CastTime": 10
+  },
+  "nota": "Potala Fortress (out/2017), NPC La Zhuo Disguised as Beggar — Create List oficial. 100% de sucesso.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/potala-palace-last-updated-6-19-18.38711/",
+  "thumb": "thumbs/31c4a29d2fceaea5.webp"
+ },
+ {
+  "id": "h15_snow_lotus_frozen_hat",
+  "nome": "[Epic] Snow Lotus Icy Dungeon Frozen Hat",
+  "tipo": "Hat",
+  "set": "h15_set_snow_lotus_frozen",
+  "ef": {
+   "Life": 2900,
+   "Res": 16
+  },
+  "nota": "[Epic] North Sea Icy Palace (out/2018), Dressmaker Xue Bin. Requer Dissolved Body 8. Combinar 2/4.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/north-sea-icy-palace.45012/",
+  "thumb": "thumbs/81bc46eb476d3aaa.webp"
+ },
+ {
+  "id": "h15_snow_lotus_frozen_jacket",
+  "nome": "[Epic] Snow Lotus Icy Dungeon Frozen Jacket",
+  "tipo": "Jacket",
+  "set": "h15_set_snow_lotus_frozen",
+  "ef": {
+   "Crit": 26,
+   "Res": 16
+  },
+  "nota": "[Epic] North Sea Icy Palace (out/2018), Dressmaker Xue Bin. Requer Dissolved Body 8. Combinar 2/4. 4 Pockets.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/north-sea-icy-palace.45012/",
+  "thumb": "thumbs/c3e9b73f1b3ff9c0.webp"
+ },
+ {
+  "id": "h15_snow_lotus_frozen_pants",
+  "nome": "[Epic] Snow Lotus Icy Dungeon Frozen Pants",
+  "tipo": "Pants",
+  "set": "h15_set_snow_lotus_frozen",
+  "ef": {
+   "PCKDef": 1450,
+   "Res": 16
+  },
+  "nota": "[Epic] North Sea Icy Palace (out/2018), Dressmaker Xue Bin. Requer Dissolved Body 8. Combinar 2/4. 4 Pockets.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/north-sea-icy-palace.45012/",
+  "thumb": "thumbs/01990c53c0455b5a.webp"
+ },
+ {
+  "id": "h15_snow_lotus_frozen_boots",
+  "nome": "[Epic] Snow Lotus Icy Dungeon Frozen Boots",
+  "tipo": "Boots",
+  "set": "h15_set_snow_lotus_frozen",
+  "ef": {
+   "MoveSpd": 22,
+   "Res": 16
+  },
+  "nota": "[Epic] North Sea Icy Palace (out/2018), Dressmaker Xue Bin. Requer Dissolved Body 8. Combinar 2/4.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/north-sea-icy-palace.45012/",
+  "thumb": "thumbs/f5e30f436fa59e35.webp"
+ },
+ {
+  "id": "h15_snow_lotus_frozen_wristbands",
+  "nome": "[Epic] Snow Lotus Icy Dungeon Frozen Wristbands",
+  "tipo": "Wristbands",
+  "set": "h15_set_snow_lotus_frozen",
+  "ef": {
+   "DmgFlat": 1500,
+   "CKDmgFlat": 1500,
+   "Res": 16
+  },
+  "nota": "[Epic] North Sea Icy Palace (out/2018), Dressmaker Xue Bin. Requer Dissolved Body 8. Combinar 2/4.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/north-sea-icy-palace.45012/",
+  "thumb": "thumbs/b52b6c288a3b86da.webp"
+ },
+ {
+  "id": "h15_superior_heavenly_rising_sun_sword",
+  "nome": "[Superior] Heavenly Rising Sun Sword",
+  "tipo": "arma",
+  "subtipo": "Sword",
+  "ef": {
+   "MinWD": 1317,
+   "MaxWD": 1910,
+   "Crit": 15,
+   "AR": -21,
+   "CritDmg": 30
+  },
+  "nota": "School of Rising Sun revamp (abr/2018), Weapon Master WangHoon. Requer Humble Master 6. Também Physical Balance +15% (sem chave); Balance base 15. Só a espada teve tooltip publicado; as outras 9 armas da série (Saber, Staff, Gloves, Dagger, Axe, Wheels, Spear, Spade, Bracers) aparecem só pelo nome.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/the-school-of-rising-sun.42391/",
+  "thumb": "thumbs/534584a69bd6ac8c.webp"
+ },
+ {
+  "id": "h15_rising_dragon_hat",
+  "nome": "Rising Dragon Hat",
+  "tipo": "Hat",
+  "set": "h15_set_xuchiang_silk",
+  "ef": {
+   "Crit": 19.5,
+   "Res": 10,
+   "Dodge": 10
+  },
+  "nota": "School of Rising Sun revamp (abr/2018), Master Dressmaker Soyeon Yuk. Requer Hermit 12. Dodge +10 é o atributo base do chapéu. As outras peças Rising Dragon (Jacket/Pants/Wristbands/Boots, M/F) só aparecem pelo nome.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/the-school-of-rising-sun.42391/",
+  "thumb": "thumbs/3b3f54d225d0f34e.webp"
+ },
+ {
+  "id": "h15_strong_body_christmas_costume",
+  "nome": "Strong Body Christmas Costume",
+  "tipo": "Deco",
+  "set": "h15_set_strong_body_christmas",
+  "ef": {
+   "Attr": 60,
+   "DmgFlat": 3000,
+   "CKDmgFlat": 3000,
+   "Crit": 50,
+   "CritDmg": 100
+  },
+  "nota": "Winter Sale (Item Mall, dez/2018–jan/2019), 30 dias. Stats em texto no post oficial; existem 2 estilos (Summer/Winter Christmas) com os mesmos stats.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/winter-sale-strong-body-blessing-costume-set.45656/"
+ },
+ {
+  "id": "h15_strong_body_christmas_bag1",
+  "nome": "Strong Body Christmas Bag [1]",
+  "tipo": "Bag",
+  "par": "12",
+  "set": "h15_set_strong_body_christmas",
+  "ef": {
+   "WD": 10,
+   "CritDef": 10
+  },
+  "nota": "Winter Sale (Item Mall, dez/2018–jan/2019), 30 dias. Stats em texto no post oficial; existem 2 estilos (Summer/Winter Christmas) com os mesmos stats.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/winter-sale-strong-body-blessing-costume-set.45656/"
+ },
+ {
+  "id": "h15_strong_body_christmas_bag2",
+  "nome": "Strong Body Christmas Bag [2]",
+  "tipo": "Bag",
+  "par": "12",
+  "set": "h15_set_strong_body_christmas",
+  "ef": {
+   "WD": 10,
+   "CritDef": 10
+  },
+  "nota": "Winter Sale (Item Mall, dez/2018–jan/2019), 30 dias. Stats em texto no post oficial; existem 2 estilos (Summer/Winter Christmas) com os mesmos stats.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/winter-sale-strong-body-blessing-costume-set.45656/"
+ },
+ {
+  "id": "h15_blessing_christmas_costume",
+  "nome": "Blessing Christmas Costume",
+  "tipo": "Deco",
+  "set": "h15_set_blessing_christmas",
+  "ef": {
+   "Attr": 50,
+   "DmgFlat": 4000,
+   "CKDmgFlat": 4000,
+   "Life": 5000,
+   "Vital": 5000
+  },
+  "nota": "Winter Sale (Item Mall, dez/2018–jan/2019), 30 dias. Stats em texto no post oficial; existem 2 estilos (Summer/Winter Christmas) com os mesmos stats.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/winter-sale-strong-body-blessing-costume-set.45656/"
+ },
+ {
+  "id": "h15_blessing_christmas_bag1",
+  "nome": "Blessing Christmas Bag [1]",
+  "tipo": "Bag",
+  "par": "12",
+  "set": "h15_set_blessing_christmas",
+  "ef": {
+   "AbsHP": 1,
+   "AbsVE": 1
+  },
+  "nota": "Winter Sale (Item Mall, dez/2018–jan/2019), 30 dias. Stats em texto no post oficial; existem 2 estilos (Summer/Winter Christmas) com os mesmos stats.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/winter-sale-strong-body-blessing-costume-set.45656/"
+ },
+ {
+  "id": "h15_blessing_christmas_bag2",
+  "nome": "Blessing Christmas Bag [2]",
+  "tipo": "Bag",
+  "par": "12",
+  "set": "h15_set_blessing_christmas",
+  "ef": {
+   "AbsHP": 1,
+   "AbsVE": 1
+  },
+  "nota": "Winter Sale (Item Mall, dez/2018–jan/2019), 30 dias. Stats em texto no post oficial; existem 2 estilos (Summer/Winter Christmas) com os mesmos stats.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/winter-sale-strong-body-blessing-costume-set.45656/"
+ }
+]

@@ -1,0 +1,449 @@
+{
+ "dragon_slayer": {
+  "categoria": "roupa",
+  "nome": "Tormented Justice Dragon Slayer (M)",
+  "ativacao": {
+   "1": 1,
+   "2": 3,
+   "3": 5,
+   "4": 7,
+   "5": 10
+  },
+  "linhas": [
+   {
+    "Life": 25000
+   },
+   {
+    "Vital": 20000
+   },
+   {
+    "Crit": 180
+   },
+   {
+    "CritDmg": 60
+   },
+   {
+    "Res": 5000
+   },
+   {
+    "AtkSpd": 90
+   },
+   {
+    "CastTime": 50,
+    "Cooldown": 50
+   },
+   {
+    "CritDmg": 100
+   },
+   {
+    "CKDmgFlat": 20000
+   },
+   {
+    "WD": 100
+   }
+  ],
+  "ciano": {
+   "PvpDef": {
+    "2": 1,
+    "3": 2,
+    "4": 3.5,
+    "5": 7.5
+   },
+   "CastTime": {
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 5
+   }
+  }
+ },
+ "red_xmas_bag": {
+  "categoria": "bag",
+  "nome": "Red Christmas Bag",
+  "ativacao": {
+   "2": 4
+  },
+  "linhas": [
+   {
+    "YYSB": 720
+   },
+   {
+    "Res": 1100
+   },
+   {
+    "Exp": 26
+   },
+   {
+    "Crit": 50
+   }
+  ]
+ },
+ "azure_bag": {
+  "categoria": "bag",
+  "nome": "Azure Thunder Dragon's Scale Bag",
+  "ativacao": {
+   "2": 5
+  },
+  "linhas": [
+   {
+    "Life": 32500
+   },
+   {
+    "YYSB": 2000
+   },
+   {
+    "Res": 5000
+   },
+   {
+    "AttrPct": 50
+   },
+   {
+    "Drop": 30
+   }
+  ]
+ },
+ "xmas_deco": {
+  "categoria": "deco",
+  "nome": "[2026] Blessed Christmas Costume",
+  "ativacao": {
+   "1": 6
+  },
+  "linhas": [
+   {
+    "Life": 32500
+   },
+   {
+    "Attr": 1200
+   },
+   {
+    "WD": 1200
+   },
+   {
+    "YYSB": 12000
+   },
+   {
+    "Res": 30000
+   },
+   {
+    "ResPct": 25
+   }
+  ]
+ },
+ "earrings": {
+  "categoria": "belonging",
+  "nome": "Ho Hyang / Chulmok Earrings",
+  "ativacao": {
+   "1": 3,
+   "2": 9
+  },
+  "linhas": [
+   {
+    "Drop": 100
+   },
+   {
+    "Attr": 1200
+   },
+   {
+    "WD": 220
+   },
+   {
+    "CritDmg": 400
+   },
+   {
+    "Crit": 250
+   },
+   {
+    "PCKDmg": 25000
+   },
+   {
+    "Res": 20000
+   },
+   {
+    "YYSB": 22000
+   },
+   {
+    "CC": 30
+   }
+  ]
+ },
+ "double_dragon": {
+  "categoria": "relic",
+  "nome": "Double Dragon",
+  "ativacao": {
+   "2": 6
+  },
+  "linhas": [
+   {
+    "PCKDmg": 30000
+   },
+   {
+    "CritDmg": 500
+   },
+   {
+    "WD": 350
+   },
+   {
+    "CritDef": 350
+   },
+   {
+    "YYSB": 15000
+   },
+   {
+    "Res": 15000
+   }
+  ]
+ },
+ "book_underworld": {
+  "categoria": "relic",
+  "nome": "Book of the Underworld (True)",
+  "ativacao": {
+   "1": 5
+  },
+  "linhas": [
+   {
+    "CritDmg": 220
+   },
+   {
+    "CC": 25
+   },
+   {
+    "Res": 20000
+   },
+   {
+    "WD": 70
+   },
+   {
+    "Life": 30000
+   }
+  ]
+ },
+ "soul_reaper": {
+  "categoria": "relic",
+  "nome": "Soul Reaper [True]",
+  "ativacao": {
+   "1": 2,
+   "2": 5
+  },
+  "linhas": [
+   {
+    "Life": 32500
+   },
+   {
+    "PCKDmg": 15000
+   },
+   {
+    "YYSB": 15000
+   },
+   {
+    "CritDmg": 170
+   },
+   {
+    "Crit": 150
+   }
+  ]
+ },
+ "epic_hairpin": {
+  "categoria": "relic",
+  "nome": "[Epic] Hairpins",
+  "ativacao": {
+   "1": 3,
+   "2": 6
+  },
+  "linhas": [
+   {
+    "Life": 32500
+   },
+   {
+    "YinDmg": 10000
+   },
+   {
+    "PCKDmg": 30000
+   },
+   {
+    "YYSB": 15000
+   },
+   {
+    "CritDmg": 200
+   },
+   {
+    "Crit": 150
+   }
+  ]
+ },
+ "hainan4": {
+  "categoria": "relic",
+  "nome": "Hainan [4]",
+  "ativacao": {
+   "1": 3,
+   "2": 9
+  },
+  "linhas": [
+   {
+    "CritDef": 150
+   },
+   {
+    "PCKDmg": 24000
+   },
+   {
+    "AbsHP": 9
+   },
+   {
+    "YYSB": 15000
+   },
+   {
+    "Life": 32500
+   },
+   {
+    "WD": 200
+   },
+   {
+    "Attr": 800
+   },
+   {
+    "Res": 10000
+   },
+   {
+    "CritDmg": 400
+   }
+  ]
+ },
+ "blue_snake": {
+  "categoria": "relic",
+  "nome": "Blue Snake",
+  "ativacao": {
+   "2": 7
+  },
+  "linhas": [
+   {
+    "Life": 30000
+   },
+   {
+    "CC": 30
+   },
+   {
+    "PCKDmg": 25000
+   },
+   {
+    "CritDmg": 250
+   },
+   {
+    "Drop": 150
+   },
+   {
+    "Res": 5000
+   },
+   {
+    "YYSB": 10000
+   }
+  ]
+ },
+ "dark_dragon": {
+  "categoria": "relic",
+  "nome": "Dark Dragon (trio)",
+  "ativacao": {
+   "2": 3,
+   "3": 8
+  },
+  "linhas": [
+   {
+    "PCKDmg": 15000
+   },
+   {
+    "WD": 150
+   },
+   {
+    "Crit": 150
+   },
+   {
+    "YinDmgPct": 20
+   },
+   {
+    "YangDmgPct": 20
+   },
+   {
+    "SoulDmgPct": 20
+   },
+   {
+    "BodyDmgPct": 20
+   },
+   {
+    "CritDmg": 250
+   }
+  ]
+ },
+ "blood_sky": {
+  "categoria": "relic",
+  "nome": "[Blood Sky] Fallen Deity",
+  "ativacao": {
+   "1": 2,
+   "2": 6
+  },
+  "linhas": [
+   {
+    "Attr": 600
+   },
+   {
+    "Exp": 150
+   },
+   {
+    "Drop": 150
+   },
+   {
+    "CritDmg": 250
+   },
+   {
+    "Crit": 150
+   },
+   {
+    "PCKDmg": 25000
+   }
+  ]
+ },
+ "frozen": {
+  "categoria": "relic",
+  "nome": "Frozen Statues (trio)",
+  "ativacao": {
+   "1": 3,
+   "3": 12
+  },
+  "linhas": [
+   {
+    "PhysRefl": 50
+   },
+   {
+    "CKRefl": 50
+   },
+   {
+    "YinDmg": 12000
+   },
+   {
+    "CritDmg": 280
+   },
+   {
+    "MinArtPct": 180
+   },
+   {
+    "PvpOffset": 50
+   },
+   {
+    "Crit": 192
+   },
+   {
+    "Crash": 66
+   },
+   {
+    "YYSB": 20000
+   },
+   {
+    "WD": 200
+   },
+   {
+    "MinWD": 7800
+   },
+   {
+    "MaxWD": 12500
+   }
+  ]
+ }
+}

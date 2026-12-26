@@ -1,0 +1,59 @@
+# CI: instala, faz o build, roda os testes de unidade, confere o build e um smoke Playwright no site gerado.
+# Roda em todo push/PR — inclusive nos PRs de dados abertos pelo pipeline dos agentes (portão antes da revisão humana).
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0            # diff de escopo contra a base
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # Em TODO PR (o pipeline-checks.yml só roda quando há dados/motor/pipeline no diff): PR do bot (branch
+      # dados/comunidade-* ou autor = vars.CALC9D_BOT_LOGIN) só pode tocar dados. Um bot comprometido não passa código.
+      - name: Escopo de PR do bot
+        if: github.event_name == 'pull_request'
+        env:
+          HEAD_REF: ${{ github.head_ref }}
+          BASE_REF: ${{ github.base_ref }}
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+          CALC9D_BOT_LOGIN: ${{ vars.CALC9D_BOT_LOGIN }}
+        run: node services/pipeline/scripts/check-pr.mjs --base "origin/$BASE_REF" --branch "$HEAD_REF"
+      - name: Build
+        run: npm run build
+      - name: Testes de unidade (motor, contribuições, validação de dados)
+        run: npm test
+      - name: Confere o build (núcleo minificado + dados publicados = fonte)
+        run: npm run check:dist
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Playwright (Python) + Chromium
+        run: |
+          pip install playwright==1.* pillow
+          python -m playwright install --with-deps chromium
+      - name: Smoke Playwright (slot, tooltip, idiomas, checador visual 1600/390)
+        env:
+          CALC9D_CHROME: /usr/bin/google-chrome
+        run: bash qa/run.sh --rapido
+      - name: Relatórios do QA
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-out
+          path: qa/out/
+          retention-days: 7

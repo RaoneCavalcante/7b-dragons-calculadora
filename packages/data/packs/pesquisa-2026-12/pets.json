@@ -1,0 +1,136 @@
+[
+ {
+  "id": "bluedragon",
+  "nome": "East Guardian - Blue Dragon",
+  "rank": 5,
+  "propria": {
+   "nome": "Blue Dragon (90)",
+   "ef": {
+    "Crit": 75,
+    "CKDmgFlat": 7000,
+    "Life": 12000
+   }
+  },
+  "fonte": "https://forums.playredfox.com/index.php?threads/rank-5-normal-and-superior-guardians-skills-list.52403/"
+ },
+ {
+  "id": "sup_bluedragon",
+  "nome": "Superior Blue Dragon",
+  "rank": 5,
+  "propria": {
+   "nome": "Blue Dragon (Water) (180)",
+   "ef": {
+    "Crit": 120,
+    "CritDmg": 120,
+    "Res": 800,
+    "Life": 30000,
+    "Drop": 50
+   }
+  },
+  "fonte": "https://forums.playredfox.com/index.php?threads/rank-5-normal-and-superior-guardians-skills-list.52403/"
+ },
+ {
+  "id": "sup_whitetiger",
+  "nome": "Superior White Tiger",
+  "rank": 5,
+  "propria": {
+   "nome": "White Tiger (Light) (180)",
+   "ef": {
+    "Crit": 120,
+    "CritDmg": 120,
+    "Res": 800,
+    "Life": 30000,
+    "Create": 15
+   }
+  },
+  "fonte": "https://forums.playredfox.com/index.php?threads/rank-5-normal-and-superior-guardians-skills-list.52403/"
+ },
+ {
+  "id": "sup_tortoise",
+  "nome": "Superior Black Tortoise",
+  "rank": 5,
+  "propria": {
+   "nome": "Black Tortoise (Earth) (180)",
+   "ef": {
+    "Crit": 120,
+    "CritDmg": 120,
+    "YYSB": 2500,
+    "Life": 30000,
+    "Exp": 50
+   }
+  },
+  "fonte": "https://forums.playredfox.com/index.php?threads/rank-5-normal-and-superior-guardians-skills-list.52403/"
+ },
+ {
+  "id": "sup_phoenix",
+  "nome": "Superior Vermilion Phoenix",
+  "rank": 5,
+  "propria": {
+   "nome": "Vermilion Phoenix (Dark) (180)",
+   "ef": {
+    "Crit": 120,
+    "CritDmg": 120,
+    "YYSB": 2500,
+    "Life": 30000,
+    "Exp": 50
+   }
+  },
+  "fonte": "https://forums.playredfox.com/index.php?threads/rank-5-normal-and-superior-guardians-skills-list.52403/"
+ },
+ {
+  "id": "bloodkylin",
+  "nome": "Blood Kylin",
+  "rank": 5,
+  "propria": {
+   "nome": "Blood Kylin (90)",
+   "ef": {
+    "Drop": 100,
+    "Exp": 100,
+    "KFExp": 100,
+    "AtkSpd": 50
+   }
+  },
+  "fonte": "https://forums.playredfox.com/index.php?threads/rank-5-normal-and-superior-guardians-skills-list.52403/"
+ },
+ {
+  "id": "ninetail",
+  "nome": "Eternal Nine-Tail Fox",
+  "rank": 5,
+  "propria": {
+   "nome": "Nine-Tail Fox (90)",
+   "ef": {
+    "AtkSpd": 40,
+    "AbsHP": 5,
+    "Life": 12000
+   }
+  },
+  "fonte": "https://forums.playredfox.com/index.php?threads/rank-5-normal-and-superior-guardians-skills-list.52403/"
+ },
+ {
+  "id": "goku",
+  "nome": "Black Witch Goku",
+  "rank": 5,
+  "propria": {
+   "nome": "Black Witch Goku (90)",
+   "ef": {
+    "Crit": 75,
+    "DmgFlat": 7000,
+    "Life": 11000
+   }
+  },
+  "fonte": "https://forums.playredfox.com/index.php?threads/rank-5-normal-and-superior-guardians-skills-list.52403/"
+ },
+ {
+  "id": "xmas_guardian",
+  "nome": "[2026] Christmas Guardian Spirit",
+  "rank": 4,
+  "propria": {
+   "nome": "[2026] Christmas Guardian Spirit (90)",
+   "ef": {
+    "Drop": 250,
+    "Exp": 250
+   }
+  },
+  "fonte": "https://forums.playredfox.com/index.php?threads/christmas-new-year-celebration-2026.61064/"
+ }
+]

@@ -1,0 +1,183 @@
+[
+ {
+  "id": "cd_jade_normal",
+  "nome": "Christmas Dawn Heavenly Blessed Jade",
+  "tipo": "Relic",
+  "set": "christmas_dawn",
+  "ef": {
+   "Life": 15000,
+   "CritDmg": 90,
+   "Crit": 80,
+   "CritDef": 120,
+   "Res": 1000
+  },
+  "nota": "Evento Natal 2026 · tier Normal · verde do conjunto ainda desconhecido",
+  "fonte": "https://forums.playredfox.com/index.php?threads/christmas-new-year-celebration-2026.61064/"
+ },
+ {
+  "id": "cd_plate_normal",
+  "nome": "Christmas Dawn Earthly Blessed Plate",
+  "tipo": "Relic",
+  "set": "christmas_dawn",
+  "ef": {
+   "Life": 15000,
+   "YYSB": 1000,
+   "WD": 80,
+   "PCKDmg": 10000,
+   "AbsHP": 2
+  },
+  "nota": "Evento Natal 2026 · tier Normal · verde do conjunto ainda desconhecido",
+  "fonte": "https://forums.playredfox.com/index.php?threads/christmas-new-year-celebration-2026.61064/"
+ },
+ {
+  "id": "cd_jade_true",
+  "nome": "Christmas Dawn Heavenly Blessed Jade (True)",
+  "tipo": "Relic",
+  "set": "christmas_dawn",
+  "ef": {
+   "Life": 20000,
+   "CritDmg": 150,
+   "Crit": 110,
+   "CritDef": 200,
+   "Res": 3000
+  },
+  "nota": "Evento Natal 2026 · tier True · verde do conjunto ainda desconhecido",
+  "fonte": "https://forums.playredfox.com/index.php?threads/christmas-new-year-celebration-2026.61064/"
+ },
+ {
+  "id": "cd_plate_true",
+  "nome": "Christmas Dawn Earthly Blessed Plate (True)",
+  "tipo": "Relic",
+  "set": "christmas_dawn",
+  "ef": {
+   "Life": 20000,
+   "YYSB": 2000,
+   "WD": 120,
+   "PCKDmg": 18000,
+   "AbsHP": 3.5
+  },
+  "nota": "Evento Natal 2026 · tier True · verde do conjunto ainda desconhecido",
+  "fonte": "https://forums.playredfox.com/index.php?threads/christmas-new-year-celebration-2026.61064/"
+ },
+ {
+  "id": "cd_jade_extreme",
+  "nome": "Christmas Dawn Heavenly Blessed Jade (Extreme)",
+  "tipo": "Relic",
+  "set": "christmas_dawn",
+  "ef": {
+   "Life": 25000,
+   "CritDmg": 200,
+   "Crit": 150,
+   "CritDef": 250,
+   "Res": 5000
+  },
+  "nota": "Evento Natal 2026 · tier Extreme · verde do conjunto ainda desconhecido",
+  "fonte": "https://forums.playredfox.com/index.php?threads/christmas-new-year-celebration-2026.61064/"
+ },
+ {
+  "id": "cd_plate_extreme",
+  "nome": "Christmas Dawn Earthly Blessed Plate (Extreme)",
+  "tipo": "Relic",
+  "set": "christmas_dawn",
+  "ef": {
+   "Life": 25000,
+   "YYSB": 3000,
+   "WD": 180,
+   "PCKDmg": 22000,
+   "AbsHP": 5.5
+  },
+  "nota": "Evento Natal 2026 · tier Extreme · verde do conjunto ainda desconhecido",
+  "fonte": "https://forums.playredfox.com/index.php?threads/christmas-new-year-celebration-2026.61064/"
+ },
+ {
+  "id": "spear",
+  "_mesclar": true,
+  "dano_min": 8266,
+  "dano_max": 15122
+ },
+ {
+  "id": "sword",
+  "_mesclar": true,
+  "dano_min": 7475,
+  "dano_max": 10927
+ },
+ {
+  "id": "ds_hat",
+  "_mesclar": true,
+  "refino_linhas": {
+   "tipo": "ck",
+   "por_nivel": {
+    "CKDef": 15,
+    "CKAR": 50,
+    "CKDmgPct2": 1
+   },
+   "fonte": "linhas [Chi Kung] dos prints +15 divididas por 15; regra 'valor × nível' da wiki Papaya"
+  }
+ },
+ {
+  "id": "ds_jacket",
+  "_mesclar": true,
+  "refino_linhas": {
+   "tipo": "ck",
+   "por_nivel": {
+    "CKDef": 50,
+    "VitalPct": 1,
+    "CKCritDodge": 1
+   },
+   "fonte": "linhas [Chi Kung] dos prints +15 divididas por 15; regra 'valor × nível' da wiki Papaya"
+  }
+ },
+ {
+  "id": "ds_pants",
+  "_mesclar": true,
+  "refino_linhas": {
+   "tipo": "ck",
+   "por_nivel": {
+    "CKDef": 40,
+    "Life": 100,
+    "Vital": 100,
+    "CKCritDodge": 1
+   },
+   "fonte": "linhas [Chi Kung] dos prints +15 divididas por 15; regra 'valor × nível' da wiki Papaya"
+  }
+ },
+ {
+  "id": "ds_boots",
+  "_mesclar": true,
+  "refino_linhas": {
+   "tipo": "ck",
+   "por_nivel": {
+    "CKDef": 25,
+    "MoveSpd": 1,
+    "CKDodge": 100
+   },
+   "fonte": "linhas [Chi Kung] dos prints +15 divididas por 15; regra 'valor × nível' da wiki Papaya"
+  }
+ },
+ {
+  "id": "ds_wrist",
+  "_mesclar": true,
+  "refino_linhas": {
+   "tipo": "ck",
+   "por_nivel": {
+    "CKDef": 10,
+    "Crit": 1,
+    "Wis": 1
+   },
+   "fonte": "linhas [Chi Kung] dos prints +15 divididas por 15; regra 'valor × nível' da wiki Papaya"
+  }
+ },
+ {
+  "id": "xmas_bell",
+  "nome": "Christmas Starlight Golden Bell",
+  "tipo": "arma",
+  "subtipo": "Bracer",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "ef": {
+   "Crit": 14
+  },
+  "nota": "Arma de evento (buff): skill de 10 min com EXP +900% e Item Drop +250% (recast 60 min).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/christmas-new-year-celebration-2026.61064/"
+ }
+]

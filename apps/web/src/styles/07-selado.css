@@ -1,0 +1,36 @@
+/* Sealed Extension ("Unsealed Beads"): cápsulas Y/X no detalhe do item + editor da linha; bloco de bônus de combate */
+.sl{margin:8px 0;padding:8px 10px;border-radius:16px;background:#0b0c0e;border:1px solid #23252b}
+.slh{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-height:28px}.slh b{font-size:12.5px;color:var(--gd)}
+.slq{font-weight:800;font-size:12px;padding:2px 9px;border-radius:999px;background:var(--s3)}
+.slmx{margin-left:auto;display:flex;align-items:center;gap:6px;font-size:12px;color:var(--mu)}
+.slmx select{background:var(--s2);border:1px solid var(--ln);border-radius:999px;padding:4px 10px;min-height:32px;cursor:pointer}
+.slcs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;margin-top:7px}
+.slc{--g:#6f737c;border:1px solid color-mix(in srgb,var(--g) 55%,transparent);background:color-mix(in srgb,var(--g) 14%,#0d0e10);border-radius:999px;min-height:40px;padding:3px 2px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.12;overflow:hidden}
+.slc b{font-size:12px;color:var(--tx);white-space:nowrap}.slc small{font-size:9.5px;color:color-mix(in srgb,var(--g) 65%,#ddd);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.slc.vz{--g:#3a3d44;border-style:dashed;color:var(--mu);font-size:16px;background:transparent}
+.slc.on{outline:2px solid var(--ac);outline-offset:1px}
+.sled{margin-top:8px;padding:10px;border-radius:16px;background:var(--s2);border:1px solid var(--ln);display:flex;flex-direction:column;gap:8px}
+.sledh{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;align-items:center}.sledh small{font-size:11.5px;line-height:1.25}.sledh small.cb{color:#ffb070}
+.sled .busca.bs{margin:0}
+.slsel{width:100%;background:#0d0d0f;border:1px solid #2a2620;border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer}
+.slg{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
+.slg button{--g:#9a9ea8;flex:1 1 0;border:1px solid color-mix(in srgb,var(--g) 50%,transparent);background:transparent;color:var(--g);border-radius:999px;min-height:34px;padding:4px 3px;font-size:11.5px;font-weight:700;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.slg button.on{background:var(--g);color:#111}
+.slrow{display:flex;gap:8px;align-items:center}
+.slv{flex:1;display:flex;align-items:center;gap:8px;background:#0d0d0f;border:1px solid #2a2620;border-radius:999px;padding:0 14px;min-height:40px}
+.slv span{font-size:12px;color:var(--mu)}.slv input{flex:1;width:0;border:0;background:none;outline:none;font-weight:700;text-align:right;padding:8px 0}.slv em{font-style:normal;color:var(--mu);min-width:10px}
+.slv:focus-within{border-color:var(--ac)}
+.slfill{align-self:flex-start;font-size:12.5px}
+#tip .tsl{margin:6px 0;padding:6px 10px;border-radius:12px;background:#0b0c0e}#tip .tsl p{margin:0;display:flex;gap:8px;align-items:center;font-size:12.5px}
+#tip .tsl p b{color:var(--gd)}#tip .tsl .lnk{margin-left:auto;font-size:12px;padding:2px}#tip .tsl ul{margin:4px 0 0;padding-left:16px;font-size:12px;color:#ffb070}
+#tip .tdif li.tsub{display:block;font-size:11px;color:var(--mu);margin-top:4px}
+.cmb{padding:8px 10px;margin-top:8px}.cmbh{display:flex;align-items:center;gap:8px}.cmbh b{font-size:12.5px;color:var(--gd)}
+.inf{margin-left:auto;width:28px;height:28px;border-radius:50%;border:1px solid var(--ln);background:var(--s3);font-weight:800;font-style:italic;cursor:pointer;font-size:12px;flex:none}
+.cmbl{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.cmbl span{font-size:12px;color:var(--mu);background:#0b0c0e;border-radius:999px;padding:3px 10px;display:inline-flex;gap:6px;align-items:center}.cmbl b{color:#ffb070}.cmbl i{display:none}
+.cmbn{margin:6px 2px 0;font-size:11.5px;color:#6f737c}
+@media (max-width:760px){
+  .slc,.slg button,.slv,.slsel,.slmx select{min-height:44px}.inf{width:44px;height:44px}#tip .tsl .lnk,.slfill{min-height:44px}
+  .slcs{grid-template-columns:repeat(3,minmax(0,1fr))}.slc{border-radius:16px}
+  .slg{gap:4px}.slg button{padding:4px 2px;font-size:11.5px}
+  .sled .x.sm{width:44px;height:44px}.sled .cap.sm{min-height:44px}.sled input{min-height:44px;padding-top:0!important;padding-bottom:0!important}
+}

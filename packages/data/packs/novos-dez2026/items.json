@@ -1,0 +1,1009 @@
+[
+ {
+  "id": "dz26_dcloud_saber",
+  "nome": "Dark Cloud Dragon Fang Saber",
+  "tipo": "arma",
+  "subtipo": "Saber",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 8764,
+  "dano_max": 12908,
+  "ef": {
+   "CritDef": 250,
+   "CritDmg": 80,
+   "PCKDef": 12000,
+   "Res": 4000,
+   "CC": 20,
+   "Crit": 110,
+   "AR": -28
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 1). Tipo no jogo: Saber. Dano 8764~12908 (+0, sem refino). Vermelho: Critical Defense +250%, Damage +80% on Critical Hit, Physical/CK Defense +12000, All Resistance +4000, resiste a controle (Stun, Paralysis, Silence, Sleep, Disrupted Nerves, Poison, Nerve Poison, Lethal Poison, Confusion, Darkness, Shackles, Fear, Blindness, Bleeding) com 20% de chance → CC 20. Branco: Critical Rate 11000/10000 → Crit 110. Attack Rate −28 → AR −28. Balance 20 (sem chave: é o Balance base da arma, não CK Balance %). Requer 12 Heavenly Immortal; Required Str 340 / Dex 340. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios.",
+  "fonte": "docx do usuário (dez/2026), imagem 1",
+  "thumb": "thumbs/fd6de6fb9eda483c.webp"
+ },
+ {
+  "id": "dz26_dcloud_staff",
+  "nome": "Dark Cloud Dragon Fang Staff",
+  "tipo": "arma",
+  "subtipo": "Staff",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 9813,
+  "dano_max": 12321,
+  "ef": {
+   "CritDef": 250,
+   "CritDmg": 80,
+   "PCKDef": 12000,
+   "Res": 4000,
+   "CC": 20,
+   "Crit": 110,
+   "AR": -28
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 2). Tipo no jogo: Staff. Dano 9813~12321 (+0, sem refino). Vermelho: Critical Defense +250%, Damage +80% on Critical Hit, Physical/CK Defense +12000, All Resistance +4000, resiste a controle (Stun, Paralysis, Silence, Sleep, Disrupted Nerves, Poison, Nerve Poison, Lethal Poison, Confusion, Darkness, Shackles, Fear, Blindness, Bleeding) com 20% de chance → CC 20. Branco: Critical Rate 11000/10000 → Crit 110. Attack Rate −28 → AR −28. Balance 15 (sem chave: é o Balance base da arma, não CK Balance %). Requer 12 Heavenly Immortal; Required Str 340 / Dex 340. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios.",
+  "fonte": "docx do usuário (dez/2026), imagem 2",
+  "thumb": "thumbs/6bb5d90c31efbc11.webp"
+ },
+ {
+  "id": "dz26_dcloud_glove",
+  "nome": "Dark Cloud Dragon Fang Glove",
+  "tipo": "arma",
+  "subtipo": "Gloves",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 8188,
+  "dano_max": 12939,
+  "ef": {
+   "CritDef": 250,
+   "CritDmg": 80,
+   "PCKDef": 12000,
+   "Res": 4000,
+   "CC": 20,
+   "Crit": 110,
+   "AR": -28
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 3). Tipo no jogo: Hands and Feet. Dano 8188~12939 (+0, sem refino). Vermelho: Critical Defense +250%, Damage +80% on Critical Hit, Physical/CK Defense +12000, All Resistance +4000, resiste a controle (Stun, Paralysis, Silence, Sleep, Disrupted Nerves, Poison, Nerve Poison, Lethal Poison, Confusion, Darkness, Shackles, Fear, Blindness, Bleeding) com 20% de chance → CC 20. Branco: Critical Rate 11000/10000 → Crit 110. Attack Rate −28 → AR −28. Balance 20 (sem chave: é o Balance base da arma, não CK Balance %). Requer 12 Heavenly Immortal; Required Str 295 / Dex 295. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios.",
+  "fonte": "docx do usuário (dez/2026), imagem 3",
+  "thumb": "thumbs/edfbe29625fdc320.webp"
+ },
+ {
+  "id": "dz26_dcloud_dagger",
+  "nome": "Dark Cloud Dragon Fang Dagger",
+  "tipo": "arma",
+  "subtipo": "Dagger",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 8188,
+  "dano_max": 12939,
+  "ef": {
+   "CritDef": 250,
+   "CritDmg": 80,
+   "PCKDef": 12000,
+   "Res": 4000,
+   "CC": 20,
+   "Crit": 110,
+   "AR": -28
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 4). Tipo no jogo: Dagger. Dano 8188~12939 (+0, sem refino). Vermelho: Critical Defense +250%, Damage +80% on Critical Hit, Physical/CK Defense +12000, All Resistance +4000, resiste a controle (Stun, Paralysis, Silence, Sleep, Disrupted Nerves, Poison, Nerve Poison, Lethal Poison, Confusion, Darkness, Shackles, Fear, Blindness, Bleeding) com 20% de chance → CC 20. Branco: Critical Rate 11000/10000 → Crit 110. Attack Rate −28 → AR −28. Balance 20 (sem chave: é o Balance base da arma, não CK Balance %). Requer 12 Heavenly Immortal; Required Str 295 / Dex 295. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios.",
+  "fonte": "docx do usuário (dez/2026), imagem 4",
+  "thumb": "thumbs/23aba62ad0ae8ec2.webp"
+ },
+ {
+  "id": "dz26_dcloud_sword",
+  "nome": "Dark Cloud Dragon Fang Sword",
+  "tipo": "arma",
+  "subtipo": "Sword",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 8764,
+  "dano_max": 12908,
+  "ef": {
+   "CritDef": 250,
+   "CritDmg": 80,
+   "PCKDef": 12000,
+   "Res": 4000,
+   "CC": 20,
+   "Crit": 110,
+   "AR": -28
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 5). Tipo no jogo: Sword. Dano 8764~12908 (+0, sem refino). Vermelho: Critical Defense +250%, Damage +80% on Critical Hit, Physical/CK Defense +12000, All Resistance +4000, resiste a controle (Stun, Paralysis, Silence, Sleep, Disrupted Nerves, Poison, Nerve Poison, Lethal Poison, Confusion, Darkness, Shackles, Fear, Blindness, Bleeding) com 20% de chance → CC 20. Branco: Critical Rate 11000/10000 → Crit 110. Attack Rate −28 → AR −28. Balance 20 (sem chave: é o Balance base da arma, não CK Balance %). Requer 12 Heavenly Immortal; Required Str 340 / Dex 340. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios.",
+  "fonte": "docx do usuário (dez/2026), imagem 5",
+  "thumb": "thumbs/ac3c9b22f9a1bb34.webp"
+ },
+ {
+  "id": "dz26_dcloud_axe",
+  "nome": "Dark Cloud Dragon Fang Axe",
+  "tipo": "arma",
+  "subtipo": "Axe",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 8188,
+  "dano_max": 12939,
+  "ef": {
+   "CritDef": 250,
+   "CritDmg": 80,
+   "PCKDef": 12000,
+   "Res": 4000,
+   "CC": 20,
+   "Crit": 110,
+   "AR": -28
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 6). Tipo no jogo: Axe. Dano 8188~12939 (+0, sem refino). Vermelho: Critical Defense +250%, Damage +80% on Critical Hit, Physical/CK Defense +12000, All Resistance +4000, resiste a controle (Stun, Paralysis, Silence, Sleep, Disrupted Nerves, Poison, Nerve Poison, Lethal Poison, Confusion, Darkness, Shackles, Fear, Blindness, Bleeding) com 20% de chance → CC 20. Branco: Critical Rate 11000/10000 → Crit 110. Attack Rate −28 → AR −28. Balance 20 (sem chave: é o Balance base da arma, não CK Balance %). Requer 12 Heavenly Immortal; Required Str 295 / Dex 295. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios.",
+  "fonte": "docx do usuário (dez/2026), imagem 6",
+  "thumb": "thumbs/e982d263bed9b23d.webp"
+ },
+ {
+  "id": "dz26_dcloud_wheel",
+  "nome": "Dark Cloud Dragon Fang Wheel",
+  "tipo": "arma",
+  "subtipo": "Wheel",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 9818,
+  "dano_max": 12321,
+  "ef": {
+   "CritDef": 250,
+   "CritDmg": 80,
+   "PCKDef": 12000,
+   "Res": 4000,
+   "CC": 20,
+   "Crit": 110,
+   "AR": -28
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 7). Tipo no jogo: Wheels. Dano 9818~12321 (+0, sem refino). Vermelho: Critical Defense +250%, Damage +80% on Critical Hit, Physical/CK Defense +12000, All Resistance +4000, resiste a controle (Stun, Paralysis, Silence, Sleep, Disrupted Nerves, Poison, Nerve Poison, Lethal Poison, Confusion, Darkness, Shackles, Fear, Blindness, Bleeding) com 20% de chance → CC 20. Branco: Critical Rate 11000/10000 → Crit 110. Attack Rate −28 → AR −28. Balance 15 (sem chave: é o Balance base da arma, não CK Balance %). Requer 12 Heavenly Immortal; Required Str 340 / Dex 340. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios.",
+  "fonte": "docx do usuário (dez/2026), imagem 7",
+  "thumb": "thumbs/cc1a73d2a6d02339.webp"
+ },
+ {
+  "id": "dz26_dcloud_spear",
+  "nome": "Dark Cloud Dragon Fang Spear",
+  "tipo": "arma",
+  "subtipo": "Spear",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 7313,
+  "dano_max": 13601,
+  "ef": {
+   "CritDef": 250,
+   "CritDmg": 80,
+   "PCKDef": 12000,
+   "Res": 4000,
+   "CC": 20,
+   "Crit": 110,
+   "AR": -28
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 8). Tipo no jogo: Spear. Dano 7313~13601 (+0, sem refino). Vermelho: Critical Defense +250%, Damage +80% on Critical Hit, Physical/CK Defense +12000, All Resistance +4000, resiste a controle (Stun, Paralysis, Silence, Sleep, Disrupted Nerves, Poison, Nerve Poison, Lethal Poison, Confusion, Darkness, Shackles, Fear, Blindness, Bleeding) com 20% de chance → CC 20. Branco: Critical Rate 11000/10000 → Crit 110. Attack Rate −28 → AR −28. Balance 30 (sem chave: é o Balance base da arma, não CK Balance %). Requer 12 Heavenly Immortal; Required Str 340 / Dex 340. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios.",
+  "fonte": "docx do usuário (dez/2026), imagem 8",
+  "thumb": "thumbs/482a7dfe65e5e7c4.webp"
+ },
+ {
+  "id": "dz26_dcloud_polearm",
+  "nome": "Dark Cloud Dragon Fang Polearm",
+  "tipo": "arma",
+  "subtipo": "Polearm",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 7313,
+  "dano_max": 13601,
+  "ef": {
+   "CritDef": 250,
+   "CritDmg": 80,
+   "PCKDef": 12000,
+   "Res": 4000,
+   "CC": 20,
+   "Crit": 110,
+   "AR": -28
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 9). Tipo no jogo: Polearm. Dano 7313~13601 (+0, sem refino). Vermelho: Critical Defense +250%, Damage +80% on Critical Hit, Physical/CK Defense +12000, All Resistance +4000, resiste a controle (Stun, Paralysis, Silence, Sleep, Disrupted Nerves, Poison, Nerve Poison, Lethal Poison, Confusion, Darkness, Shackles, Fear, Blindness, Bleeding) com 20% de chance → CC 20. Branco: Critical Rate 11000/10000 → Crit 110. Attack Rate −28 → AR −28. Balance 30 (sem chave: é o Balance base da arma, não CK Balance %). Requer 12 Heavenly Immortal; Required Str 340 / Dex 340. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios.",
+  "fonte": "docx do usuário (dez/2026), imagem 9",
+  "thumb": "thumbs/7c0bd918096b48a6.webp"
+ },
+ {
+  "id": "dz26_dcloud_bracer",
+  "nome": "Dark Cloud Dragon Fang Bracer",
+  "tipo": "arma",
+  "subtipo": "Bracer",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 10240,
+  "dano_max": 13425,
+  "dano_tipo": "ck",
+  "ef": {
+   "CritDef": 250,
+   "CritDmg": 80,
+   "PCKDef": 12000,
+   "Res": 4000,
+   "CC": 20,
+   "Crit": 110
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 10). Tipo no jogo: Bracer. Dano CK 10240~13425 (+0, sem refino). Vermelho: Critical Defense +250%, Damage +80% on Critical Hit, Physical/CK Defense +12000, All Resistance +4000, resiste a controle (Stun, Paralysis, Silence, Sleep, Disrupted Nerves, Poison, Nerve Poison, Lethal Poison, Confusion, Darkness, Shackles, Fear, Blindness, Bleeding) com 20% de chance → CC 20. Branco: Critical Rate 11000/10000 → Crit 110. Requer 12 Heavenly Immortal; Required Wis 295 / Dex 295. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios.",
+  "fonte": "docx do usuário (dez/2026), imagem 10",
+  "thumb": "thumbs/53f10ba3f8412741.webp"
+ },
+ {
+  "id": "dz26_dstar_sword",
+  "nome": "Dark Star Dragon Fang Sword",
+  "tipo": "arma",
+  "subtipo": "Sword",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 9494,
+  "dano_max": 13753,
+  "ef": {
+   "Res": 4000,
+   "PvpDmgDown": 40,
+   "PCKDef": 18000,
+   "CritDmg": 100,
+   "Crit": 250,
+   "AR": -28
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 11). Tipo no jogo: Sword. Dano 9494~13753 (+0, sem refino). Vermelho: All Resistance +4000, (PVP) 4000/10000 dmg decrease → PvpDmgDown 40, Physical/CK Defense +18000, Damage +100% on Critical Hit, Critical Rate 10000/10000. Branco: Critical Rate 15000/10000. Crit = 100 (vermelho) + 150 (branco) = 250. Attack Rate −28 → AR −28. Balance 20 (sem chave: é o Balance base da arma, não CK Balance %). Requer 12 Heavenly Immortal; Required Str 340 / Dex 340. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios.",
+  "fonte": "docx do usuário (dez/2026), imagem 11",
+  "thumb": "thumbs/ac3c9b22f9a1bb34.webp"
+ },
+ {
+  "id": "dz26_dstar_saber",
+  "nome": "Dark Star Dragon Fang Saber",
+  "tipo": "arma",
+  "subtipo": "Saber",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 9494,
+  "dano_max": 13753,
+  "ef": {
+   "Res": 4000,
+   "PvpDmgDown": 40,
+   "PCKDef": 18000,
+   "CritDmg": 100,
+   "Crit": 250,
+   "AR": -28
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 12). Tipo no jogo: Saber. Dano 9494~13753 (+0, sem refino). Vermelho: All Resistance +4000, (PVP) 4000/10000 dmg decrease → PvpDmgDown 40, Physical/CK Defense +18000, Damage +100% on Critical Hit, Critical Rate 10000/10000. Branco: Critical Rate 15000/10000. Crit = 100 (vermelho) + 150 (branco) = 250. Attack Rate −28 → AR −28. Balance 20 (sem chave: é o Balance base da arma, não CK Balance %). Requer 12 Heavenly Immortal; Required Str 340 / Dex 340. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios.",
+  "fonte": "docx do usuário (dez/2026), imagem 12",
+  "thumb": "thumbs/fd6de6fb9eda483c.webp"
+ },
+ {
+  "id": "dz26_dstar_staff",
+  "nome": "Dark Star Dragon Fang Staff",
+  "tipo": "arma",
+  "subtipo": "Staff",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 10631,
+  "dano_max": 13130,
+  "ef": {
+   "Res": 4000,
+   "PvpDmgDown": 40,
+   "PCKDef": 18000,
+   "CritDmg": 100,
+   "Crit": 250,
+   "AR": -28
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 13). Tipo no jogo: Staff. Dano 10631~13130 (+0, sem refino). Vermelho: All Resistance +4000, (PVP) 4000/10000 dmg decrease → PvpDmgDown 40, Physical/CK Defense +18000, Damage +100% on Critical Hit, Critical Rate 10000/10000. Branco: Critical Rate 15000/10000. Crit = 100 (vermelho) + 150 (branco) = 250. Attack Rate −28 → AR −28. Balance 15 (sem chave: é o Balance base da arma, não CK Balance %). Requer 12 Heavenly Immortal; Required Str 340 / Dex 340. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios. Último dígito do dano máximo parcialmente encoberto; 13130 confere com o Wheel da mesma família.",
+  "fonte": "docx do usuário (dez/2026), imagem 13",
+  "thumb": "thumbs/6bb5d90c31efbc11.webp"
+ },
+ {
+  "id": "dz26_dstar_glove",
+  "nome": "Dark Star Dragon Fang Glove",
+  "tipo": "arma",
+  "subtipo": "Gloves",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 8870,
+  "dano_max": 13787,
+  "ef": {
+   "Res": 4000,
+   "PvpDmgDown": 40,
+   "PCKDef": 18000,
+   "CritDmg": 100,
+   "Crit": 250,
+   "AR": -28
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 14). Tipo no jogo: Hands and Feet. Dano 8870~13787 (+0, sem refino). Vermelho: All Resistance +4000, (PVP) 4000/10000 dmg decrease → PvpDmgDown 40, Physical/CK Defense +18000, Damage +100% on Critical Hit, Critical Rate 10000/10000. Branco: Critical Rate 15000/10000. Crit = 100 (vermelho) + 150 (branco) = 250. Attack Rate −28 → AR −28. Balance 20 (sem chave: é o Balance base da arma, não CK Balance %). Requer 12 Heavenly Immortal; Required Str 295 / Dex 295. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios.",
+  "fonte": "docx do usuário (dez/2026), imagem 14",
+  "thumb": "thumbs/edfbe29625fdc320.webp"
+ },
+ {
+  "id": "dz26_dstar_dagger",
+  "nome": "Dark Star Dragon Fang Dagger",
+  "tipo": "arma",
+  "subtipo": "Dagger",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 8870,
+  "dano_max": 13787,
+  "ef": {
+   "Res": 4000,
+   "PvpDmgDown": 40,
+   "PCKDef": 18000,
+   "CritDmg": 100,
+   "Crit": 250,
+   "AR": -28
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 15). Tipo no jogo: Dagger. Dano 8870~13787 (+0, sem refino). Vermelho: All Resistance +4000, (PVP) 4000/10000 dmg decrease → PvpDmgDown 40, Physical/CK Defense +18000, Damage +100% on Critical Hit, Critical Rate 10000/10000. Branco: Critical Rate 15000/10000. Crit = 100 (vermelho) + 150 (branco) = 250. Attack Rate −28 → AR −28. Balance 20 (sem chave: é o Balance base da arma, não CK Balance %). Requer 12 Heavenly Immortal; Required Str 295 / Dex 295. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios.",
+  "fonte": "docx do usuário (dez/2026), imagem 15",
+  "thumb": "thumbs/23aba62ad0ae8ec2.webp"
+ },
+ {
+  "id": "dz26_dstar_axe",
+  "nome": "Dark Star Dragon Fang Axe",
+  "tipo": "arma",
+  "subtipo": "Axe",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 8870,
+  "dano_max": 13787,
+  "ef": {
+   "Res": 4000,
+   "PvpDmgDown": 40,
+   "PCKDef": 18000,
+   "CritDmg": 100,
+   "Crit": 250,
+   "AR": -28
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 16). Tipo no jogo: Axe. Dano 8870~13787 (+0, sem refino). Vermelho: All Resistance +4000, (PVP) 4000/10000 dmg decrease → PvpDmgDown 40, Physical/CK Defense +18000, Damage +100% on Critical Hit, Critical Rate 10000/10000. Branco: Critical Rate 15000/10000. Crit = 100 (vermelho) + 150 (branco) = 250. Attack Rate −28 → AR −28. Balance 20 (sem chave: é o Balance base da arma, não CK Balance %). Requer 12 Heavenly Immortal; Required Str 295 / Dex 295. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios.",
+  "fonte": "docx do usuário (dez/2026), imagem 16",
+  "thumb": "thumbs/e982d263bed9b23d.webp"
+ },
+ {
+  "id": "dz26_dstar_wheel",
+  "nome": "Dark Star Dragon Fang Wheel",
+  "tipo": "arma",
+  "subtipo": "Wheel",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 10635,
+  "dano_max": 13130,
+  "ef": {
+   "Res": 4000,
+   "PvpDmgDown": 40,
+   "PCKDef": 18000,
+   "CritDmg": 100,
+   "Crit": 250,
+   "AR": -28
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 17). Tipo no jogo: Wheels. Dano 10635~13130 (+0, sem refino). Vermelho: All Resistance +4000, (PVP) 4000/10000 dmg decrease → PvpDmgDown 40, Physical/CK Defense +18000, Damage +100% on Critical Hit, Critical Rate 10000/10000. Branco: Critical Rate 15000/10000. Crit = 100 (vermelho) + 150 (branco) = 250. Attack Rate −28 → AR −28. Balance 15 (sem chave: é o Balance base da arma, não CK Balance %). Requer 12 Heavenly Immortal; Required Str 340 / Dex 340. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios.",
+  "fonte": "docx do usuário (dez/2026), imagem 17",
+  "thumb": "thumbs/cc1a73d2a6d02339.webp"
+ },
+ {
+  "id": "dz26_dstar_spear",
+  "nome": "Dark Star Dragon Fang Spear",
+  "tipo": "arma",
+  "subtipo": "Spear",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 7922,
+  "dano_max": 14492,
+  "ef": {
+   "Res": 4000,
+   "PvpDmgDown": 40,
+   "PCKDef": 18000,
+   "CritDmg": 100,
+   "Crit": 250,
+   "AR": -28
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 18). Tipo no jogo: Spear. Dano 7922~14492 (+0, sem refino). Vermelho: All Resistance +4000, (PVP) 4000/10000 dmg decrease → PvpDmgDown 40, Physical/CK Defense +18000, Damage +100% on Critical Hit, Critical Rate 10000/10000. Branco: Critical Rate 15000/10000. Crit = 100 (vermelho) + 150 (branco) = 250. Attack Rate −28 → AR −28. Balance 30 (sem chave: é o Balance base da arma, não CK Balance %). Requer 12 Heavenly Immortal; Required Str 340 / Dex 340. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios.",
+  "fonte": "docx do usuário (dez/2026), imagem 18",
+  "thumb": "thumbs/482a7dfe65e5e7c4.webp"
+ },
+ {
+  "id": "dz26_dstar_polearm",
+  "nome": "Dark Star Dragon Fang Polearm",
+  "tipo": "arma",
+  "subtipo": "Polearm",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 7922,
+  "dano_max": 14492,
+  "ef": {
+   "Res": 4000,
+   "PvpDmgDown": 40,
+   "PCKDef": 18000,
+   "CritDmg": 100,
+   "Crit": 250,
+   "AR": -28
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 19). Tipo no jogo: Polearm. Dano 7922~14492 (+0, sem refino). Vermelho: All Resistance +4000, (PVP) 4000/10000 dmg decrease → PvpDmgDown 40, Physical/CK Defense +18000, Damage +100% on Critical Hit, Critical Rate 10000/10000. Branco: Critical Rate 15000/10000. Crit = 100 (vermelho) + 150 (branco) = 250. Attack Rate −28 → AR −28. Balance 30 (sem chave: é o Balance base da arma, não CK Balance %). Requer 12 Heavenly Immortal; Required Str 340 / Dex 340. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios.",
+  "fonte": "docx do usuário (dez/2026), imagem 19",
+  "thumb": "thumbs/7c0bd918096b48a6.webp"
+ },
+ {
+  "id": "dz26_dstar_bracer",
+  "nome": "Dark Star Dragon Fang Bracer",
+  "tipo": "arma",
+  "subtipo": "Bracer",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 11093,
+  "dano_max": 14306,
+  "dano_tipo": "ck",
+  "ef": {
+   "Res": 4000,
+   "PvpDmgDown": 40,
+   "PCKDef": 18000,
+   "CritDmg": 100,
+   "Crit": 250
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 20). Tipo no jogo: Bracer. Dano CK 11093~14306 (+0, sem refino). Vermelho: All Resistance +4000, (PVP) 4000/10000 dmg decrease → PvpDmgDown 40, Physical/CK Defense +18000, Damage +100% on Critical Hit, Critical Rate 10000/10000. Branco: Critical Rate 15000/10000. Crit = 100 (vermelho) + 150 (branco) = 250. Requer 12 Heavenly Immortal; Required Wis 295 / Dex 295. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios.",
+  "fonte": "docx do usuário (dez/2026), imagem 20",
+  "thumb": "thumbs/53f10ba3f8412741.webp"
+ },
+ {
+  "id": "dz26_dheaven_sword",
+  "nome": "Dark Heaven Dragon Fang Sword",
+  "tipo": "arma",
+  "subtipo": "Sword",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 11146,
+  "dano_max": 16146,
+  "ef": {
+   "PvpOffset": 45,
+   "PCKDmg": 8000,
+   "CKReflDown": 60,
+   "WD": 100,
+   "Res": 4000,
+   "Crit": 180,
+   "AR": -28
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 21). Tipo no jogo: Sword. Dano 11146~16146 (+0, sem refino). Vermelho: Offset Total Damage Reduce Amount 4500/10000 (PvP) → PvpOffset 45, Physical/Chi Kung Damage +8000, Offset Physical/Chi Kung damage reflect 60% → CKReflDown 60, Weapon Damage +100%, All Resistance +4000. Branco: Critical Rate 18000/10000 → Crit 180. Attack Rate −28 → AR −28. Balance 20 (sem chave: é o Balance base da arma, não CK Balance %). Requer 12 Heavenly Immortal; Required Str 340 / Dex 340. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios.",
+  "fonte": "docx do usuário (dez/2026), imagem 21",
+  "thumb": "thumbs/ac3c9b22f9a1bb34.webp"
+ },
+ {
+  "id": "dz26_dheaven_saber",
+  "nome": "Dark Heaven Dragon Fang Saber",
+  "tipo": "arma",
+  "subtipo": "Saber",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 11146,
+  "dano_max": 16146,
+  "ef": {
+   "PvpOffset": 45,
+   "PCKDmg": 8000,
+   "CKReflDown": 60,
+   "WD": 100,
+   "Res": 4000,
+   "Crit": 180,
+   "AR": -28
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 22). Tipo no jogo: Saber. Dano 11146~16146 (+0, sem refino). Vermelho: Offset Total Damage Reduce Amount 4500/10000 (PvP) → PvpOffset 45, Physical/Chi Kung Damage +8000, Offset Physical/Chi Kung damage reflect 60% → CKReflDown 60, Weapon Damage +100%, All Resistance +4000. Branco: Critical Rate 18000/10000 → Crit 180. Attack Rate −28 → AR −28. Balance 20 (sem chave: é o Balance base da arma, não CK Balance %). Requer 12 Heavenly Immortal; Required Str 340 / Dex 340. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios.",
+  "fonte": "docx do usuário (dez/2026), imagem 22",
+  "thumb": "thumbs/fd6de6fb9eda483c.webp"
+ },
+ {
+  "id": "dz26_dheaven_staff",
+  "nome": "Dark Heaven Dragon Fang Staff",
+  "tipo": "arma",
+  "subtipo": "Staff",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 12479,
+  "dano_max": 15413,
+  "ef": {
+   "PvpOffset": 45,
+   "PCKDmg": 8000,
+   "CKReflDown": 60,
+   "WD": 100,
+   "Res": 4000,
+   "Crit": 180,
+   "AR": -28
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 23). Tipo no jogo: Staff. Dano 12479~15413 (+0, sem refino). Vermelho: Offset Total Damage Reduce Amount 4500/10000 (PvP) → PvpOffset 45, Physical/Chi Kung Damage +8000, Offset Physical/Chi Kung damage reflect 60% → CKReflDown 60, Weapon Damage +100%, All Resistance +4000. Branco: Critical Rate 18000/10000 → Crit 180. Attack Rate −28 → AR −28. Balance 15 (sem chave: é o Balance base da arma, não CK Balance %). Requer 12 Heavenly Immortal; Required Str 340 / Dex 340. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios.",
+  "fonte": "docx do usuário (dez/2026), imagem 23",
+  "thumb": "thumbs/6bb5d90c31efbc11.webp"
+ },
+ {
+  "id": "dz26_dheaven_glove",
+  "nome": "Dark Heaven Dragon Fang Glove",
+  "tipo": "arma",
+  "subtipo": "Gloves",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 10413,
+  "dano_max": 16185,
+  "ef": {
+   "PvpOffset": 45,
+   "PCKDmg": 8000,
+   "CKReflDown": 60,
+   "WD": 100,
+   "Res": 4000,
+   "Crit": 180,
+   "AR": -28
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 24). Tipo no jogo: Hands and Feet. Dano 10413~16185 (+0, sem refino). Vermelho: Offset Total Damage Reduce Amount 4500/10000 (PvP) → PvpOffset 45, Physical/Chi Kung Damage +8000, Offset Physical/Chi Kung damage reflect 60% → CKReflDown 60, Weapon Damage +100%, All Resistance +4000. Branco: Critical Rate 18000/10000 → Crit 180. Attack Rate −28 → AR −28. Balance 20 (sem chave: é o Balance base da arma, não CK Balance %). Requer 12 Heavenly Immortal; Required Str 295 / Dex 295. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios.",
+  "fonte": "docx do usuário (dez/2026), imagem 24",
+  "thumb": "thumbs/edfbe29625fdc320.webp"
+ },
+ {
+  "id": "dz26_dheaven_dagger",
+  "nome": "Dark Heaven Dragon Fang Dagger",
+  "tipo": "arma",
+  "subtipo": "Dagger",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 10413,
+  "dano_max": 16185,
+  "ef": {
+   "PvpOffset": 45,
+   "PCKDmg": 8000,
+   "CKReflDown": 60,
+   "WD": 100,
+   "Res": 4000,
+   "Crit": 180,
+   "AR": -28
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 25). Tipo no jogo: Dagger. Dano 10413~16185 (+0, sem refino). Vermelho: Offset Total Damage Reduce Amount 4500/10000 (PvP) → PvpOffset 45, Physical/Chi Kung Damage +8000, Offset Physical/Chi Kung damage reflect 60% → CKReflDown 60, Weapon Damage +100%, All Resistance +4000. Branco: Critical Rate 18000/10000 → Crit 180. Attack Rate −28 → AR −28. Balance 20 (sem chave: é o Balance base da arma, não CK Balance %). Requer 12 Heavenly Immortal; Required Str 295 / Dex 295. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios.",
+  "fonte": "docx do usuário (dez/2026), imagem 25",
+  "thumb": "thumbs/23aba62ad0ae8ec2.webp"
+ },
+ {
+  "id": "dz26_dheaven_axe",
+  "nome": "Dark Heaven Dragon Fang Axe",
+  "tipo": "arma",
+  "subtipo": "Axe",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 10413,
+  "dano_max": 16185,
+  "ef": {
+   "PvpOffset": 45,
+   "PCKDmg": 8000,
+   "CKReflDown": 60,
+   "WD": 100,
+   "Res": 4000,
+   "Crit": 180,
+   "AR": -28
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 26). Tipo no jogo: Axe. Dano 10413~16185 (+0, sem refino). Vermelho: Offset Total Damage Reduce Amount 4500/10000 (PvP) → PvpOffset 45, Physical/Chi Kung Damage +8000, Offset Physical/Chi Kung damage reflect 60% → CKReflDown 60, Weapon Damage +100%, All Resistance +4000. Branco: Critical Rate 18000/10000 → Crit 180. Attack Rate −28 → AR −28. Balance 20 (sem chave: é o Balance base da arma, não CK Balance %). Requer 12 Heavenly Immortal; Required Str 295 / Dex 295. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios.",
+  "fonte": "docx do usuário (dez/2026), imagem 26",
+  "thumb": "thumbs/e982d263bed9b23d.webp"
+ },
+ {
+  "id": "dz26_dheaven_wheel",
+  "nome": "Dark Heaven Dragon Fang Wheel",
+  "tipo": "arma",
+  "subtipo": "Wheel",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 12485,
+  "dano_max": 15413,
+  "ef": {
+   "PvpOffset": 45,
+   "PCKDmg": 8000,
+   "CKReflDown": 60,
+   "WD": 100,
+   "Res": 4000,
+   "Crit": 180,
+   "AR": -28
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 27). Tipo no jogo: Wheels. Dano 12485~15413 (+0, sem refino). Vermelho: Offset Total Damage Reduce Amount 4500/10000 (PvP) → PvpOffset 45, Physical/Chi Kung Damage +8000, Offset Physical/Chi Kung damage reflect 60% → CKReflDown 60, Weapon Damage +100%, All Resistance +4000. Branco: Critical Rate 18000/10000 → Crit 180. Attack Rate −28 → AR −28. Balance 15 (sem chave: é o Balance base da arma, não CK Balance %). Requer 12 Heavenly Immortal; Required Str 340 / Dex 340. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios.",
+  "fonte": "docx do usuário (dez/2026), imagem 27",
+  "thumb": "thumbs/cc1a73d2a6d02339.webp"
+ },
+ {
+  "id": "dz26_dheaven_spear",
+  "nome": "Dark Heaven Dragon Fang Spear",
+  "tipo": "arma",
+  "subtipo": "Spear",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 9300,
+  "dano_max": 17013,
+  "ef": {
+   "PvpOffset": 45,
+   "PCKDmg": 8000,
+   "CKReflDown": 60,
+   "WD": 100,
+   "Res": 4000,
+   "Crit": 180,
+   "AR": -28
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 28). Tipo no jogo: Spear. Dano 9300~17013 (+0, sem refino). Vermelho: Offset Total Damage Reduce Amount 4500/10000 (PvP) → PvpOffset 45, Physical/Chi Kung Damage +8000, Offset Physical/Chi Kung damage reflect 60% → CKReflDown 60, Weapon Damage +100%, All Resistance +4000. Branco: Critical Rate 18000/10000 → Crit 180. Attack Rate −28 → AR −28. Balance 30 (sem chave: é o Balance base da arma, não CK Balance %). Requer 12 Heavenly Immortal; Required Str 340 / Dex 340. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios. DÚVIDA: último dígito do dano máximo encoberto por texto cinza (17013 ou 17018); usado 17013, igual ao Polearm da mesma família (nas outras famílias Spear e Polearm têm dano idêntico).",
+  "fonte": "docx do usuário (dez/2026), imagem 28",
+  "thumb": "thumbs/482a7dfe65e5e7c4.webp"
+ },
+ {
+  "id": "dz26_dheaven_polearm",
+  "nome": "Dark Heaven Dragon Fang Polearm",
+  "tipo": "arma",
+  "subtipo": "Polearm",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 9300,
+  "dano_max": 17013,
+  "ef": {
+   "PvpOffset": 45,
+   "PCKDmg": 8000,
+   "CKReflDown": 60,
+   "WD": 100,
+   "Res": 4000,
+   "Crit": 180,
+   "AR": -28
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 29). Tipo no jogo: Polearm. Dano 9300~17013 (+0, sem refino). Vermelho: Offset Total Damage Reduce Amount 4500/10000 (PvP) → PvpOffset 45, Physical/Chi Kung Damage +8000, Offset Physical/Chi Kung damage reflect 60% → CKReflDown 60, Weapon Damage +100%, All Resistance +4000. Branco: Critical Rate 18000/10000 → Crit 180. Attack Rate −28 → AR −28. Balance 30 (sem chave: é o Balance base da arma, não CK Balance %). Requer 12 Heavenly Immortal; Required Str 340 / Dex 340. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios.",
+  "fonte": "docx do usuário (dez/2026), imagem 29",
+  "thumb": "thumbs/7c0bd918096b48a6.webp"
+ },
+ {
+  "id": "dz26_dheaven_bracer",
+  "nome": "Dark Heaven Dragon Fang Bracer",
+  "tipo": "arma",
+  "subtipo": "Bracer",
+  "refino_ref": 0,
+  "scroll_ref": 0,
+  "orn": "arma",
+  "dano_min": 13022,
+  "dano_max": 16794,
+  "dano_tipo": "ck",
+  "ef": {
+   "PvpOffset": 45,
+   "PCKDmg": 8000,
+   "CKReflDown": 60,
+   "WD": 100,
+   "Res": 4000,
+   "Crit": 180
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 30). Tipo no jogo: Bracer. Dano CK 13022~16794 (+0, sem refino). Vermelho: Offset Total Damage Reduce Amount 4500/10000 (PvP) → PvpOffset 45, Physical/Chi Kung Damage +8000, Offset Physical/Chi Kung damage reflect 60% → CKReflDown 60, Weapon Damage +100%, All Resistance +4000. Branco: Critical Rate 18000/10000 → Crit 180. Requer 12 Heavenly Immortal; Required Wis 295 / Dex 295. Durability 650/650, Hardness 0/3, combinável (4/4), Option Exchange 0/30, Reduce level limit 0/12. 4 slots de ornamento vazios.",
+  "fonte": "docx do usuário (dez/2026), imagem 30",
+  "thumb": "thumbs/53f10ba3f8412741.webp"
+ },
+ {
+  "id": "dz26_sea_bis_hat",
+  "nome": "[Mystic Sea] Black Iron Scale Helm (M)",
+  "tipo": "Hat",
+  "set": "dz26_set_sea_bis",
+  "classes": [
+   "vagabond"
+  ],
+  "refino_ref": 0,
+  "orn": "roupa",
+  "ef": {
+   "AbsHP": 6,
+   "Res": 2000,
+   "PhysRefl": 55,
+   "CKRefl": 55,
+   "PCKDmg": 8500,
+   "PhysDmgPct": 40,
+   "CKDmgPct": 40,
+   "Dodge": 10
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 31). Tipo no jogo: Vagabond Hat Male. Linhas rosa: 60/1000 of Damage absorbed into Life → AbsHP 6; All Resistance +2000; Physical/Chi Kung Damage reflection 55% → PhysRefl 55 + CKRefl 55; Physical/Chi Kung Damage +8500; Physical/Chi Kung Damage 40% increase → PhysDmgPct 40 + CKDmgPct 40 (não calculados); Dodge +10 (base). Sem refino visível (+0). Requer 12 Heavenly Immortal. Combinável (2/4). 2 slots de ornamento. Versão (F) presumida com os mesmos números (não está no docx).",
+  "fonte": "docx do usuário (dez/2026), imagem 31",
+  "thumb": "thumbs/dfe644072cf01106.webp"
+ },
+ {
+  "id": "dz26_sea_bis_jacket",
+  "nome": "[Mystic Sea] Black Iron Scale Armor (M)",
+  "tipo": "Jacket",
+  "set": "dz26_set_sea_bis",
+  "classes": [
+   "vagabond"
+  ],
+  "refino_ref": 0,
+  "orn": "roupa",
+  "ef": {
+   "CritDef": 140,
+   "CritDmg": 50,
+   "PCKDef": 8000,
+   "Res": 2000,
+   "CC": 25
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 32). Tipo no jogo: Vagabond Shirt Male. Linhas rosa: Critical Defense +140%, Damage +50% on Critical Hit, Physical/CK Defense +8000, All Resistance +2000, resiste a controle (lista completa de CC) com 25% de chance → CC 25. 4 Pockets. Sem refino visível (+0). Requer 12 Heavenly Immortal. Combinável (2/4). 2 slots de ornamento. Versão (F) presumida com os mesmos números (não está no docx).",
+  "fonte": "docx do usuário (dez/2026), imagem 32",
+  "thumb": "thumbs/c67286a371ecfff5.webp"
+ },
+ {
+  "id": "dz26_sea_bis_pants",
+  "nome": "[Mystic Sea] Black Iron Scale Pants (M)",
+  "tipo": "Pants",
+  "set": "dz26_set_sea_bis",
+  "classes": [
+   "vagabond"
+  ],
+  "refino_ref": 0,
+  "orn": "roupa",
+  "ef": {
+   "Res": 2000,
+   "PvpDmgDown": 40,
+   "PCKDef": 10000,
+   "CritDmg": 70,
+   "Crit": 100
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 33). Tipo no jogo: Vagabond Pants Male. Linhas rosa: All Resistance +2000, (PVP) 4000/10000 dmg decrease → PvpDmgDown 40, Physical/CK Defense +10000, Damage +70% on Critical Hit, Critical Rate 10000/10000 → Crit 100. 4 Pockets. Sem refino visível (+0). Requer 12 Heavenly Immortal. Combinável (2/4). 2 slots de ornamento. Versão (F) presumida com os mesmos números (não está no docx).",
+  "fonte": "docx do usuário (dez/2026), imagem 33",
+  "thumb": "thumbs/78690219d847241f.webp"
+ },
+ {
+  "id": "dz26_sea_bis_wrist",
+  "nome": "[Mystic Sea] Black Iron Scale Gloves (M)",
+  "tipo": "Wristbands",
+  "set": "dz26_set_sea_bis",
+  "classes": [
+   "vagabond"
+  ],
+  "refino_ref": 0,
+  "orn": "roupa",
+  "ef": {
+   "PvpOffset": 45,
+   "PCKDmg": 6500,
+   "CKReflDown": 60,
+   "WD": 70,
+   "Res": 2000
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 34). Tipo no jogo: Vagabond Wrists Male. Linhas rosa: Offset Total Damage Reduce Amount 4500/10000 (PvP) → PvpOffset 45, Physical/Chi Kung Damage +6500, Offset Physical/Chi Kung damage reflect 60% → CKReflDown 60, Weapon Damage +70%, All Resistance +2000. No jogo chama 'Gloves', mas o tipo é Vagabond Wrists (slot Wristbands). Sem refino visível (+0). Requer 12 Heavenly Immortal. Combinável (2/4). 2 slots de ornamento. Versão (F) presumida com os mesmos números (não está no docx).",
+  "fonte": "docx do usuário (dez/2026), imagem 34",
+  "thumb": "thumbs/f621ae4c1c2d53aa.webp"
+ },
+ {
+  "id": "dz26_sea_bis_boots",
+  "nome": "[Mystic Sea] Black Iron Scale Boots (M)",
+  "tipo": "Boots",
+  "set": "dz26_set_sea_bis",
+  "classes": [
+   "vagabond"
+  ],
+  "refino_ref": 0,
+  "orn": "roupa",
+  "ef": {
+   "MoveSpd": 150,
+   "Dodge": 5000,
+   "CKDodge": 5000,
+   "WD": 50,
+   "Res": 2000,
+   "CritDef": 160
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 35). Tipo no jogo: Vagabond Shoes Male. Linhas rosa: Movement Speed +150%, Physical/CK Dodge +5000 → Dodge 5000 + CKDodge 5000, Weapon Damage +50%, All Resistance +2000, Critical Defense +160%. Sem refino visível (+0). Requer 12 Heavenly Immortal. Combinável (2/4). 2 slots de ornamento. Versão (F) presumida com os mesmos números (não está no docx).",
+  "fonte": "docx do usuário (dez/2026), imagem 35",
+  "thumb": "thumbs/88d589b18dcb239f.webp"
+ },
+ {
+  "id": "dz26_void_bis_hat",
+  "nome": "[Mystic Void] Black Iron Scale Helm (M)",
+  "tipo": "Hat",
+  "set": "dz26_set_void_bis",
+  "classes": [
+   "vagabond"
+  ],
+  "refino_ref": 0,
+  "orn": "roupa",
+  "ef": {
+   "AbsHP": 8,
+   "Res": 3000,
+   "PhysRefl": 60,
+   "CKRefl": 60,
+   "PCKDmg": 9000,
+   "PhysDmgPct": 45,
+   "CKDmgPct": 45,
+   "Dodge": 10
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 36). Tipo no jogo: Vagabond Hat Male. Linhas rosa: 80/1000 of Damage absorbed into Life → AbsHP 8; All Resistance +3000; Physical/Chi Kung Damage reflection 60% → PhysRefl 60 + CKRefl 60; Physical/Chi Kung Damage +9000; Physical/Chi Kung Damage 45% increase → PhysDmgPct 45 + CKDmgPct 45 (não calculados); Dodge +10 (base). Sem refino visível (+0). Requer 12 Heavenly Immortal. Combinável (2/4). 2 slots de ornamento. Versão (F) presumida com os mesmos números (não está no docx).",
+  "fonte": "docx do usuário (dez/2026), imagem 36",
+  "thumb": "thumbs/dfe644072cf01106.webp"
+ },
+ {
+  "id": "dz26_void_bis_jacket",
+  "nome": "[Mystic Void] Black Iron Scale Armor (M)",
+  "tipo": "Jacket",
+  "set": "dz26_set_void_bis",
+  "classes": [
+   "vagabond"
+  ],
+  "refino_ref": 0,
+  "orn": "roupa",
+  "ef": {
+   "CritDef": 180,
+   "CritDmg": 75,
+   "PCKDef": 10000,
+   "Res": 3000,
+   "CC": 30
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 37). Tipo no jogo: Vagabond Shirt Male. Linhas rosa: Critical Defense +180%, Damage +75% on Critical Hit, Physical/CK Defense +10000, All Resistance +3000, resiste a controle (lista completa de CC) com 30% de chance → CC 30. 4 Pockets. Sem refino visível (+0). Requer 12 Heavenly Immortal. Combinável (2/4). 2 slots de ornamento. Versão (F) presumida com os mesmos números (não está no docx).",
+  "fonte": "docx do usuário (dez/2026), imagem 37",
+  "thumb": "thumbs/c67286a371ecfff5.webp"
+ },
+ {
+  "id": "dz26_void_bis_pants",
+  "nome": "[Mystic Void] Black Iron Scale Pants (M)",
+  "tipo": "Pants",
+  "set": "dz26_set_void_bis",
+  "classes": [
+   "vagabond"
+  ],
+  "refino_ref": 0,
+  "orn": "roupa",
+  "ef": {
+   "Res": 3000,
+   "PvpDmgDown": 45,
+   "PCKDef": 15000,
+   "CritDmg": 100,
+   "Crit": 120
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 38). Tipo no jogo: Vagabond Pants Male. Linhas rosa: All Resistance +3000, (PVP) 4500/10000 dmg decrease → PvpDmgDown 45, Physical/CK Defense +15000, Damage +100% on Critical Hit, Critical Rate 12000/10000 → Crit 120. 4 Pockets. Sem refino visível (+0). Requer 12 Heavenly Immortal. Combinável (2/4). 2 slots de ornamento. Versão (F) presumida com os mesmos números (não está no docx).",
+  "fonte": "docx do usuário (dez/2026), imagem 38",
+  "thumb": "thumbs/78690219d847241f.webp"
+ },
+ {
+  "id": "dz26_void_bis_wrist",
+  "nome": "[Mystic Void] Black Iron Scale Gloves (M)",
+  "tipo": "Wristbands",
+  "set": "dz26_set_void_bis",
+  "classes": [
+   "vagabond"
+  ],
+  "refino_ref": 0,
+  "orn": "roupa",
+  "ef": {
+   "PvpOffset": 50,
+   "PCKDmg": 7000,
+   "CKReflDown": 65,
+   "WD": 80,
+   "Res": 3000
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 39). Tipo no jogo: Vagabond Wrists Male. Linhas rosa: Offset Total Damage Reduce Amount 5000/10000 (PvP) → PvpOffset 50, Physical/Chi Kung Damage +7000, Offset Physical/Chi Kung damage reflect 65% → CKReflDown 65, Weapon Damage +80%, All Resistance +3000. No jogo chama 'Gloves', mas o tipo é Vagabond Wrists (slot Wristbands). Sem refino visível (+0). Requer 12 Heavenly Immortal. Combinável (2/4). 2 slots de ornamento. Versão (F) presumida com os mesmos números (não está no docx).",
+  "fonte": "docx do usuário (dez/2026), imagem 39",
+  "thumb": "thumbs/f621ae4c1c2d53aa.webp"
+ },
+ {
+  "id": "dz26_void_bis_boots",
+  "nome": "[Mystic Void] Black Iron Scale Boots (M)",
+  "tipo": "Boots",
+  "set": "dz26_set_void_bis",
+  "classes": [
+   "vagabond"
+  ],
+  "refino_ref": 0,
+  "orn": "roupa",
+  "ef": {
+   "MoveSpd": 160,
+   "Dodge": 15000,
+   "CKDodge": 15000,
+   "WD": 70,
+   "Res": 3000,
+   "CritDef": 220
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 40). Tipo no jogo: Vagabond Shoes Male. Linhas rosa: Movement Speed +160%, Physical/CK Dodge +15000 → Dodge 15000 + CKDodge 15000, Weapon Damage +70%, All Resistance +3000, Critical Defense +220%. Sem refino visível (+0). Requer 12 Heavenly Immortal. Combinável (2/4). 2 slots de ornamento. Versão (F) presumida com os mesmos números (não está no docx).",
+  "fonte": "docx do usuário (dez/2026), imagem 40",
+  "thumb": "thumbs/88d589b18dcb239f.webp"
+ },
+ {
+  "id": "dz26_dragon_bis_hat",
+  "nome": "[Mystic Dragon] Black Iron Scale Helm (M)",
+  "tipo": "Hat",
+  "set": "dz26_set_dragon_bis",
+  "classes": [
+   "vagabond"
+  ],
+  "refino_ref": 0,
+  "orn": "roupa",
+  "ef": {
+   "AbsHP": 9,
+   "Res": 5000,
+   "PhysRefl": 80,
+   "CKRefl": 80,
+   "PCKDmg": 15000,
+   "PhysDmgPct": 65,
+   "CKDmgPct": 65,
+   "Dodge": 10
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 41). Tipo no jogo: Vagabond Hat Male. Linhas rosa: 90/1000 of Damage absorbed into Life → AbsHP 9; All Resistance +5000; Physical/Chi Kung Damage reflection 80% → PhysRefl 80 + CKRefl 80; Physical/Chi Kung Damage +15000; Physical/Chi Kung Damage 65% increase → PhysDmgPct 65 + CKDmgPct 65 (não calculados); Dodge +10 (base). Sem refino visível (+0). Requer 12 Heavenly Immortal. Combinável (2/4). 2 slots de ornamento. Versão (F) presumida com os mesmos números (não está no docx).",
+  "fonte": "docx do usuário (dez/2026), imagem 41",
+  "thumb": "thumbs/dfe644072cf01106.webp"
+ },
+ {
+  "id": "dz26_dragon_bis_jacket",
+  "nome": "[Mystic Dragon] Black Iron Scale Armor (M)",
+  "tipo": "Jacket",
+  "set": "dz26_set_dragon_bis",
+  "classes": [
+   "vagabond"
+  ],
+  "refino_ref": 0,
+  "orn": "roupa",
+  "ef": {
+   "CritDef": 300,
+   "CritDmg": 100,
+   "PCKDef": 18000,
+   "Res": 5000,
+   "CC": 40
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 42). Tipo no jogo: Vagabond Shirt Male. Linhas rosa: Critical Defense +300%, Damage +100% on Critical Hit, Physical/CK Defense +18000, All Resistance +5000, resiste a controle (lista completa de CC) com 40% de chance → CC 40. 4 Pockets. Sem refino visível (+0). Requer 12 Heavenly Immortal. Combinável (2/4). 2 slots de ornamento. Versão (F) presumida com os mesmos números (não está no docx).",
+  "fonte": "docx do usuário (dez/2026), imagem 42",
+  "thumb": "thumbs/c67286a371ecfff5.webp"
+ },
+ {
+  "id": "dz26_dragon_bis_pants",
+  "nome": "[Mystic Dragon] Black Iron Scale Pants (M)",
+  "tipo": "Pants",
+  "set": "dz26_set_dragon_bis",
+  "classes": [
+   "vagabond"
+  ],
+  "refino_ref": 0,
+  "orn": "roupa",
+  "ef": {
+   "Res": 5000,
+   "PvpDmgDown": 50,
+   "PCKDef": 22000,
+   "CritDmg": 130,
+   "Crit": 150
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 43). Tipo no jogo: Vagabond Pants Male. Linhas rosa: All Resistance +5000, (PVP) 5000/10000 dmg decrease → PvpDmgDown 50, Physical/CK Defense +22000, Damage +130% on Critical Hit, Critical Rate 15000/10000 → Crit 150. 4 Pockets. Sem refino visível (+0). Requer 12 Heavenly Immortal. Combinável (2/4). 2 slots de ornamento. Versão (F) presumida com os mesmos números (não está no docx).",
+  "fonte": "docx do usuário (dez/2026), imagem 43",
+  "thumb": "thumbs/78690219d847241f.webp"
+ },
+ {
+  "id": "dz26_dragon_bis_wrist",
+  "nome": "[Mystic Dragon] Black Iron Scale Gloves (M)",
+  "tipo": "Wristbands",
+  "set": "dz26_set_dragon_bis",
+  "classes": [
+   "vagabond"
+  ],
+  "refino_ref": 0,
+  "orn": "roupa",
+  "ef": {
+   "PvpOffset": 60,
+   "PCKDmg": 10000,
+   "CKReflDown": 70,
+   "WD": 115,
+   "Res": 5000
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 44). Tipo no jogo: Vagabond Wrists Male. Linhas rosa: Offset Total Damage Reduce Amount 6000/10000 (PvP) → PvpOffset 60, Physical/Chi Kung Damage +10000, Offset Physical/Chi Kung damage reflect 70% → CKReflDown 70, Weapon Damage +115%, All Resistance +5000. No jogo chama 'Gloves', mas o tipo é Vagabond Wrists (slot Wristbands). Sem refino visível (+0). Requer 12 Heavenly Immortal. Combinável (2/4). 2 slots de ornamento. Versão (F) presumida com os mesmos números (não está no docx).",
+  "fonte": "docx do usuário (dez/2026), imagem 44",
+  "thumb": "thumbs/f621ae4c1c2d53aa.webp"
+ },
+ {
+  "id": "dz26_dragon_bis_boots",
+  "nome": "[Mystic Dragon] Black Iron Scale Boots (M)",
+  "tipo": "Boots",
+  "set": "dz26_set_dragon_bis",
+  "classes": [
+   "vagabond"
+  ],
+  "refino_ref": 0,
+  "orn": "roupa",
+  "ef": {
+   "MoveSpd": 180,
+   "Dodge": 30000,
+   "CKDodge": 30000,
+   "WD": 85,
+   "Res": 5000,
+   "CritDef": 250
+  },
+  "nota": "Lançamento dez/2026 (docx do usuário, imagem 45). Tipo no jogo: Vagabond Shoes Male. Linhas rosa: Movement Speed +180%, Physical/CK Dodge +30000 → Dodge 30000 + CKDodge 30000, Weapon Damage +85%, All Resistance +5000, Critical Defense +250%. Sem refino visível (+0). Requer 12 Heavenly Immortal. Combinável (2/4). 2 slots de ornamento. Versão (F) presumida com os mesmos números (não está no docx).",
+  "fonte": "docx do usuário (dez/2026), imagem 45",
+  "thumb": "thumbs/88d589b18dcb239f.webp"
+ }
+]

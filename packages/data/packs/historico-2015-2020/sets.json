@@ -1,0 +1,342 @@
+{
+ "h15_set_bead_plates": {
+  "nome": "Bead Plates (Death Valley / Valley of Hell / Vault of Death / Vault of Double Dragons / School of Rising Sun / Icy Palace)",
+  "categoria": "relic",
+  "ativacao": {
+   "5": 5,
+   "6": 7
+  },
+  "linhas": [
+   {
+    "Attr": 40
+   },
+   {
+    "Crit": 20
+   },
+   {
+    "CritDmg": 25
+   },
+   {
+    "WD": 40
+   },
+   {
+    "PCKDef": 8000
+   },
+   {
+    "DmgFlat": 8000
+   },
+   {
+    "CKDmgFlat": 8000
+   }
+  ],
+  "nota": "Bônus do conjunto lido no tooltip da Bead Plate of Icy Palace (linhas verdes). Nº de peças por linha não aparece; Com 5 placas (versão de abr/2018, até School of Rising Sun) o tooltip da placa SRS mostra só as 5 primeiras linhas; com a 6ª (Icy Palace, out/2018) aparecem Damage/CK Damage +8000. Ativação assumida: 5 peças = 5 linhas, 6 peças = 7 linhas."
+ },
+ "h15_set_dark_ghost_blood_sorcerer": {
+  "nome": "Dark Ghost Blood Sorcerer (set)",
+  "categoria": "roupa",
+  "ativacao": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  },
+  "linhas": [
+   {
+    "Attr": 50
+   },
+   {
+    "PCKDef": 2000
+   },
+   {
+    "Crit": 25
+   },
+   {
+    "CritDmg": 30
+   },
+   {
+    "WD": 40
+   }
+  ],
+  "nota": "Ativação progressiva inferida dos prints: 4 peças de um jogador mostram 4 linhas verdes e a 5ª (WD) cinza; o print das botas mostra só a 1ª linha verde. Assumido 1 linha por peça."
+ },
+ "h15_set_four_guardians_beads": {
+  "nome": "Beads of the Four Guardians (Pheonix/Silver Tiger/Black Tortoise/Blue Dragon/Golden Dragon)",
+  "categoria": "relic",
+  "ativacao": {
+   "5": 6
+  },
+  "linhas": [
+   {
+    "PhysRefl": 5
+   },
+   {
+    "CKRefl": 5
+   },
+   {
+    "BlockC": 400
+   },
+   {
+    "DmgTakenDown": 5
+   },
+   {
+    "Crit": 20
+   },
+   {
+    "CritDmg": 20
+   }
+  ],
+  "nota": "Bônus em caixa idêntico nos 4 tooltips; lista do conjunto tem 5 peças (Golden Dragon não mostrado). Nº de peças p/ ativar não aparece: assumido conjunto completo (5). 'when fighting 500/10000 decrease of total damage' = DmgTakenDown 5."
+ },
+ "h15_set_flag_of_chaos": {
+  "nome": "Flag of Chaos + Rising Bead of Kylin",
+  "categoria": "relic",
+  "ativacao": {
+   "2": 2
+  },
+  "linhas": [
+   {
+    "Life": 2000
+   },
+   {
+    "PCKDef": 1000
+   }
+  ],
+  "nota": "Membros do conjunto: Flag of Chaos, Rising Bead of Kylin (não mostrado). Ativação assumida com 2 peças."
+ },
+ "h15_set_ghost_blood_sorcerer": {
+  "nome": "Ghost Blood Sorcerer (set)",
+  "categoria": "roupa",
+  "ativacao": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  },
+  "linhas": [
+   {
+    "Attr": 30
+   },
+   {
+    "PCKDef": 1500
+   },
+   {
+    "Crit": 15
+   },
+   {
+    "CritDmg": 20
+   },
+   {
+    "WD": 25
+   }
+  ],
+  "nota": "Linhas verdes iguais nas 5 peças (tooltips da versão Male). Ativação progressiva (1 linha por peça) inferida do set Dark Ghost Blood Sorcerer, que tem a mesma estrutura."
+ },
+ "h15_set_heavenly_yellow_dragon": {
+  "nome": "Heavenly Yellow Dragon (Clothes + Bag 1 + Bag 2)",
+  "categoria": "deco",
+  "ativacao": {
+   "3": 6
+  },
+  "linhas": [
+   {
+    "Res": 300
+   },
+   {
+    "Life": 7500
+   },
+   {
+    "AbsHP": 5
+   },
+   {
+    "CritDmg": 40
+   },
+   {
+    "AtkSpd": 20
+   },
+   {
+    "Cooldown": 10
+   }
+  ],
+  "nota": "Tooltip oficial (spoiler 'Costume and Bags Stats', anexos 26727/26728). Linhas em cinza no print; 'Wear all 3 pieces for the full effects' → 3 peças."
+ },
+ "h15_set_demon_faced_plates": {
+  "nome": "Demon-faced Soul Plate + Demon-faced Risen Plate",
+  "categoria": "relic",
+  "ativacao": {
+   "2": 8
+  },
+  "linhas": [
+   {
+    "Attr": 33
+   },
+   {
+    "CritDmg": 55
+   },
+   {
+    "WD": 44
+   },
+   {
+    "Crit": 16.5
+   },
+   {
+    "CritDodge": 22
+   },
+   {
+    "YangDmgPct": 22
+   },
+   {
+    "YinDmgPct": 22
+   },
+   {
+    "Res": 44
+   }
+  ],
+  "nota": "Tabela oficial lista 'Additional Stats with ...' em cada placa; as duas listas foram unidas num único bônus de 2 peças. Risen Plate também dá 'Paralysis Resistance Rate increased' (sem valor/chave)."
+ },
+ "h15_set_flag_of_emptiness": {
+  "nome": "Flag of Emptiness + Four Spirits Orb",
+  "categoria": "relic",
+  "ativacao": {
+   "2": 2
+  },
+  "linhas": [
+   {
+    "Crit": 50
+   },
+   {
+    "CritDmg": 60
+   }
+  ],
+  "nota": "'Additional Stats with Four Spirits Orb': Crit 5000/10000, dano no crítico +60%, 'Maximum Martial Art Damage +30%' (sem chave de dano máximo; não lançado)."
+ },
+ "h15_set_god_of_wind_rain": {
+  "nome": "God of Wind + God of Rain",
+  "categoria": "relic",
+  "ativacao": {
+   "2": 7
+  },
+  "linhas": [
+   {
+    "AtkSpd": 20
+   },
+   {
+    "AttrPct": 24
+   },
+   {
+    "CritDmg": 10
+   },
+   {
+    "CastTime": 15
+   },
+   {
+    "Life": 2000
+   },
+   {
+    "AbsHP": 2.5
+   },
+   {
+    "CritDmg": 20
+   }
+  ],
+  "nota": "Unidas as listas 'Additional Stats with God of Rain' (AtkSpd 20, All Attributes 2400/10000 = 24%, CritDmg 10) e 'with God of Wind' (Casting -15%, Life 2000, 25/1000 absorção, CritDmg 20)."
+ },
+ "h15_set_snow_lotus_frozen": {
+  "nome": "[Epic] Snow Lotus Icy Dungeon Frozen (set)",
+  "categoria": "roupa",
+  "ativacao": {
+   "5": 7
+  },
+  "linhas": [
+   {
+    "Attr": 70
+   },
+   {
+    "Life": 2500
+   },
+   {
+    "Vital": 2500
+   },
+   {
+    "CritDmg": 35
+   },
+   {
+    "Crit": 26
+   },
+   {
+    "AbsHP": 1.1
+   },
+   {
+    "AbsVE": 1.1
+   }
+  ],
+  "nota": "Bônus em caixa igual nas 5 peças; o tooltip não diz quantas peças ativam cada linha — assumido conjunto completo (5 peças). Tooltips são da versão Female; Male tem mesmos stats (presumido)."
+ },
+ "h15_set_xuchiang_silk": {
+  "nome": "XuChiang Silk (Hat/Jacket/Pants/Wristbands/Boots) — inclui Rising Dragon",
+  "categoria": "roupa",
+  "ativacao": {
+   "5": 6
+  },
+  "linhas": [
+   {
+    "Def": 150
+   },
+   {
+    "CKDef": 150
+   },
+   {
+    "YinRes": 35
+   },
+   {
+    "YangRes": 35
+   },
+   {
+    "SoulRes": 35
+   },
+   {
+    "BodyRes": 35
+   }
+  ],
+  "nota": "Lido no tooltip do Rising Dragon Hat (M): o bloco de conjunto lista 'XuChiang Silk Hat/Jacket/Pants/Wristbands/Boots'. Linhas em cinza (inativas no print); nº de peças não aparece — assumido 5."
+ },
+ "h15_set_strong_body_christmas": {
+  "nome": "Strong Body Christmas (Costume + Bag [1] + Bag [2])",
+  "categoria": "deco",
+  "ativacao": {
+   "3": 3
+  },
+  "linhas": [
+   {
+    "AtkSpd": 20
+   },
+   {
+    "Cooldown": 10
+   },
+   {
+    "Life": 5000
+   }
+  ],
+  "nota": "'Wear all 3 pieces for the full effects' (post oficial, texto)."
+ },
+ "h15_set_blessing_christmas": {
+  "nome": "Blessing Christmas (Costume + Bag [1] + Bag [2])",
+  "categoria": "deco",
+  "ativacao": {
+   "3": 3
+  },
+  "linhas": [
+   {
+    "Exp": 100
+   },
+   {
+    "Drop": 30
+   },
+   {
+    "KFExp": 50
+   }
+  ],
+  "nota": "'Wear all 3 pieces for the full effects' (post oficial, texto)."
+ }
+}

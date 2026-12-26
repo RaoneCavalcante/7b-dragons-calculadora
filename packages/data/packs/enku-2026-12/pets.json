@@ -1,0 +1,119 @@
+[
+ {
+  "id": "ek_rank_4_moon_temple_saint",
+  "nome": "[Rank 4] Moon Temple Saint",
+  "rank": 4,
+  "propria": {
+   "nome": "[Rank 4] Moon Temple Saint (skill própria)",
+   "ef": {
+    "PCKDmg": 5000,
+    "Exp": 300,
+    "Life": 20000,
+    "CritDmg": 100,
+    "Crit": 50
+   }
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Guardians\", simulador a=3625. Linhas do site: Experience: 300%; Max Life: 20,000; Critical Damage: 100%; Damage Increase: 5,000; CK Damage Increase: 5,000; Critical Rate (%): 5%.",
+  "fonte": "https://9dragons.enku-mido.com/items/rank-4-moon-temple-saint/",
+  "thumb": "thumbs/b5937b8c3eae85e3.webp"
+ },
+ {
+  "id": "ek_rank_5_determined_aomi",
+  "nome": "[Rank 5] Determined Aomi",
+  "rank": 5,
+  "propria": {
+   "nome": "[Rank 5] Determined Aomi (skill própria)",
+   "ef": {
+    "Drop": 150
+   }
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Guardians\", simulador a=3626. Linhas do site: Item Drop Rate: 150%.",
+  "fonte": "https://9dragons.enku-mido.com/items/rank-5-determined-aomi/"
+ },
+ {
+  "id": "ek_rank_5_awakened_azure_dragon",
+  "nome": "[Rank 5] Awakened Azure Dragon",
+  "rank": 5,
+  "propria": {
+   "nome": "[Rank 5] Awakened Azure Dragon (skill própria)",
+   "ef": {
+    "Life": 32500,
+    "CritDmg": 100,
+    "Res": 25000,
+    "YYSB": 5000,
+    "Crit": 200,
+    "CritDef": 210
+   }
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Guardians\", simulador a=3627. Linhas do site: Max Life: 32,500; Critical Damage: 100%; All Resistance: 25,000; YYSB Damage: 5,000; Critical Rate (%): 20%; Critical Defense: 210%.",
+  "fonte": "https://9dragons.enku-mido.com/items/rank-5-awakened-azure-dragon/",
+  "thumb": "thumbs/d0087c4de45b2d86.webp"
+ },
+ {
+  "id": "ek_rank_4_black_wolf_spirit",
+  "nome": "[Rank 4] Black Wolf Spirit",
+  "rank": 4,
+  "propria": {
+   "nome": "[Rank 4] Black Wolf Spirit (skill própria)",
+   "ef": {
+    "Exp": 200,
+    "Drop": 200
+   }
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Guardians\", simulador a=3677. Linhas do site: Experience: 200%; Item Drop Rate: 200%.",
+  "fonte": "https://9dragons.enku-mido.com/items/rank-4-black-wolf-spirit/",
+  "thumb": "thumbs/358909a7115df8c7.webp"
+ },
+ {
+  "id": "ek_rank_5_black_wolf_spirit",
+  "nome": "[Rank 5] Black Wolf Spirit",
+  "rank": 5,
+  "propria": {
+   "nome": "[Rank 5] Black Wolf Spirit (skill própria)",
+   "ef": {
+    "PCKDmg": 10000,
+    "CritDmg": 100,
+    "Res": 10000,
+    "SoulDmg": 20000,
+    "Crit": 100,
+    "CritDef": 100
+   }
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Guardians\", simulador a=3678. Linhas do site: Critical Damage: 100%; All Resistance: 10,000; Soul Damage: 20,000; Damage Increase: 10,000; CK Damage Increase: 10,000; Critical Rate (%): 10%; Critical Defense: 100%.",
+  "fonte": "https://9dragons.enku-mido.com/items/rank-5-black-wolf-spirit/",
+  "thumb": "thumbs/358909a7115df8c7.webp"
+ },
+ {
+  "id": "ek_rank_6_bloodfire_ghostlord",
+  "nome": "[Rank 6] Bloodfire Ghostlord",
+  "rank": 6,
+  "propria": {
+   "nome": "[Rank 6] Bloodfire Ghostlord (skill própria)",
+   "ef": {
+    "Life": 32500,
+    "Res": 32500,
+    "YYSB": 10000,
+    "CritDef": 150,
+    "Drop": 250
+   }
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Guardians\", simulador a=3818. Linhas do site: Max Life: 32,500; All Resistance: 32,500; YYSB Damage: 10,000; Critical Defense: 150%; Item Drop Rate: 250%.",
+  "fonte": "https://9dragons.enku-mido.com/items/rank-6-bloodfire-ghostlord/",
+  "thumb": "thumbs/327636343556c7a5.webp"
+ },
+ {
+  "id": "ek_rank_5_ghost_captain",
+  "nome": "[Rank 5] Ghost Captain",
+  "rank": 5,
+  "propria": {
+   "nome": "[Rank 5] Ghost Captain (skill própria)",
+   "ef": {
+    "Create": 125,
+    "Refine": 125
+   }
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Guardians\", simulador a=3624. Linhas do site: Create Chance: 125%; Refine Success: 125%. Não é o mesmo pet que 'Ghost Captain' (rank 4) da base.",
+  "fonte": "https://9dragons.enku-mido.com/items/rank-5-ghost-captain/",
+  "thumb": "thumbs/ebf1d26eeacb1a33.webp"
+ }
+]

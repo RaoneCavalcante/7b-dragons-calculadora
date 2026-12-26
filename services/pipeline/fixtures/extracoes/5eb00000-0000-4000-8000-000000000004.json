@@ -1,0 +1,49 @@
+{
+ "contribuicao_id": "5eb00000-0000-4000-8000-000000000004",
+ "legivel": true,
+ "itens": [
+  {
+   "imagem": "1.png",
+   "nome": "Dark Soul Spear",
+   "tipo": "arma",
+   "subtipo": "Spear",
+   "refino_ref": 18,
+   "scroll_ref": 2,
+   "dano": {
+    "min": 8266,
+    "max": 15122
+   },
+   "linhas": [
+    "Weapon Damage increased by 180%",
+    "Maximum Life increases by 15000",
+    "Maximum Vital Energy increased by 15000",
+    "Critical Rate increases by 14000/10000",
+    "Damage increases by 180% on Critical Hit",
+    "[Medium][0 grade] Damage increases by 30% on Critical Hit",
+    "[Highest][0 grade] Increased every Item Drop Rate by 16%",
+    "[Medium][0 grade] Critical Defense increases by 20%",
+    "[Low][0 grade] Max Weapon Damage increases by 25%",
+    "[Lowest][0 grade] Physical Damage increases by 20%",
+    "[Lowest][0 grade] Min Weapon Damage increases by 20%"
+   ],
+   "linhas_base": [
+    "Critical Rate increases by 1000/10000",
+    "Attack Rate -28",
+    "Balance 30",
+    "Refine +18 +2",
+    "Damage 8266 to 15122 +101450",
+    "Requires 10 of Heaven's Gate",
+    "Required Strength 336",
+    "Required Dexterity 336"
+   ],
+   "icone": {
+    "x": 8,
+    "y": 3,
+    "w": 30,
+    "h": 30
+   },
+   "confianca": 0.93,
+   "obs": "Skill da arma: Flaming Sunlight Spear (4 ornamentos: Physical/Chi Kung Damage +7500 e YYSB +2500 cada)."
+  }
+ ]
+}

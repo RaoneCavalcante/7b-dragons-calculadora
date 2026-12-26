@@ -1,0 +1,4 @@
+{ "name": "@calc9d/data", "version": "1.0.0", "private": true, "type": "module",
+  "description": "Catálogo publicado: manifest.json + packs/<id>/*.json + thumbs/. Versão de dados em manifest.json (ver CHANGELOG.md).",
+  "exports": { "./assemble": "./lib/assemble.js", "./node": "./lib/load-node.mjs", "./manifest.json": "./manifest.json" },
+  "scripts": { "validate": "node scripts/validate.mjs", "equality": "node scripts/check-equality.mjs" } }

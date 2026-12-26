@@ -1,0 +1,46 @@
+[
+ {
+  "id": "duel",
+  "nome": "Duel Skill",
+  "ef": {
+   "PCKDmg": 4000,
+   "PvpCancel": 20,
+   "Crit": 32
+  }
+ },
+ {
+  "id": "defense",
+  "nome": "Defense Skill",
+  "ef": {
+   "PvpDmgDown": 28,
+   "CritDef": 40,
+   "PCKDef": 4000,
+   "Life": 8000
+  }
+ },
+ {
+  "id": "velocity",
+  "nome": "Velocity Skill",
+  "ef": {
+   "CritDmg": 25,
+   "AtkSpd": 16,
+   "Cooldown": 8
+  }
+ },
+ {
+  "id": "growth",
+  "nome": "Growth Skill",
+  "ef": {
+   "Exp": 150,
+   "KFExp": 150
+  }
+ },
+ {
+  "id": "fortune",
+  "nome": "Fortune Skill",
+  "ef": {
+   "Drop": 40,
+   "MoveSpd": 40
+  }
+ }
+]

@@ -1,0 +1,81 @@
+/* Cartão do item no estilo do tooltip do jogo: tooltip da bag (#tip) e detalhe do item equipado (.gdet) */
+.gc{font-size:13px;line-height:1.38;color:#e6e6e6}
+.gch{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;padding-bottom:8px;border-bottom:1px solid #3a3020}
+.gc .gic{width:44px;height:44px;border-radius:8px;border-color:#57503f;font-size:14px}
+.gcn{color:#ffcf6a;font-size:14.5px;line-height:1.25;overflow-wrap:anywhere}
+.gx{align-self:flex-start}
+.gc ul.gcl{list-style:none;margin:6px 0;padding:0}.gc .gcl li{display:block;padding:1px 0;overflow-wrap:anywhere}
+.gcl .gp{color:#e486ff}.gcl .gr{color:#ff6262}.gcl .gw{color:#e6e6e6}.gcl .gg{color:#62e070}.gcl .gi{color:#a3a3a3}.gcl .gc2{color:#5ce1e6}.gcl .gy{color:#d9e35a}.gcl .go{color:#e6e6e6}
+.gctp{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 10px;margin:6px 0;color:#e6e6e6}
+.gcrt{color:#ffd54a;font-weight:700}
+.gcrf{border:1px solid #6b5326;background:#1a1408;color:#ffd54a;font-weight:800;font-size:13px;border-radius:999px;padding:4px 12px;min-height:36px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.gcrf:hover,.gcrf.on{border-color:var(--ac);background:#2a1209}.gcrf span{font-size:10px;color:var(--mu)}
+.gcd{margin:4px 0;color:#e6e6e6}
+.gsl{margin:6px 0}.gslh{margin:0;color:#ff4d4d}.gc .gsl ul{list-style:none;margin:2px 0 0;padding:0}.gc .gsl li{display:block;color:#ff6bff;padding:1px 0}
+.gco{margin-top:8px;padding-top:8px;border-top:1px solid #3a3020}
+.gofs{display:flex;gap:6px;justify-content:center}
+.gof{width:48px;height:48px;border-radius:6px;background:#050505;border:1.5px solid #5a3a1a;display:grid;place-items:center;overflow:hidden;padding:0;color:#5d574a;font-weight:800}
+.gof img{width:100%;height:100%;object-fit:cover}.gof .mono{font-size:12px;color:var(--gold)}
+button.gof{cursor:pointer}button.gof:hover{border-color:var(--gold)}.gof.chei{border-color:#a8742e}.gof.on{outline:2.5px solid var(--ac);outline-offset:1px;border-color:var(--ac)}
+.gco .opick{margin-top:8px}
+.gc ul.gcp{list-style:none;margin:8px 0 0;padding:6px 0 0;border-top:1px solid #3a3020}.gc .gcp li{display:block;color:#cfcfcf;padding:1px 0}.gc .gcp li.on{color:#ffd54a}
+.gre{margin:6px 0;padding:10px;border-radius:14px;background:#15120c;border:1px solid #5a4a25;display:flex;flex-direction:column;gap:8px}
+.greh{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;align-items:center}.greh b{color:#ffd54a}.greh small{font-size:11.5px}
+.rfcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:4px}
+.rfc{min-height:36px;min-width:42px;border-radius:10px;border:1px solid #3a3326;background:#0b0b0d;color:var(--tx);font-weight:700;font-size:12.5px;cursor:pointer;padding:0 6px}
+.rfc:hover{border-color:var(--gold)}.rfc.on{background:var(--ac);border-color:var(--ac);color:#fff}
+.rfsc{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.rfsc>span{color:var(--mu);font-size:12.5px;margin-right:2px}.rfsc .rfc{min-width:52px}
+.gre .seg{align-self:flex-start;margin:0}
+.gdet{background:linear-gradient(180deg,#161411,#09090a);border:1px solid #6b5326;border-radius:18px;padding:12px 14px 10px;margin-bottom:12px;box-shadow:inset 0 0 0 1px #000}
+.gcb{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;padding-top:8px;border-top:1px solid #2a2418}
+/* Sealed Extension dentro do cartão: texto do jogo (vermelho + linhas magenta); tocar numa linha abre o editor */
+.gc .sl{background:none;border:0;padding:0;margin:6px 0}
+.gc .slh{min-height:0}.gc .slh b{color:#ff4d4d;font-weight:400;font-size:13px}
+.gc .slq{background:none;padding:0;color:#ff4d4d;font-weight:400;font-size:13px;margin-left:-4px}.gc .slq::before{content:"("}.gc .slq::after{content:")"}
+.gc .slcs{margin-top:2px;grid-template-columns:repeat(6,minmax(0,1fr))}.gc .slc.vz{min-height:34px;margin-top:4px}
+.gc .slcs:has(.ln){row-gap:0}
+.slc.ln{grid-column:1/-1;border-radius:4px;background:transparent;border:0;color:#ff6bff;align-items:flex-start;text-align:left;padding:1px 0;margin:0;min-height:22px;font-size:13px;line-height:1.3;white-space:normal;overflow:visible}
+/* destaque por sombra (não muda o layout nem sai do cartão na medição): o texto fica alinhado com as outras linhas */
+.slc.ln:hover,.slc.ln.on{background:#1a0e1a;box-shadow:0 0 0 3px #1a0e1a,0 0 0 4px #6a3a6a}
+#tip .gc li{display:block}#tip .tcmp{margin-top:8px;padding-top:6px;border-top:1px solid #3a3020}
+@media (max-width:760px){
+  .gcrf,.rfc,.slc.ln,.gdet .x.sm,.gre .x.sm,#tip .gx{min-height:44px}.gdet .x.sm,.gre .x.sm,#tip .x.sm{width:44px;height:44px}
+  .rfcs{grid-template-columns:repeat(auto-fill,minmax(46px,1fr))}.rfc{min-width:46px}
+  .gof{width:52px;height:52px}.gofs{gap:10px}.gc .slcs{grid-template-columns:repeat(3,minmax(0,1fr))}.gc .slc.vz{min-height:44px}
+  .gre .seg button{min-height:44px}
+  .gdet .cap.sm,.gdet .lnk,.gdet .opick input,#tip .tb .cap.sm{min-height:44px}.gdet .file input{min-height:44px}.gdet .oop{min-height:48px}
+}
+
+/* Cartão flutuante do item equipado (abre ao lado do slot, como o tooltip do jogo) */
+#eqpop{position:fixed;z-index:9;width:340px;max-width:calc(100vw - 16px);max-height:calc(100vh - 16px);overflow:auto;margin:0;box-shadow:inset 0 0 0 1px #000,0 16px 40px rgba(0,0,0,.75);overscroll-behavior:contain;scrollbar-width:thin}
+#eqpop[hidden]{display:none}
+#eqpop.fixo{border-color:#a8742e;box-shadow:inset 0 0 0 1px #000,0 0 0 1px rgba(255,90,31,.35),0 16px 40px rgba(0,0,0,.75)}
+#eqpop .gcb{justify-content:flex-start}
+#eqpop.sheet{left:10px!important;right:10px;top:auto!important;bottom:84px;width:auto;max-width:none;max-height:70vh}
+.cell.popon{outline:2px solid var(--gold);outline-offset:1px}
+/* Arrastar e soltar (mouse): fantasma segue o ponteiro; slots compatíveis acendem; tooltip/cartão escondidos */
+body.arrastando,body.arrastando *{cursor:grabbing!important;user-select:none!important}
+body.arrastando #tip,body.arrastando #eqpop{display:none!important}
+.dragghost{position:fixed;left:0;top:0;width:44px;height:44px;border-radius:10px;z-index:60;pointer-events:none;display:grid;place-items:center;background:color-mix(in srgb,var(--c,#9a9ea8) 30%,#1b1d21);border:2px solid var(--c,#9a9ea8);box-shadow:0 8px 22px rgba(0,0,0,.55);opacity:.92;font:700 14px/1 system-ui;color:#fff;overflow:hidden}
+.dragghost img{width:100%;height:100%;object-fit:cover}
+.arrorig{opacity:.45}
+.cell.dropok{outline:2px dashed var(--gold);outline-offset:1px}
+.cell.dropover{outline:3px solid var(--ac);outline-offset:1px;filter:brightness(1.25)}
+.cell.dropno{outline:2px solid #e5484d;outline-offset:1px}
+@media (max-width:760px){#eqpop .x.sm{width:44px;height:44px}#eqpop .cap.sm,#eqpop .lnk,#eqpop .file input{min-height:44px}#eqpop .gcrf,#eqpop .rfc,#eqpop .slc.ln{min-height:44px}#eqpop .oop{min-height:48px}}
+
+/* Lote de prints + Enviar ao projeto */
+.drop small{display:block;margin-top:6px;font-size:12px;color:var(--mu)}.drop.cheio{opacity:.55}
+#modal .drop{min-height:120px}
+.lotel{display:flex;flex-direction:column;gap:6px;margin:4px 0 2px}
+.lrow{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--s2);border-radius:16px;padding:6px 8px 6px 6px;border:1px solid transparent}
+.lrow.st-lendo{border-color:var(--gold)}.lrow.st-erro{border-color:#6a2a2a}.lrow.st-salvo{opacity:.75}
+.lpv{width:52px;height:52px;border-radius:10px;overflow:hidden;background:#000;display:grid;place-items:center}.lpv img{width:100%;height:100%;object-fit:cover}
+.linf{display:flex;flex-direction:column;min-width:0}.linf b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.linf small{font-size:12px;color:var(--mu)}
+.st-erro .linf small{color:#ff8a8a}.st-salvo .linf small{color:var(--up)}
+.lact{display:flex;gap:6px;align-items:center}.lok{color:var(--up);font-weight:900;font-size:18px;padding:0 8px}
+.lenv{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:12px;padding:12px 14px;border-radius:18px;background:#15120c;border:1px solid #5a4a25}
+.lenv>div{display:flex;flex-direction:column;min-width:0;flex:1 1 240px}.lenv b{color:#f3d792}.lenv small{font-size:12px;color:var(--mu)}
+#edl[hidden]{display:none}   /* .cap define display: sem isto o atributo hidden não esconde o Baixar quando downloads = null */
+.lres{background:var(--s2);border-radius:14px;padding:10px 14px;font-weight:700;font-size:13.5px}
+@media (max-width:760px){.lrow{grid-template-columns:44px minmax(0,1fr)}.lpv{width:44px;height:44px}.lact{grid-column:1/-1;justify-content:flex-end}.lact .cap.sm,.lact .x.sm{min-height:44px}.lact .x.sm{width:44px}.bar .cap{min-height:44px}.lenv .cap{min-height:44px;width:100%}}

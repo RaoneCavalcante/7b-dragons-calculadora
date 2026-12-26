@@ -1,0 +1,23 @@
+{
+ "formato": "calc9d-pacote",
+ "versao_formato": 3,
+ "id": "pesquisa-2026-12",
+ "nome": "Pesquisa (fórum Redfox)",
+ "versao": "2026.12.23",
+ "depende": [
+  "base"
+ ],
+ "descricao": "Dados públicos do fórum da Redfox reunidos pelo agente de pesquisa. Itens de 2016 podem estar desatualizados.",
+ "sets": {
+  "$arquivo": "sets.json"
+ },
+ "itens": {
+  "$arquivo": "items.json"
+ },
+ "epithets": {
+  "$arquivo": "epithets.json"
+ },
+ "pets": {
+  "$arquivo": "pets.json"
+ }
+}

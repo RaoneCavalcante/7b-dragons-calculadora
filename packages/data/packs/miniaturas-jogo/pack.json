@@ -1,0 +1,17 @@
+{
+ "formato": "calc9d-pacote",
+ "versao_formato": 3,
+ "id": "miniaturas-jogo",
+ "nome": "Miniaturas (jogo e evento)",
+ "versao": "2026.12.23b",
+ "depende": [
+  "base"
+ ],
+ "descricao": "Ícones do jogo (prints do usuário e post oficial do evento de Natal 2026). Arte © Redfox/JoongWon; ferramenta de fã sem fins comerciais.",
+ "itens": {
+  "$arquivo": "items.json"
+ },
+ "ornamentos": {
+  "$arquivo": "ornaments.json"
+ }
+}

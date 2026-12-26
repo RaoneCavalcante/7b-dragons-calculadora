@@ -1,0 +1,41 @@
+{
+ "descricao": "Configuração efetiva do pipeline de contribuições. execucoesUTC/capacidade/revisaoHoras/publicacaoHoras precisam bater com o agendamento real (o ETA mostrado ao usuário sai daqui).",
+ "sla": {
+  "execucoesUTC": [
+   9,
+   21
+  ],
+  "capacidade": 40,
+  "revisaoHoras": 48,
+  "publicacaoHoras": 1
+ },
+ "limites": {
+  "_imagens_e_bytes": "vêm de LIMITES_ENVIO em packages/contrib/src/fluxo.js (5 imagens, 2 MB) — mesma fonte do site e do banco",
+  "tentativasMax": 3,
+  "minutosMaxPorExecucao": 45
+ },
+ "bucket": "submissions",
+ "pacote": {
+  "prefixoId": "comunidade-",
+  "prefixoGlobal": "PACOTE_COMUNIDADE_",
+  "prefixoItem": "cm_",
+  "depende": [
+   "base"
+  ]
+ },
+ "thumb": {
+  "lado": 64,
+  "qualidade": 90
+ },
+ "confiancaMinima": 0.8,
+ "git": {
+  "branchPrefixo": "dados/comunidade-",
+  "base": "main",
+  "rotulos": [
+   "dados",
+   "comunidade"
+  ]
+ },
+ "auto_merge_baixo_risco": false,
+ "auto_merge_regra": "só itens novos, confiança ≥ 0.95, sem conflito/correção, validador + testes + smoke verdes"
+}

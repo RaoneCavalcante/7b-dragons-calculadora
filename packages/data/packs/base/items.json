@@ -1,0 +1,476 @@
+[
+ {
+  "id": "spear",
+  "nome": "Dark Soul Spear",
+  "tipo": "arma",
+  "subtipo": "Spear",
+  "refino_ref": 18,
+  "scroll_ref": 2,
+  "orn": "arma",
+  "ef": {
+   "WD": 200,
+   "Life": 15000,
+   "Vital": 15000,
+   "Crit": 150,
+   "CritDmg": 210,
+   "CritDef": 20,
+   "AR": -28,
+   "Drop": 16
+  },
+  "nota": "Weapon Dmg 180% + 20% do +2 (medido). Base 8.266~15.122 +101.450 (refino). Opções: Max/Min Weapon Dmg +25/20%, Phys Dmg +20%. Skill Flaming Sunlight Spear."
+ },
+ {
+  "id": "sword",
+  "nome": "Black Dragon Blood Scale Sword",
+  "tipo": "arma",
+  "subtipo": "Sword",
+  "refino_ref": null,
+  "scroll_ref": null,
+  "ef": {},
+  "nota": "Arma secundária: atributos não contam. Buff Thunder God's Vital Energy (10 s: 3× Extreme Critical/Attack, Crit Dmg +150%)."
+ },
+ {
+  "id": "ds_hat",
+  "nome": "Dragon Slayer Hat",
+  "tipo": "Hat",
+  "set": "dragon_slayer",
+  "refino_ref": 15,
+  "orn": "roupa",
+  "ef": {
+   "AbsVE": 6,
+   "Res": 1500,
+   "PhysRefl": 55,
+   "CKDmgFlat": 11000,
+   "CKDmgPct": 30,
+   "CKDef": 225,
+   "CKAR": 750,
+   "CKDmgPct2": 15,
+   "LifePct": 10,
+   "BodyRes": 70,
+   "PvpDef": 1.5,
+   "Dodge": 10,
+   "LifeMed": 876,
+   "CKDmgMed": 6970
+  }
+ },
+ {
+  "id": "ds_jacket",
+  "nome": "Dragon Slayer Jacket",
+  "tipo": "Jacket",
+  "set": "dragon_slayer",
+  "refino_ref": 15,
+  "orn": "roupa",
+  "ef": {
+   "CritDef": 250,
+   "Life": 21000,
+   "Vital": 17000,
+   "Res": 1500,
+   "CC": 20,
+   "CKDef": 750,
+   "VitalPct": 15,
+   "VitalMed": 295,
+   "CKCritDodge": 15,
+   "ARPct": 10,
+   "BodyRes": 70,
+   "PvpDef": 1.5
+  }
+ },
+ {
+  "id": "ds_pants",
+  "nome": "Dragon Slayer Pants",
+  "tipo": "Pants",
+  "set": "dragon_slayer",
+  "refino_ref": 15,
+  "orn": "roupa",
+  "ef": {
+   "Attr": 300,
+   "PvpDef": 31.5,
+   "Def": 14000,
+   "CritDmg": 80,
+   "Crit": 100,
+   "CKDef": 600,
+   "Life": 1500,
+   "Vital": 1500,
+   "CKCritDodge": 15,
+   "Con": 20,
+   "YangDmg": 70
+  }
+ },
+ {
+  "id": "ds_boots",
+  "nome": "Dragon Slayer Boots",
+  "tipo": "Boots",
+  "set": "dragon_slayer",
+  "refino_ref": 15,
+  "orn": "roupa",
+  "ef": {
+   "MoveSpd": 165,
+   "Dodge": 2200,
+   "CKAR": 2800,
+   "Attr": 200,
+   "CritDef": 175,
+   "CKDef": 375,
+   "CKDodge": 1500,
+   "AbsHP": 1,
+   "WDflat": 160,
+   "PvpDef": 1.5
+  }
+ },
+ {
+  "id": "ds_wrist",
+  "nome": "Dragon Slayer Wristbands",
+  "tipo": "Wristbands",
+  "set": "dragon_slayer",
+  "refino_ref": 15,
+  "orn": "roupa",
+  "ef": {
+   "PvpOffset": 40,
+   "BlockC": 3000,
+   "CKReflDown": 55,
+   "WD": 70,
+   "CKBalance": 50,
+   "CKDef": 150,
+   "Crit": 15,
+   "Wis": 15,
+   "CKARPct": 10,
+   "BodyRes": 70,
+   "PvpDef": 1.5
+  }
+ },
+ {
+  "id": "xmas_deco",
+  "nome": "[2026] Blessed Christmas Costume (M, 7Days)",
+  "tipo": "Deco",
+  "set": "xmas_deco",
+  "orn": "deco",
+  "ef": {
+   "Life": 32500,
+   "PCKDmg": 30000,
+   "CritDmg": 800,
+   "Crit": 300,
+   "PCKDef": 30000
+  },
+  "nota": "Temporário. 2 espaços de ornamento (expansível a 4)."
+ },
+ {
+  "id": "red_bag1",
+  "nome": "Red Christmas Bag 1 (M)",
+  "tipo": "Bag",
+  "set": "red_xmas_bag",
+  "par": "12",
+  "ef": {
+   "Life": 4900,
+   "Vital": 4900,
+   "CritDef": 210,
+   "Attr": 550,
+   "YangDmg": 2100
+  }
+ },
+ {
+  "id": "red_bag2",
+  "nome": "Red Christmas Bag 2 (M)",
+  "tipo": "Bag",
+  "set": "red_xmas_bag",
+  "par": "12",
+  "ef": {
+   "Life": 4900,
+   "Vital": 4900,
+   "CritDef": 210,
+   "Attr": 550,
+   "YangDmg": 2100
+  }
+ },
+ {
+  "id": "azure3",
+  "nome": "Azure Thunder Dragon's Scale Bag (M,3)",
+  "tipo": "Bag",
+  "set": "azure_bag",
+  "par": "34",
+  "ef": {
+   "CritDmg": 180,
+   "PCKDmg": 15000,
+   "CritDef": 150,
+   "WD": 100,
+   "AbsHP": 4
+  }
+ },
+ {
+  "id": "azure4",
+  "nome": "Azure Thunder Dragon's Scale Bag (M,4)",
+  "tipo": "Bag",
+  "set": "azure_bag",
+  "par": "34",
+  "ef": {
+   "CritDmg": 180,
+   "PCKDmg": 15000,
+   "CritDef": 150,
+   "WD": 100,
+   "AbsHP": 4
+  }
+ },
+ {
+  "id": "hohyang",
+  "nome": "Ho Hyang's Earrings",
+  "tipo": "Belonging",
+  "set": "earrings",
+  "ef": {
+   "Life": 32000,
+   "CritDef": 250,
+   "YinDmg": 20000,
+   "AbsHP": 6,
+   "AtkSpd": 100
+  },
+  "sealed_max": 6,
+  "nota": "Extensão: Yin Damage 7% ×6"
+ },
+ {
+  "id": "chulmok",
+  "nome": "Chulmok's Earrings",
+  "tipo": "Belonging",
+  "set": "earrings",
+  "ef": {
+   "Life": 32000,
+   "CritDef": 250,
+   "SoulDmg": 20000,
+   "PCKDef": 25000,
+   "Cooldown": 100
+  },
+  "sealed_max": 6,
+  "nota": "Extensão: Yin Damage 7% ×6"
+ },
+ {
+  "id": "dd_emblem",
+  "nome": "Double Dragon Emblem",
+  "tipo": "Relic",
+  "set": "double_dragon",
+  "ef": {
+   "Life": 32500,
+   "Attr": 500,
+   "CritDmg": 300,
+   "Crit": 200,
+   "CritDef": 200
+  },
+  "sealed_max": 6,
+  "nota": "Extensão: Yin Damage 7% ×6"
+ },
+ {
+  "id": "dd_orb",
+  "nome": "Double Dragon Orb",
+  "tipo": "Relic",
+  "set": "double_dragon",
+  "ef": {
+   "Life": 32500,
+   "Attr": 500,
+   "Crit": 200,
+   "PCKDmg": 25000,
+   "WD": 200
+  },
+  "sealed_max": 6,
+  "nota": "Extensão: Yin Damage 7% ×6"
+ },
+ {
+  "id": "book",
+  "nome": "Book of the Underworld (True)",
+  "tipo": "Relic",
+  "set": "book_underworld",
+  "ef": {
+   "Life": 30000,
+   "PCKDmg": 15000,
+   "CritDef": 350,
+   "Crit": 220,
+   "Res": 30000
+  },
+  "sealed_max": 6,
+  "nota": "Extensão: Yin Damage 7% ×6"
+ },
+ {
+  "id": "ice_jewel",
+  "nome": "[Ice Crystal] Ice Dragon Jewel",
+  "tipo": "Relic",
+  "ef": {
+   "Attr": 800,
+   "YinDmg": 30000,
+   "SoulDmg": 30000
+  },
+  "sealed_max": 6,
+  "nota": "Extensão: Yin Damage 7% ×6"
+ },
+ {
+  "id": "sr_lantern",
+  "nome": "Soul Reaper Lantern [True]",
+  "tipo": "Relic",
+  "set": "soul_reaper",
+  "ef": {
+   "WD": 200,
+   "Attr": 900,
+   "Crit": 200,
+   "AbsHP": 9,
+   "CritDef": 400
+  },
+  "sealed_max": 6,
+  "nota": "Extensão: Yin Damage 7% ×6"
+ },
+ {
+  "id": "sr_fan",
+  "nome": "Soul Reaper Fan [True]",
+  "tipo": "Relic",
+  "set": "soul_reaper",
+  "ef": {
+   "CritDmg": 180,
+   "Res": 3000,
+   "Life": 32500,
+   "PCKDmg": 25000,
+   "CC": 35
+  },
+  "sealed_max": 6,
+  "nota": "Extensão: Yin Damage 7% ×6"
+ },
+ {
+  "id": "seo_hairpin",
+  "nome": "[Epic] Seo Hwarang's Hairpin",
+  "tipo": "Relic",
+  "set": "epic_hairpin",
+  "ef": {
+   "WD": 200,
+   "Attr": 1000,
+   "Crit": 200,
+   "AbsHP": 9,
+   "CC": 35
+  },
+  "sealed_max": 6,
+  "nota": "Extensão: Yin Damage 7% ×6"
+ },
+ {
+  "id": "tp_hairpin",
+  "nome": "[Epic] Third Princess' Hairpin",
+  "tipo": "Relic",
+  "set": "epic_hairpin",
+  "ef": {
+   "CritDmg": 150,
+   "Res": 20000,
+   "DmgFlat": 32500,
+   "PCKDmg": 25000,
+   "CritDef": 400
+  },
+  "sealed_max": 6,
+  "nota": "Extensão: Yin Damage 7% ×6"
+ },
+ {
+  "id": "hainan_seal",
+  "nome": "Hainan Seal [4]",
+  "tipo": "Relic",
+  "set": "hainan4",
+  "ef": {
+   "WD": 150,
+   "CC": 25,
+   "Crit": 175,
+   "Life": 32500,
+   "CritDef": 300
+  },
+  "sealed_max": 6,
+  "nota": "Extensão: Yin Damage 7% ×6"
+ },
+ {
+  "id": "hainan_sheath",
+  "nome": "Hainan Sword Sheath [4]",
+  "tipo": "Relic",
+  "set": "hainan4",
+  "ef": {
+   "CritDmg": 150,
+   "Res": 5000,
+   "Life": 32500,
+   "PCKDmg": 24000,
+   "Crit": 175
+  },
+  "sealed_max": 6,
+  "nota": "Extensão: Yin Damage 7% ×6"
+ },
+ {
+  "id": "bs_pendant",
+  "nome": "Blue Snake Truth Pendant",
+  "tipo": "Relic",
+  "set": "blue_snake",
+  "ef": {
+   "CritDmg": 200,
+   "Res": 5000,
+   "PCKDmg": 25000,
+   "Life": 32500,
+   "Crit": 150
+  },
+  "sealed_max": 6,
+  "nota": "Extensão: Yin Damage 7% ×6"
+ },
+ {
+  "id": "bs_ring",
+  "nome": "Blue Snake Creation Ring",
+  "tipo": "Relic",
+  "set": "blue_snake",
+  "ef": {
+   "WD": 200,
+   "Attr": 250,
+   "Crit": 150,
+   "Life": 32500,
+   "CritDef": 450
+  },
+  "sealed_max": 6,
+  "nota": "Extensão: Yin Damage 7% ×6"
+ },
+ {
+  "id": "dd_gold",
+  "nome": "Dark Dragon Gold Plate",
+  "tipo": "Relic",
+  "set": "dark_dragon",
+  "ef": {
+   "Attr": 1000,
+   "YYSB": 15000,
+   "CC": 25
+  },
+  "sealed_max": 6,
+  "nota": "Extensão: Yin Damage 7% ×6"
+ },
+ {
+  "id": "dd_iron",
+  "nome": "Dark Dragon Iron Plate",
+  "tipo": "Relic",
+  "set": "dark_dragon",
+  "ef": {
+   "Life": 30000,
+   "Crit": 150,
+   "CritDef": 300,
+   "Res": 20000,
+   "ResPct": 10
+  },
+  "sealed_max": 6,
+  "nota": "Extensão: Yin Damage 7% ×6"
+ },
+ {
+  "id": "bs_beads",
+  "nome": "[Blood Sky] Prayer Beads of the Fallen Deity",
+  "tipo": "Relic",
+  "set": "blood_sky",
+  "ef": {
+   "PCKDmg": 30000,
+   "WD": 300,
+   "Res": 2500,
+   "CritDef": 200,
+   "Life": 32500
+  },
+  "sealed_max": 6,
+  "nota": "Extensão: Yin Damage 7% ×6"
+ },
+ {
+  "id": "frozen_carp",
+  "nome": "Frozen Carp Statue",
+  "tipo": "Relic",
+  "set": "frozen",
+  "ef": {
+   "Life": 30000,
+   "Vital": 30000,
+   "Attr": 600,
+   "CritDef": 220,
+   "Crit": 170
+  },
+  "sealed_max": 6,
+  "nota": "Extensão: Yin Damage 7% ×6"
+ }
+]

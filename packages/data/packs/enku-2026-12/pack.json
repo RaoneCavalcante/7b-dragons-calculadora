@@ -1,0 +1,27 @@
+{
+ "formato": "calc9d-pacote",
+ "versao_formato": 3,
+ "id": "enku-2026-12",
+ "nome": "9Dragons Meta (enku-mido) — itens novos",
+ "versao": "2026.12.25",
+ "data": "2026-12-25",
+ "depende": [
+  "base"
+ ],
+ "descricao": "Itens lidos de https://9dragons.enku-mido.com/ (servidor Tao) que ainda não existiam no catálogo. Valores do site; linhas sem chave do motor ficam só na nota. Crit: 'Critical Rate (%) X%' → Crit X×10 (mesma escala do catálogo).",
+ "sets": {
+  "$arquivo": "sets.json"
+ },
+ "itens": {
+  "$arquivo": "items.json"
+ },
+ "ornamentos": {
+  "$arquivo": "ornaments.json"
+ },
+ "epithets": {
+  "$arquivo": "epithets.json"
+ },
+ "pets": {
+  "$arquivo": "pets.json"
+ }
+}

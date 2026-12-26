@@ -1,0 +1,743 @@
+[
+ {
+  "id": "deco_celestial_yd_dark",
+  "nome": "Celestial Yellow Dragon of Darkness Clothes (M/F)",
+  "tipo": "Deco",
+  "set": "set_celestial_yd_dark",
+  "ef": {
+   "Attr": 350,
+   "DmgFlat": 21000,
+   "CKDmgFlat": 21000,
+   "CritDmg": 285,
+   "Crit": 190
+  },
+  "nota": "Gate to the Netherworld (nov/2026; evento de 2022 reprisado). Drop Gold Key Boss. Linhas cinzas no set de 1 peça; Offset reflect 78% → CKReflDown. Combinável (0/4).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/gate-to-the-netherworld.60888/",
+  "thumb": "thumbs/ca7ae9ff08836ef5.webp"
+ },
+ {
+  "id": "phantasmal_soulbinding_orb",
+  "nome": "Phantasmal Soulbinding Orb",
+  "tipo": "Relic",
+  "ef": {
+   "SoulDmg": 20000,
+   "SoulDmgPct": 10,
+   "CritDmg": 600
+  },
+  "nota": "Haunting of Bamboo Village (out/2026), Ghost Festival Treasure Box. Selado: Sealed Extension (1/6). Cannot equip the same.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/haunting-of-bamboo-village.60658/",
+  "thumb": "thumbs/38a6e1b8f904d16d.webp"
+ },
+ {
+  "id": "deco_majestic_imperial_dragon",
+  "nome": "[Majestic] Imperial Dragon Robe Costume (M/F)",
+  "tipo": "Deco",
+  "set": "set_majestic_imperial_dragon",
+  "ef": {
+   "Life": 32500,
+   "PCKDmg": 30000,
+   "CritDmg": 800,
+   "Crit": 300,
+   "PCKDef": 30000
+  },
+  "nota": "Blood of Iron Cap. 9 (jan-fev/2026), [2026] Lucky Pouch. Combinável (2/4 na imagem).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/blood-of-iron-chapter-9.59467/",
+  "thumb": "thumbs/7ecc3b6bd092e71b.webp"
+ },
+ {
+  "id": "sky_thunder_reverse_scale_orb",
+  "nome": "Reverse Scale Orb of the Sky Thunder Dragon",
+  "tipo": "Belonging",
+  "set": "set_sky_thunder_dragon",
+  "ef": {
+   "Life": 32500,
+   "Attr": 1000,
+   "PCKDmg": 30000,
+   "Crit": 300,
+   "CritDmg": 400
+  },
+  "nota": "Belonging (Cash). Blood of Iron Cap. 9 (fev/2026), [2026] Lucky Pouch. Selado (1/6). Linha de set não mapeada: Add YYSB Chi Kung Damage by 20.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/blood-of-iron-chapter-9.59467/",
+  "thumb": "thumbs/022828c2bc7f1851.webp"
+ },
+ {
+  "id": "sky_thunder_draconic_eye",
+  "nome": "Draconic Eye Crystal of the Sky Thunder Dragon",
+  "tipo": "Belonging",
+  "set": "set_sky_thunder_dragon",
+  "ef": {
+   "Life": 32500,
+   "PCKDmg": 30000,
+   "AbsHP": 6,
+   "CritDef": 450,
+   "WD": 250
+  },
+  "nota": "Belonging (Cash). Blood of Iron Cap. 9 (fev/2026), [2026] Lucky Pouch. Selado (1/6). 60/1000 absorção de Life.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/blood-of-iron-chapter-9.59467/",
+  "thumb": "thumbs/e7e66d1b857ce7af.webp"
+ },
+ {
+  "id": "hf_bd_emblem",
+  "nome": "Heavenly Fate Black Dragon Emblem",
+  "tipo": "Relic",
+  "set": "set_heavenly_fate_bd",
+  "ef": {
+   "Life": 30000,
+   "CritDmg": 350,
+   "YYSB": 5000,
+   "Res": 5000,
+   "Crit": 200
+  },
+  "nota": "Blood of Iron Cap. 9 (jan/2026), Black Dragon Vault Box (Black Dragon Castle). Selado (1/6). Relic (Cannot equip the same).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/blood-of-iron-chapter-9.59467/",
+  "thumb": "thumbs/f484863518906e86.webp"
+ },
+ {
+  "id": "hf_bd_necklace",
+  "nome": "Heavenly Fate Black Dragon Necklace",
+  "tipo": "Relic",
+  "set": "set_heavenly_fate_bd",
+  "ef": {
+   "Life": 30000,
+   "PCKDmg": 30000,
+   "WD": 300,
+   "CritDef": 400,
+   "Res": 10000
+  },
+  "nota": "Blood of Iron Cap. 9 (jan/2026), Black Dragon Vault Box (Black Dragon Castle). Selado (1/6). Relic (Cannot equip the same).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/blood-of-iron-chapter-9.59467/",
+  "thumb": "thumbs/e04523423477ba3d.webp"
+ },
+ {
+  "id": "hf_bd_ring",
+  "nome": "Heavenly Fate Black Dragon Ring",
+  "tipo": "Relic",
+  "set": "set_heavenly_fate_bd",
+  "ef": {
+   "Life": 30000,
+   "CritDmg": 450,
+   "PCKDmg": 30000,
+   "WD": 200,
+   "CC": 50
+  },
+  "nota": "Blood of Iron Cap. 9 (jan/2026), Black Dragon Vault Box (Black Dragon Castle). Selado (1/6). Relic (Cannot equip the same). Resiste a controle (stun, paralisia etc.) com 50% de chance → CC 50.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/blood-of-iron-chapter-9.59467/",
+  "thumb": "thumbs/0494fd66dda32b1c.webp"
+ },
+ {
+  "id": "hf_bd_seal",
+  "nome": "Heavenly Fate Black Dragon Seal",
+  "tipo": "Relic",
+  "set": "set_heavenly_fate_bd",
+  "ef": {
+   "Life": 30000,
+   "YYSB": 10000,
+   "PCKDmg": 30000,
+   "Crit": 200,
+   "CritDef": 300
+  },
+  "nota": "Blood of Iron Cap. 9 (jan/2026), Black Dragon Vault Box (Black Dragon Castle). Selado (1/6). Relic (Cannot equip the same).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/blood-of-iron-chapter-9.59467/",
+  "thumb": "thumbs/59ee72469f260d4c.webp"
+ },
+ {
+  "id": "bingwu_necklace",
+  "nome": "Necklace of Bingwu",
+  "tipo": "Relic",
+  "set": "set_bingwu_necklace",
+  "ef": {
+   "Attr": 800,
+   "CritDmg": 400,
+   "Crit": 300,
+   "CritDef": 550,
+   "Res": 30000
+  },
+  "nota": "Bingwu Sealed Box (Blood of Iron 9, jan/2026; também Black Friday Box nov/2026). Selado (1/6). Linhas cinzas = bônus de 1 peça (o próprio item).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/blood-of-iron-chapter-9.59467/",
+  "thumb": "thumbs/ebfc3144aca61e73.webp"
+ },
+ {
+  "id": "bingwu_ring",
+  "nome": "Ring of Bingwu",
+  "tipo": "Relic",
+  "set": "set_bingwu_ring",
+  "ef": {
+   "Life": 32500,
+   "PCKDmg": 32000,
+   "WD": 250,
+   "CritDmg": 350,
+   "Crit": 300
+  },
+  "nota": "Bingwu Sealed Box (Blood of Iron 9, jan/2026; também Black Friday Box nov/2026). Selado (1/6).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/blood-of-iron-chapter-9.59467/",
+  "thumb": "thumbs/81036c091351ec9a.webp"
+ },
+ {
+  "id": "hgs_hat",
+  "nome": "Heaven's Guard Spirit Hat (M/F)",
+  "tipo": "Hat",
+  "set": "set_heavens_guard_spirit",
+  "ef": {
+   "AbsHP": 3,
+   "AbsVE": 3,
+   "PhysRefl": 20,
+   "CKRefl": 20,
+   "PCKDmg": 5500,
+   "PhysDmgPct": 10,
+   "CKDmgPct": 10
+  },
+  "nota": "Kowloon Memorial (mai-jun/2025), crafting Wan Daye. Combinável (2/4). Ativação do set por nº de peças é estimativa (o tooltip mostra só as 8 linhas). Também Dodge +10 (linha base).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/kowloon-memorial.59043/",
+  "thumb": "thumbs/43affc325a21e2d7.webp"
+ },
+ {
+  "id": "hgs_armor",
+  "nome": "Heaven's Guard Spirit Armor (M/F)",
+  "tipo": "Jacket",
+  "set": "set_heavens_guard_spirit",
+  "ef": {
+   "CritDef": 120,
+   "Life": 10000,
+   "Vital": 10000,
+   "Res": 500,
+   "CC": 5
+  },
+  "nota": "Kowloon Memorial (mai-jun/2025), crafting Wan Daye. Combinável (2/4). Ativação do set por nº de peças é estimativa (o tooltip mostra só as 8 linhas). 4 bolsos.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/kowloon-memorial.59043/",
+  "thumb": "thumbs/430a2951b5033013.webp"
+ },
+ {
+  "id": "hgs_pants",
+  "nome": "Heaven's Guard Spirit Pants (M/F)",
+  "tipo": "Pants",
+  "set": "set_heavens_guard_spirit",
+  "ef": {
+   "Attr": 120,
+   "PvpDmgDown": 15,
+   "PCKDef": 5000,
+   "CritDmg": 40,
+   "Crit": 40
+  },
+  "nota": "Kowloon Memorial (mai-jun/2025), crafting Wan Daye. Combinável (2/4). Ativação do set por nº de peças é estimativa (o tooltip mostra só as 8 linhas). (PVP) 1500/10000 dmg decrease → PvpDmgDown 15.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/kowloon-memorial.59043/",
+  "thumb": "thumbs/ffe503f1c5b23c41.webp"
+ },
+ {
+  "id": "hgs_wrist",
+  "nome": "Heaven's Guard Spirit Wristbands (M/F)",
+  "tipo": "Wristbands",
+  "set": "set_heavens_guard_spirit",
+  "ef": {
+   "PvpOffset": 20,
+   "CKReflDown": 15,
+   "WD": 30
+  },
+  "nota": "Kowloon Memorial (mai-jun/2025), crafting Wan Daye. Combinável (2/4). Ativação do set por nº de peças é estimativa (o tooltip mostra só as 8 linhas). Também: Crash-Formation 1500/10000 e Balance increased (sem chave).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/kowloon-memorial.59043/",
+  "thumb": "thumbs/e2028de2e3cde9f8.webp"
+ },
+ {
+  "id": "hgs_boots",
+  "nome": "Heaven's Guard Spirit Boots (M/F)",
+  "tipo": "Boots",
+  "set": "set_heavens_guard_spirit",
+  "ef": {
+   "MoveSpd": 80,
+   "Dodge": 1000,
+   "CKDodge": 1000,
+   "AR": 1800,
+   "CKAR": 1800,
+   "Attr": 80,
+   "CritDef": 50
+  },
+  "nota": "Kowloon Memorial (mai-jun/2025), crafting Wan Daye. Combinável (2/4). Ativação do set por nº de peças é estimativa (o tooltip mostra só as 8 linhas).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/kowloon-memorial.59043/",
+  "thumb": "thumbs/6b63612449f4dc5d.webp"
+ },
+ {
+  "id": "magic_xmas_wreath",
+  "nome": "Magic Christmas Wreath",
+  "tipo": "Relic",
+  "set": "set_magic_xmas_wreath",
+  "ef": {
+   "Attr": 600,
+   "WD": 400,
+   "CritDmg": 150,
+   "YinDmg": 20000,
+   "Cooldown": 50
+  },
+  "nota": "Spirit of Christmas (dez/2024), [2024] Christmas Box. Unidentified Item, requer 6 Humble Master. Print de jogador com Sealed Extension 6/6 (totalmente desselado); linhas cinzas tratadas como bônus de 1 peça. Tipo (Relic) inferido.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/spirit-of-christmas.58121/#post-525270",
+  "thumb": "thumbs/279aa39392e48c58.webp"
+ },
+ {
+  "id": "ds9_hat",
+  "nome": "[Divine Star] 9th Anniversary White Dragon Hat (M/F)",
+  "tipo": "Hat",
+  "set": "set_ds9_white_dragon",
+  "ef": {
+   "AbsHP": 7,
+   "AbsVE": 7,
+   "PhysRefl": 40,
+   "CKRefl": 40,
+   "PCKDmg": 6000,
+   "PhysDmgPct": 15,
+   "CKDmgPct": 15
+  },
+  "nota": "9th Anniversary (mar/2025), recurso Jiang SoSo. Requer 4 de Elemental Crown. Combinável (2/4). Ativação do set por nº de peças é estimativa. Dodge +10 (base).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/9th-anniversary-celebration.58553/",
+  "thumb": "thumbs/b7aa671962fa9886.webp"
+ },
+ {
+  "id": "ds9_armor",
+  "nome": "[Divine Star] 9th Anniversary White Dragon Armor (M/F)",
+  "tipo": "Jacket",
+  "set": "set_ds9_white_dragon",
+  "ef": {
+   "CritDef": 150,
+   "Life": 15000,
+   "Vital": 10000,
+   "Res": 400,
+   "CC": 10
+  },
+  "nota": "9th Anniversary (mar/2025), recurso Jiang SoSo. Requer 4 de Elemental Crown. Combinável (2/4). Ativação do set por nº de peças é estimativa. 4 bolsos.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/9th-anniversary-celebration.58553/",
+  "thumb": "thumbs/46d4a0e36265335b.webp"
+ },
+ {
+  "id": "ds9_pants",
+  "nome": "[Divine Star] 9th Anniversary White Dragon Boots (F) [tipo Pants]",
+  "tipo": "Pants",
+  "set": "set_ds9_white_dragon",
+  "ef": {
+   "Attr": 150,
+   "PvpDmgDown": 20,
+   "PCKDef": 10000,
+   "CritDmg": 50,
+   "Crit": 50
+  },
+  "nota": "9th Anniversary (mar/2025), recurso Jiang SoSo. Requer 4 de Elemental Crown. Combinável (2/4). Ativação do set por nº de peças é estimativa. No jogo o nome diz Boots mas o tipo é Vagabond Pants (4 bolsos). PVP 2000/10000 dmg decrease.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/9th-anniversary-celebration.58553/",
+  "thumb": "thumbs/bd5bfda4ecf35df7.webp"
+ },
+ {
+  "id": "ds9_boots",
+  "nome": "[Divine Star] 9th Anniversary White Dragon Pants (F) [tipo Boots]",
+  "tipo": "Boots",
+  "set": "set_ds9_white_dragon",
+  "ef": {
+   "MoveSpd": 150,
+   "Dodge": 1500,
+   "CKDodge": 1500,
+   "AR": 2000,
+   "CKAR": 2000,
+   "Dex": 100,
+   "CC": 10
+  },
+  "nota": "9th Anniversary (mar/2025), recurso Jiang SoSo. Requer 4 de Elemental Crown. Combinável (2/4). Ativação do set por nº de peças é estimativa. No jogo o nome diz Pants mas o tipo é Vagabond Shoes.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/9th-anniversary-celebration.58553/",
+  "thumb": "thumbs/7ff8e85340d44668.webp"
+ },
+ {
+  "id": "ds9_wrist",
+  "nome": "[Divine Star] 9th Anniversary White Dragon Belt (M/F) [tipo Wristbands]",
+  "tipo": "Wristbands",
+  "set": "set_ds9_white_dragon",
+  "ef": {
+   "PvpOffset": 30,
+   "CKReflDown": 30,
+   "WD": 40
+  },
+  "nota": "9th Anniversary (mar/2025), recurso Jiang SoSo. Requer 4 de Elemental Crown. Combinável (2/4). Ativação do set por nº de peças é estimativa. Tipo Vagabond Wrists. Também Crash-Formation 2000/10000 e Balance increased.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/9th-anniversary-celebration.58553/",
+  "thumb": "thumbs/479229a777b03684.webp"
+ },
+ {
+  "id": "cw_icy_ring",
+  "nome": "Chilling Wind Icy Radiance Ring",
+  "tipo": "Belonging",
+  "set": "set_chilling_wind",
+  "ef": {
+   "Life": 30000,
+   "Drop": 120,
+   "Exp": 120,
+   "Crit": 100,
+   "WD": 250
+  },
+  "nota": "Belonging (Cash). Hefei Heatwave (ago-set/2025), Scorching Flame Divine Box. Selado (1/6).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/hefei-heatwave.59197/",
+  "thumb": "thumbs/2147a73711d398c0.webp"
+ },
+ {
+  "id": "cw_icy_necklace",
+  "nome": "Chilling Wind Icy Radiance Necklace",
+  "tipo": "Belonging",
+  "set": "set_chilling_wind",
+  "ef": {
+   "CritDmg": 120,
+   "CritDef": 120,
+   "Res": 5000,
+   "PCKDmg": 20000,
+   "AbsHP": 1.5
+  },
+  "nota": "Belonging (Cash). Hefei Heatwave (ago-set/2025), Scorching Flame Divine Box. Selado (1/6). 15/1000 absorção de Life.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/hefei-heatwave.59197/",
+  "thumb": "thumbs/4be3dccd55134e43.webp"
+ },
+ {
+  "id": "ice_soul_ring_ext",
+  "nome": "[Ice Soul] Ring of Icy Frost (Extreme)",
+  "tipo": "Belonging",
+  "set": "set_ice_soul_ext",
+  "ef": {
+   "PCKDmg": 15000,
+   "CritDmg": 100,
+   "Res": 3000,
+   "AbsHP": 6,
+   "CC": 10
+  },
+  "nota": "Belonging (Cash). Hefei Heatwave (ago-set/2025), Scorching Flame Divine Box. Selado (1/6).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/hefei-heatwave.59197/",
+  "thumb": "thumbs/c73c3fd51c706953.webp"
+ },
+ {
+  "id": "ice_soul_necklace_ext",
+  "nome": "[Ice Soul] Snowflake Frost Necklace (Extreme)",
+  "tipo": "Belonging",
+  "set": "set_ice_soul_ext",
+  "ef": {
+   "Life": 30000,
+   "Crit": 50,
+   "CritDef": 100,
+   "WD": 75,
+   "Attr": 300
+  },
+  "nota": "Belonging (Cash). Hefei Heatwave (ago-set/2025), Scorching Flame Divine Box. Selado (1/6).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/hefei-heatwave.59197/",
+  "thumb": "thumbs/03e79dd5eb2203f4.webp"
+ },
+ {
+  "id": "deco_scorching_flame_demon",
+  "nome": "Scorching Flame Demon (M/F)",
+  "tipo": "Deco",
+  "set": "set_scorching_flame_demon",
+  "ef": {
+   "Attr": 550,
+   "PCKDef": 30000,
+   "WD": 150,
+   "Crit": 300,
+   "Res": 25000
+  },
+  "nota": "Hefei Heatwave (ago/2025), Scorching Flame Demon Costume Exchange Ticket; também [Premium] Kang So Kyo Box. Combinável (0/4).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/hefei-heatwave.59197/",
+  "thumb": "thumbs/69b5de4f7b7a9a16.webp"
+ },
+ {
+  "id": "deco_pirate_costume",
+  "nome": "Pirate Costume (M/F)",
+  "tipo": "Deco",
+  "set": "set_pirate_costume",
+  "ef": {
+   "Attr": 500,
+   "PCKDmg": 15000,
+   "WD": 100,
+   "Crit": 150,
+   "Vital": 30000
+  },
+  "nota": "Ghost Ship of the Abyss (mai-jun/2024), Pirate Costume Exchange Ticket (Abyss Purse). Combinável (0/4). Também em [Premium] Kang So Kyo Box.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/ghost-ship-of-the-abyss.57160/",
+  "thumb": "thumbs/f90ddbb072ece45a.webp"
+ },
+ {
+  "id": "hermit_sage_bag3",
+  "nome": "[Extreme] Hermit Sage Bag (M/F, 3)",
+  "tipo": "Bag",
+  "par": "34",
+  "set": "set_hermit_sage_bag",
+  "ef": {
+   "Life": 5000,
+   "CritDef": 200,
+   "YYSB": 1000,
+   "Drop": 15,
+   "CritDmg": 75
+  },
+  "nota": "Forgotten Hainan (abr/2025), [Extreme] Hermit Sage Bag Exchange Ticket. Bônus do par em 2 peças (estimado).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/forgotten-hainan.58694/",
+  "thumb": "thumbs/2d13b9177d7e9646.webp"
+ },
+ {
+  "id": "hermit_sage_bag4",
+  "nome": "[Extreme] Hermit Sage Bag (M/F, 4)",
+  "tipo": "Bag",
+  "par": "34",
+  "set": "set_hermit_sage_bag",
+  "ef": {
+   "Life": 5000,
+   "CritDef": 200,
+   "YYSB": 1000,
+   "Drop": 15,
+   "CritDmg": 75
+  },
+  "nota": "Forgotten Hainan (abr/2025).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/forgotten-hainan.58694/",
+  "thumb": "thumbs/27d2ff45395735e0.webp"
+ },
+ {
+  "id": "hainan_bag1",
+  "nome": "Forgotten Hainan Bag (M/F, 1)",
+  "tipo": "Bag",
+  "par": "12",
+  "set": "set_forgotten_hainan_bag",
+  "ef": {
+   "CritDmg": 50,
+   "Crit": 50,
+   "Life": 5000,
+   "AbsHP": 1
+  },
+  "nota": "Forgotten Hainan (abr/2025), Forgotten Hainan Bag Exchange Ticket. Bônus do par em 2 peças (estimado).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/forgotten-hainan.58694/",
+  "thumb": "thumbs/020a3a450dc1161f.webp"
+ },
+ {
+  "id": "hainan_bag2",
+  "nome": "Forgotten Hainan Bag (M/F, 2)",
+  "tipo": "Bag",
+  "par": "12",
+  "set": "set_forgotten_hainan_bag",
+  "ef": {
+   "CritDmg": 50,
+   "Crit": 50,
+   "Life": 5000,
+   "AbsHP": 1
+  },
+  "nota": "Forgotten Hainan (abr/2025).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/forgotten-hainan.58694/",
+  "thumb": "thumbs/7d6b995b27b21b8f.webp"
+ },
+ {
+  "id": "golden_dragon_scale_bag1",
+  "nome": "Golden Dragon Scale Bag 1 (M/F)",
+  "tipo": "Bag",
+  "par": "12",
+  "set": "set_golden_dragon_scale_bag",
+  "ef": {
+   "Life": 5000,
+   "Vital": 5000,
+   "CritDef": 225,
+   "Attr": 600,
+   "YinDmg": 2500
+  },
+  "nota": "Harvest Festival / Black Friday (nov/2024), Wan Daye (Black Dragon Gold Medal). Bônus do par em 2 peças (estimado).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/harvest-festival.58056/",
+  "thumb": "thumbs/35c80d495af52f5d.webp"
+ },
+ {
+  "id": "golden_dragon_scale_bag2",
+  "nome": "Golden Dragon Scale Bag 2 (M/F)",
+  "tipo": "Bag",
+  "par": "12",
+  "set": "set_golden_dragon_scale_bag",
+  "ef": {
+   "Life": 5000,
+   "Vital": 5000,
+   "CritDef": 225,
+   "Attr": 600,
+   "YinDmg": 2500
+  },
+  "nota": "Harvest Festival / Black Friday (nov/2024).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/harvest-festival.58056/",
+  "thumb": "thumbs/bddb36d924a4e9a7.webp"
+ },
+ {
+  "id": "blood_sky_mask",
+  "nome": "[Blood Sky] Mask of the Fallen Deity",
+  "tipo": "Relic",
+  "set": "blood_sky",
+  "ef": {
+   "PCKDef": 30000,
+   "Life": 32500,
+   "Crit": 250,
+   "CritDmg": 250,
+   "AbsHP": 12
+  },
+  "nota": "Altar of the Forgotten God (set/2024), Blood Sky; também Black Friday Box (nov/2026). Selado (1/6). Não acumula com Face-shaped Demonized Orb. Tipo Relic inferido.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/altar-of-the-forgotten-god.57840/",
+  "thumb": "thumbs/e6d238b905c9768e.webp"
+ },
+ {
+  "id": "ring_judgement_complete",
+  "nome": "Ring of Judgement [Complete]",
+  "tipo": "Relic",
+  "set": "set_ring_judgement_c",
+  "ef": {
+   "Life": 32500,
+   "PCKDmg": 10000,
+   "CritDef": 300,
+   "Crit": 200,
+   "Res": 5000
+  },
+  "nota": "Altar of the Forgotten God (set-out/2024), crafting Seo Hwarang. Unidentified Item; selado (1/6). Linhas cinzas = bônus próprio (1 peça). Também na Black Friday Box (nov/2026).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/altar-of-the-forgotten-god.57840/",
+  "thumb": "thumbs/6cd9faf74cb93d8b.webp"
+ },
+ {
+  "id": "ring_judgement_3",
+  "nome": "Ring of Judgement [3]",
+  "tipo": "Relic",
+  "set": "set_ring_judgement_3",
+  "ef": {
+   "Life": 30000,
+   "PCKDmg": 8000,
+   "CritDef": 100,
+   "Crit": 100,
+   "Res": 2000
+  },
+  "nota": "Altar of the Forgotten God (set-out/2024), crafting Seo Hwarang. Unidentified Item; selado (1/6). Linhas cinzas = bônus próprio (1 peça).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/altar-of-the-forgotten-god.57840/",
+  "thumb": "thumbs/51b3c8a824407006.webp"
+ },
+ {
+  "id": "ring_judgement_2",
+  "nome": "Ring of Judgement [2]",
+  "tipo": "Relic",
+  "set": "set_ring_judgement_2",
+  "ef": {
+   "Life": 10000,
+   "PCKDmg": 5000,
+   "CritDef": 50,
+   "Crit": 80,
+   "Res": 1000
+  },
+  "nota": "Altar of the Forgotten God (set-out/2024), crafting Seo Hwarang. Unidentified Item; selado (1/6). Linhas cinzas = bônus próprio (1 peça).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/altar-of-the-forgotten-god.57840/",
+  "thumb": "thumbs/4cea412b1296ea70.webp"
+ },
+ {
+  "id": "ring_judgement_1",
+  "nome": "Ring of Judgement [1]",
+  "tipo": "Relic",
+  "set": "set_ring_judgement_1",
+  "ef": {
+   "Life": 5000,
+   "PCKDmg": 3000,
+   "CritDef": 30,
+   "Crit": 40,
+   "Res": 500
+  },
+  "nota": "Altar of the Forgotten God (set-out/2024), crafting Seo Hwarang. Unidentified Item; selado (1/6). Linhas cinzas = bônus próprio (1 peça).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/altar-of-the-forgotten-god.57840/",
+  "thumb": "thumbs/9f74a437c39ed24d.webp"
+ },
+ {
+  "id": "deco_bloodline_red_immortal",
+  "nome": "[Bloodline] Red Immortal (M/F)",
+  "tipo": "Deco",
+  "set": "set_bloodline_red_immortal",
+  "ef": {
+   "Attr": 500,
+   "PCKDmg": 10000,
+   "WD": 100,
+   "Crit": 200,
+   "Life": 30000
+  },
+  "nota": "Altar of the Forgotten God (set/2024), [Bloodline] Red Immortal Exchange Ticket. Combinável (0/4).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/altar-of-the-forgotten-god.57840/",
+  "thumb": "thumbs/e00984f0d1b60c95.webp"
+ },
+ {
+  "id": "deco_bloodline_black_immortal",
+  "nome": "[Bloodline] Black Immortal (M/F)",
+  "tipo": "Deco",
+  "set": "set_bloodline_black_immortal",
+  "ef": {
+   "Attr": 300,
+   "PCKDmg": 5000,
+   "WD": 50,
+   "Crit": 100,
+   "Life": 30000
+  },
+  "nota": "Altar of the Forgotten God (set/2024). Combinável (2/4 na imagem).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/altar-of-the-forgotten-god.57840/",
+  "thumb": "thumbs/c1cf4ebd44627df6.webp"
+ },
+ {
+  "id": "deco_true_flawless_silver",
+  "nome": "[True] Flawless Silver Outfit (M/F)",
+  "tipo": "Deco",
+  "set": "set_true_flawless_silver",
+  "ef": {
+   "Attr": 300,
+   "PCKDmg": 15000,
+   "WD": 80,
+   "Crit": 130,
+   "Res": 1500
+  },
+  "nota": "Blood of Iron 6 (jul/2025), recompensa da questline Qingdao Truth. Combinável (0/4). Critical Defense do bônus é 100% no tooltip.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/blood-of-iron-chapter-6.59114/",
+  "thumb": "thumbs/3ddc422bce131ffd.webp"
+ },
+ {
+  "id": "deco_extreme_flawless_silver",
+  "nome": "[Extreme] Flawless Silver Outfit (M/F)",
+  "tipo": "Deco",
+  "set": "set_extreme_flawless_silver",
+  "ef": {
+   "Attr": 500,
+   "PCKDmg": 20000,
+   "WD": 120,
+   "Crit": 180,
+   "Res": 2500
+  },
+  "nota": "Blood of Iron 6 (jul/2025), Dark Smoke Treasure Box / Exchange Ticket. Combinável (0/4). Critical Defense do bônus é 180% no tooltip.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/blood-of-iron-chapter-6.59114/",
+  "thumb": "thumbs/58835e2c5b41ab61.webp"
+ },
+ {
+  "id": "deco_newmoon_celestial_movement",
+  "nome": "[New Moon] Celestial Movement Outfit (M/F)",
+  "tipo": "Deco",
+  "set": "set_newmoon_celestial_movement",
+  "ef": {
+   "Attr": 500,
+   "PCKDmg": 20000,
+   "WD": 120,
+   "Crit": 180,
+   "Res": 2500
+  },
+  "nota": "Blood of Iron 6 (jul/2025), Black Dragon Consolidation (Exchange Ticket). Não combinável. Critical Defense do bônus é 100% no tooltip.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/blood-of-iron-chapter-6.59114/",
+  "thumb": "thumbs/3840cf3b24e089a1.webp"
+ },
+ {
+  "id": "ult_azure_orb",
+  "nome": "[Ultimate] Azure Dragon Orb",
+  "tipo": "Relic",
+  "set": "set_ult_azure_orb",
+  "ef": {
+   "Crit": 150,
+   "CritDmg": 250,
+   "CritDef": 250,
+   "WD": 150,
+   "PCKDmg": 20000
+  },
+  "nota": "8th Anniversary (fev/2024), [Ultimate] Azure Dragon Relic Box (Kunlun Sage Offering Box). Selado (1/6). Bônus Accessories exige Humble Master 6.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/8th-anniversary-celebration.56847/",
+  "thumb": "thumbs/4462cf19b9128771.webp"
+ },
+ {
+  "id": "ult_azure_scroll",
+  "nome": "[Ultimate] Azure Dragon Scroll",
+  "tipo": "Relic",
+  "set": "set_ult_azure_scroll",
+  "ef": {
+   "Crit": 150,
+   "CritDmg": 250,
+   "CritDef": 250,
+   "WD": 150,
+   "PCKDmg": 20000
+  },
+  "nota": "8th Anniversary (fev/2024), [Ultimate] Azure Dragon Relic Box. Selado (1/6). Bônus Accessories exige Humble Master 6.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/8th-anniversary-celebration.56847/",
+  "thumb": "thumbs/fa4e3f39bfbe16c7.webp"
+ }
+]

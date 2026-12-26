@@ -1,0 +1,66 @@
+# Portão dos PRs que mudam dados (abertos pelo pipeline dos agentes ou à mão): escopo + validador do motor + suíte
+# completa + build conferido + smoke do checador visual. Sem segredos: roda com o token padrão, só leitura.
+# A proteção da main deve exigir este check (Settings → Branches → Require status checks: "pipeline-checks / dados").
+name: pipeline-checks
+on:
+  pull_request:
+    paths:
+      - "packages/data/**"
+      - "packages/engine/**"
+      - "services/pipeline/**"
+permissions:
+  contents: read
+concurrency:
+  group: pipeline-checks-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  dados:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0            # precisa da base para o diff de escopo
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Escopo do PR (bot só toca packages/data e services/pipeline/revisoes) + miniaturas
+        env:
+          HEAD_REF: ${{ github.head_ref }}
+          BASE_REF: ${{ github.base_ref }}
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+          CALC9D_BOT_LOGIN: ${{ vars.CALC9D_BOT_LOGIN }}
+        run: node services/pipeline/scripts/check-pr.mjs --base "origin/$BASE_REF" --branch "$HEAD_REF"
+      - name: Validador do motor (dados:validar)
+        run: npm run dados:validar
+      - name: Suíte completa (motor, contribuições, dados, pipeline com dry-run)
+        run: npm test
+      - name: Build + conferência do build
+        run: |
+          npm run build
+          npm run check:dist
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Playwright (Python) + Chromium
+        run: |
+          pip install playwright==1.* pillow
+          python -m playwright install --with-deps chromium
+      - name: Smoke do checador visual (1600 e 390, en)
+        run: |
+          mkdir -p qa/out
+          python3 qa/visual/pw_visual.py --only 1600 --lang en
+          python3 qa/visual/pw_visual.py --only 390 --lang en
+      - name: Revisões propostas pelo pipeline (resumo no log)
+        if: always()
+        run: |
+          for f in services/pipeline/revisoes/*.json; do [ -f "$f" ] && node -e 'const r=require("./"+process.argv[1]);for(const v of r.revisoes)console.log("⚠",v.nome,"→",v.diferencas.map(d=>d.chave+": lido "+d.lido+" / catálogo "+d.catalogo).join("; "))' "$f"; done; true
+      - name: Relatórios do QA
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pipeline-checks-qa
+          path: qa/out/
+          retention-days: 7

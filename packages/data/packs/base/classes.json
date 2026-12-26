@@ -1,0 +1,27 @@
+[
+ {
+  "id": "warrior",
+  "nome": "Warrior",
+  "armas": []
+ },
+ {
+  "id": "strategist",
+  "nome": "Strategist",
+  "armas": []
+ },
+ {
+  "id": "holist",
+  "nome": "Holist",
+  "armas": []
+ },
+ {
+  "id": "chikung",
+  "nome": "Chi Kung Artist",
+  "armas": []
+ },
+ {
+  "id": "vagabond",
+  "nome": "Vagabond",
+  "armas": []
+ }
+]

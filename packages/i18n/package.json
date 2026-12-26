@@ -1,0 +1,3 @@
+{ "name": "@calc9d/i18n", "version": "4.0.0", "private": true, "type": "module",
+  "description": "Idiomas da interface (en padrão, pt, es, vi): locales/<lang>.json + I18n (t, fmt, fmtP, efNome…).",
+  "exports": { ".": "./src/i18n.js", "./locales/*": "./locales/*" } }

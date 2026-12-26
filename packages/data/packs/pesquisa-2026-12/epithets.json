@@ -1,0 +1,78 @@
+[
+ {
+  "id": "ep_xmas2026",
+  "nome": "[2026] Christmas Epithet",
+  "ef": {
+   "CritDmg": 100,
+   "WD": 300,
+   "PCKDmg": 15000,
+   "YYSB": 3000,
+   "Res": 3000
+  },
+  "fonte": "https://forums.playredfox.com/index.php?threads/christmas-new-year-celebration-2026.61064/"
+ },
+ {
+  "id": "ep_goat2027",
+  "nome": "[2027] Year of the Fire Goat",
+  "ef": {
+   "PCKDmg": 2027,
+   "PCKDef": 2027,
+   "Crit": 20.27,
+   "YYSB": 2027,
+   "Res": 2027
+  },
+  "fonte": "https://forums.playredfox.com/index.php?threads/christmas-new-year-celebration-2026.61064/"
+ },
+ {
+  "id": "ep_4",
+  "_mesclar": true,
+  "ef": {
+   "PhysRefl": 7,
+   "CKRefl": 7
+  },
+  "nota": "Guia de 2016: também Dodge +15% e CK Dodge +15% (não calculados).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "ep_6",
+  "_mesclar": true,
+  "ef": {
+   "PhysRefl": 3,
+   "CKRefl": 3
+  },
+  "nota": "Guia de 2016: também Dodge +5% e CK Dodge +5% (não calculados).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "ep_7",
+  "_mesclar": true,
+  "ef": {
+   "PhysRefl": 4,
+   "CKRefl": 4
+  },
+  "nota": "Guia de 2016: também Dodge +7% e CK Dodge +7% (não calculados).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "ep_rising",
+  "nome": "Rising Dragon",
+  "ef": {
+   "PhysRefl": 5,
+   "CKRefl": 5
+  },
+  "nota": "Guia de 2016: também Dodge +10% e CK Dodge +10% (não calculados).",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ },
+ {
+  "id": "ep_5",
+  "_mesclar": true,
+  "ef": {
+   "PCKDef": 400,
+   "Dodge": 200,
+   "CKDodge": 200,
+   "MoveSpd": 10
+  },
+  "nota": "Guia de 2016, variante Men-Easy (há 9 variantes). Confira no jogo.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/epithet-list.119/"
+ }
+]

@@ -1,0 +1,70 @@
+[
+ {
+  "id": "none",
+  "nome": "Nenhum",
+  "rank": 0,
+  "skills": []
+ },
+ {
+  "id": "violet",
+  "nome": "Violet Spirit Demon",
+  "rank": 6,
+  "propria": {
+   "nome": "Violet Spirit Demon (180)",
+   "ef": {
+    "YYSB": 15000,
+    "Res": 25000,
+    "ResPct": 10,
+    "Life": 32500,
+    "DmgVsHeretic": 15,
+    "DmgTakenDown": 10
+   }
+  }
+ },
+ {
+  "id": "redlegend",
+  "nome": "Three Legged Red Legend",
+  "rank": 5,
+  "propria": {
+   "nome": "Soft Warm Aura (180, 60 min)",
+   "ef": {
+    "YangDmg": 19000,
+    "Crit": 170,
+    "CritDmg": 140,
+    "PCKDmg": 11000,
+    "Res": 2900,
+    "CritDef": 95
+   }
+  }
+ },
+ {
+  "id": "ghostcap",
+  "nome": "Ghost Captain",
+  "rank": 4,
+  "propria": {
+   "nome": "Ghost Captain (90)",
+   "ef": {
+    "Life": 20000,
+    "Res": 1000,
+    "CritDef": 50,
+    "Crit": 100,
+    "CritDmg": 100,
+    "YYSB": 3000
+   }
+  }
+ },
+ {
+  "id": "bear",
+  "nome": "Black Bear",
+  "rank": 1,
+  "propria": {
+   "nome": "YYSB Skill (90)",
+   "ef": {
+    "YYSB": 200,
+    "Res": 100,
+    "Life": 1000
+   }
+  },
+  "semComuns": true
+ }
+]

@@ -1,0 +1,22 @@
+{
+  "id": "./",
+  "name": "7B SevenB | Dragons",
+  "short_name": "7B Dragons",
+  "description": "9Dragons Awaken attribute calculator — build planner with bags, refinements, ornaments, Chi & Elixirs. Works offline with the last data.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#000000",
+  "theme_color": "#FF5A1F",
+  "categories": ["games", "utilities"],
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Send items", "short_name": "Send", "url": "./?contrib=1", "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" }] }
+  ]
+}

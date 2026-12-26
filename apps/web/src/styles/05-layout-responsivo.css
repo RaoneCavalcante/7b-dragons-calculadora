@@ -1,0 +1,30 @@
+#nav{display:none}
+/* ≥1240: [janela] [rail] [palco]; rail e palco fixos na rolagem */
+@media (min-width:1240px){#rail{position:sticky;top:10px}#stage{position:sticky;top:10px;max-height:calc(100vh - 20px);overflow:auto;scrollbar-width:thin;border-radius:24px}}
+@media (min-width:1240px) and (max-width:1499px){#janela{width:664px}.jbody{grid-template-columns:minmax(0,1fr) 288px}}
+/* ≤1239: tudo empilhado; rail vira barra horizontal de cápsulas */
+@media (max-width:1239px){
+  .app{grid-template-columns:minmax(0,1fr)}
+  #janela{width:auto;max-width:740px;justify-self:center}
+  #rail{flex-direction:row;overflow-x:auto;scrollbar-width:none;position:sticky;top:0;z-index:4;background:linear-gradient(#000 80%,transparent);padding:8px 0}
+  .vtab{width:auto;flex:none;padding:0 18px;min-height:42px;font-size:13px;letter-spacing:.03em}
+  .vtab span{writing-mode:horizontal-tb;transform:none}
+}
+@media (max-width:760px){
+  .app{padding:0 10px 90px;gap:10px}.top{padding:10px 14px;gap:10px}.tt small{display:block;font-size:11px;line-height:1.2}#desfazer{display:none}
+  .tt{min-width:0}.tt b{font-size:14px;line-height:1.2;white-space:normal}.logo{width:38px;height:38px}#estado{font-size:12px;padding:8px 12px;white-space:nowrap;flex:none}#estado .ed2{display:none}
+  #lang{min-width:48px;padding:0 12px}#lang svg,#lang i{display:none}
+  #rail{margin:0 -10px;padding:6px 10px}
+  body[data-view=pers] #rail,body[data-view=pers] #stage,body[data-view=painel] #janela{display:none}
+  #janela{width:100%;max-width:none}
+  .jan{padding:10px;border-radius:24px}.jtit span{display:none}
+  .jbody{grid-template-columns:minmax(0,1fr);grid-template-areas:"eq" "lcol"}
+  .detm{display:block}.detm .card{margin:0}
+  .sr{font-size:14px;min-height:28px}
+  .stg{padding:0 10px 12px;border-radius:20px}
+  #nav{display:flex;position:fixed;left:12px;right:12px;bottom:12px;background:#1c1d21ee;backdrop-filter:blur(10px);border-radius:999px;padding:6px;z-index:5;gap:4px}
+  #nav button{flex:1;border:0;background:none;border-radius:999px;padding:10px;font-weight:700;color:var(--mu);min-height:46px;cursor:pointer}
+  #nav button.on{background:var(--ac);color:var(--on)}
+  .bagt{padding:0 70px 0 14px}.orl,.orr{flex-basis:40px}
+  .btabs{display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -10px 10px;padding:0 10px}.btabs button{flex:none}
+}

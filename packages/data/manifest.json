@@ -1,0 +1,150 @@
+{
+ "formato": "calc9d-dados",
+ "versao_formato": 1,
+ "versao_dados": "1.0.0",
+ "data": "2026-12-25",
+ "origem": "convertido de src/v3 (pacotes JS da v4) por packages/data/scripts/convert-legacy.mjs",
+ "pacotes": [
+  {
+   "id": "base",
+   "global": "PACOTE_BASE",
+   "versao": "2026.12.22",
+   "meta": "packs/base/pack.json",
+   "arquivos": [
+    "packs/base/classes.json",
+    "packs/base/sets.json",
+    "packs/base/items.json",
+    "packs/base/ornaments.json",
+    "packs/base/epithets.json",
+    "packs/base/pets.json",
+    "packs/base/pet-commons.json",
+    "packs/base/band.json",
+    "packs/base/refine.json"
+   ],
+   "contagem": {
+    "itens": 30,
+    "ornamentos": 4,
+    "epithets": 22,
+    "pets": 5,
+    "pet_comuns": 5,
+    "band": 25,
+    "classes": 5,
+    "sets": 14
+   }
+  },
+  {
+   "id": "pesquisa-2026-12",
+   "global": "PACOTE_PESQUISA",
+   "versao": "2026.12.23",
+   "meta": "packs/pesquisa-2026-12/pack.json",
+   "arquivos": [
+    "packs/pesquisa-2026-12/sets.json",
+    "packs/pesquisa-2026-12/items.json",
+    "packs/pesquisa-2026-12/epithets.json",
+    "packs/pesquisa-2026-12/pets.json"
+   ],
+   "contagem": {
+    "itens": 14,
+    "epithets": 7,
+    "pets": 9,
+    "sets": 1
+   }
+  },
+  {
+   "id": "miniaturas-jogo",
+   "global": "PACOTE_MINIATURAS",
+   "versao": "2026.12.23b",
+   "meta": "packs/miniaturas-jogo/pack.json",
+   "arquivos": [
+    "packs/miniaturas-jogo/items.json",
+    "packs/miniaturas-jogo/ornaments.json"
+   ],
+   "contagem": {
+    "itens": 37,
+    "ornamentos": 2
+   }
+  },
+  {
+   "id": "historico-2021-2026",
+   "global": "PACOTE_HIST_A",
+   "versao": "2026.12.23",
+   "meta": "packs/historico-2021-2026/pack.json",
+   "arquivos": [
+    "packs/historico-2021-2026/sets.json",
+    "packs/historico-2021-2026/items.json",
+    "packs/historico-2021-2026/ornaments.json",
+    "packs/historico-2021-2026/epithets.json"
+   ],
+   "contagem": {
+    "itens": 46,
+    "ornamentos": 0,
+    "epithets": 7,
+    "sets": 27
+   }
+  },
+  {
+   "id": "historico-2015-2020",
+   "global": "PACOTE_HIST_B",
+   "versao": "2026.12.23",
+   "meta": "packs/historico-2015-2020/pack.json",
+   "arquivos": [
+    "packs/historico-2015-2020/sets.json",
+    "packs/historico-2015-2020/items.json",
+    "packs/historico-2015-2020/ornaments.json",
+    "packs/historico-2015-2020/epithets.json"
+   ],
+   "contagem": {
+    "itens": 51,
+    "ornamentos": 0,
+    "epithets": 121,
+    "sets": 13
+   }
+  },
+  {
+   "id": "novos-dez2026",
+   "global": "PACOTE_NOVOS_DEZ2026",
+   "versao": "2026.12.23",
+   "meta": "packs/novos-dez2026/pack.json",
+   "arquivos": [
+    "packs/novos-dez2026/sets.json",
+    "packs/novos-dez2026/items.json"
+   ],
+   "contagem": {
+    "itens": 45,
+    "sets": 3
+   }
+  },
+  {
+   "id": "orn-extra-dez2026",
+   "global": "PACOTE_ORN_EXTRA",
+   "versao": "2026.12.25",
+   "meta": "packs/orn-extra-dez2026/pack.json",
+   "arquivos": [
+    "packs/orn-extra-dez2026/ornaments.json"
+   ],
+   "contagem": {
+    "ornamentos": 1
+   }
+  },
+  {
+   "id": "enku-2026-12",
+   "global": "PACOTE_ENKU",
+   "versao": "2026.12.25",
+   "meta": "packs/enku-2026-12/pack.json",
+   "arquivos": [
+    "packs/enku-2026-12/sets.json",
+    "packs/enku-2026-12/items.json",
+    "packs/enku-2026-12/ornaments.json",
+    "packs/enku-2026-12/epithets.json",
+    "packs/enku-2026-12/pets.json"
+   ],
+   "contagem": {
+    "itens": 102,
+    "ornamentos": 1,
+    "epithets": 2,
+    "pets": 7,
+    "sets": 25
+   }
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "cabecalho": "// Calculadora 9Dragons v4 — interface no formato da janela do personagem do jogo (usa Catalogo, Motor3, PACOTE_BASE)",
+ "partes": [
+  "01-estado.js",
+  "02-constantes.js",
+  "03-janela.js",
+  "04-paineis.js",
+  "05-painel-chi.js",
+  "06-painel-yy-equip.js",
+  "07-cartao-equipado.js",
+  "08-selado.js",
+  "09-cartao-item.js",
+  "10-bags.js",
+  "11-tooltip.js",
+  "12-modais.js",
+  "13-cadastro-print.js",
+  "14-envio-pacotes-menu.js",
+  "15-render.js",
+  "16-eventos-clique.js",
+  "17-arrastar.js",
+  "18-eventos-globais-init.js",
+  "19-contribuir.js",
+  "20-pwa.js"
+ ]
+}

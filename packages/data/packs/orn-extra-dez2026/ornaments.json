@@ -1,0 +1,13 @@
+[
+ {
+  "id": "orn_absve4_crit20",
+  "nome": "Wardrobe Ornament (Absorb VE 4/1000 · Crit Dmg 20%)",
+  "alvo": "roupa",
+  "ef_roupa": {
+   "AbsVE": 0.4,
+   "CritDmg": 20
+  },
+  "thumb": "thumbs/c717768bec668fd3.webp",
+  "nota": "Print do usuário: 4/1000 of Damage absorbed into Vital Energy; Damage increases by 20% on Critical Hit."
+ }
+]

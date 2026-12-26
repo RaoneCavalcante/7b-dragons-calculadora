@@ -1,0 +1,1908 @@
+[
+ {
+  "id": "ek_cherry_blossom_hopeful_bracelet",
+  "nome": "Cherry Blossom Hopeful Bracelet",
+  "tipo": "Relic",
+  "set": "ek_set_cherry_blossom_hopeful",
+  "ef": {
+   "Life": 30000,
+   "Attr": 450,
+   "Crit": 160,
+   "CritDef": 220,
+   "Vital": 30000
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 204, simulador a=3284. Linhas do site: Max Life: 30,000; All Attributes: 450; Critical Rate (%): 16%; Critical Defense: 220%; Vital Energy: 30,000.",
+  "fonte": "https://9dragons.enku-mido.com/items/cherry-blossom-hopeful-bracelet/",
+  "icone_url": "https://9dragons.enku-mido.com/item-upload/d80a94db123b4e3c7f59e5b21a621c8757930bef4e0bb31d1d112dbee1d2b6ae.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/item-upload/e11b50416f9d1a1d3f0bb4869e10089214b5bc0fe4914ccc9f6ce576a845cfd8.jpg",
+  "thumb": "thumbs/e0b97619703a7d68.webp"
+ },
+ {
+  "id": "ek_cherry_blossom_hopeful_necklace",
+  "nome": "Cherry Blossom Hopeful Necklace",
+  "tipo": "Relic",
+  "set": "ek_set_cherry_blossom_hopeful",
+  "ef": {
+   "PCKDmg": 22000,
+   "CritDmg": 240,
+   "MoveSpd": 80
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 204, simulador a=4134. Linhas do site: Critical Damage: 240%; Damage Increase: 22,000; CK Damage Increase: 22,000; Movement Speed increases: 80%; Maximum Martial Art Damage: 90%. Não lançado/observações: \"Maximum Martial Art Damage: 90%\": sem chave de dano máximo de arte marcial.",
+  "fonte": "https://9dragons.enku-mido.com/items/cherry-blossom-hopeful-necklace/",
+  "icone_url": "https://9dragons.enku-mido.com/item-upload/3475136e896ce870413ff06b67f0e0da25898c3ebe6a41032db80c84b378e9f5.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/item-upload/7f10e440bc819903e64c895c4a07a88b2684fe29cd71f3ef80d572a26eb8811f.jpg",
+  "thumb": "thumbs/dfa82cb7d31fc810.webp"
+ },
+ {
+  "id": "ek_cherry_blossom_hopeful_earring",
+  "nome": "Cherry Blossom Hopeful Earring",
+  "tipo": "Relic",
+  "set": "ek_set_cherry_blossom_hopeful",
+  "ef": {
+   "PCKDef": 22000,
+   "WD": 240,
+   "AbsHP": 3.4,
+   "AbsVE": 3.4,
+   "Crash": 55
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 204, simulador a=4135. Linhas do site: Weapon Damage (%): 240%; CK Defence: 22,000; Defence: 22,000; Damage absorbed into Life: 3.4%; Damage absorbed into Vital Energy: 3.4%; Crash Formation: 55%.",
+  "fonte": "https://9dragons.enku-mido.com/items/cherry-blossom-hopeful-earring/",
+  "icone_url": "https://9dragons.enku-mido.com/item-upload/3ff169beae9e21fe15aac6f954d39f7f049379d789590d09b9b4e41b5bb912b5.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/item-upload/9e8e596de95fb06ca07f81265e1047a0ff829b2943b8479447f1fff74b5256d4.jpg",
+  "thumb": "thumbs/6a25421af36a1819.webp"
+ },
+ {
+  "id": "ek_moonlight_ink_stone_seal",
+  "nome": "Moonlight Ink Stone Seal",
+  "tipo": "Relic",
+  "ef": {
+   "PCKDef": 12000,
+   "Exp": 22,
+   "Life": 30000,
+   "Res": 800,
+   "YinDmg": 18000,
+   "YYSB": 5000,
+   "Attr": 500,
+   "Crit": 100,
+   "CritDef": 100,
+   "Create": 20,
+   "CC": 12
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 210, simulador a=3285. Linhas do site: Experience: 22%; Max Life: 30,000; All Resistance: 800; Yin Damage: 18,000; YYSB Damage: 5,000; All Attributes: 500; Critical Rate (%): 10%; Critical Defense: 100%; CK Defence: 12,000; Defence: 12,000; Create Chance: 20%; Crowd Control Resistance: 12%.",
+  "fonte": "https://9dragons.enku-mido.com/items/moonlight-ink-stone-seal/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2024/01/moonlight_ink_stone_seal-profile.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2024/01/moonlight_ink_stone_seal-full.jpg",
+  "thumb": "thumbs/5440aaa78d36c7a7.webp"
+ },
+ {
+  "id": "ek_seo_hwarangs_hairpin",
+  "nome": "Seo Hwarang's Hairpin",
+  "tipo": "Relic",
+  "set": "ek_set_seo_hwarang",
+  "ef": {
+   "WD": 150,
+   "Attr": 880,
+   "Crit": 160,
+   "AbsHP": 8.8,
+   "CC": 30
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3287. Linhas do site: Weapon Damage (%): 150%; All Attributes: 880; Critical Rate (%): 16%; Damage absorbed into Life: 8.8%; Crowd Control Resistance: 30%.",
+  "fonte": "https://9dragons.enku-mido.com/items/seo-hwarangs-third-princess-hairpin/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/3287-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/3287-tooltip.webp",
+  "thumb": "thumbs/6b5e5a4a3b205989.webp"
+ },
+ {
+  "id": "ek_third_princess_hairpin",
+  "nome": "Third Princess' Hairpin",
+  "tipo": "Relic",
+  "set": "ek_set_seo_hwarang",
+  "ef": {
+   "DmgFlat": 50000,
+   "CKDmgFlat": 26000,
+   "CritDmg": 160,
+   "Res": 1500,
+   "CritDef": 350
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=4126. Linhas do site: Critical Damage: 160%; All Resistance: 1,500; Damage Increase: 50,000; CK Damage Increase: 26,000; Critical Defense: 350%. Não lançado/observações: Damage Increase 50000 / CK Damage Increase 26000 (diferentes) → DmgFlat/CKDmgFlat. DÚVIDA: o site dá Damage Increase 50,000 e CK Damage Increase 26,000 (valores diferentes, possível erro de digitação no site); lançado como DmgFlat/CKDmgFlat separados.",
+  "fonte": "https://9dragons.enku-mido.com/items/third-princess-hairpin/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/third-princess-hairpin-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/third-princess-hairpin-tooltip.webp",
+  "thumb": "thumbs/ef16778625bb74a0.webp"
+ },
+ {
+  "id": "ek_faded_black_rabbit_statue_dark",
+  "nome": "Faded Black Rabbit Statue (Dark)",
+  "tipo": "Relic",
+  "set": "ek_set_faded_black_rabbit_statue_dark",
+  "ef": {
+   "YangDmg": 13000,
+   "WD": 150,
+   "Cooldown": 38,
+   "AtkSpd": 100
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 190, simulador a=3288. Linhas do site: Yang Damage: 13,000; Weapon Damage (%): 150%; Reduce Skill Cooldown: 38%; Attack Speed increases: 100%; Maximum Martial Art Damage: 90%; Reduce Skill Recast: 38%. Não lançado/observações: \"Maximum Martial Art Damage: 90%\": sem chave de dano máximo de arte marcial | \"Reduce Skill Recast: 38%\": o site lista Recast separado; no jogo é a mesma linha 'Reduce Skill Cooldown/Recast' (já em Cooldown).",
+  "fonte": "https://9dragons.enku-mido.com/items/faded-black-rabbit-statue-dark/",
+  "icone_url": "https://9dragons.enku-mido.com/item-upload/edf6cedd1cce2d7eda363424ce21d0bdc31099f8ef147c2e6c0cf42600dc23d2.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/item-upload/45f306931d7540083f4641e3a95ccfec71276f011b41ecedb29671fb5326adaf.jpg",
+  "thumb": "thumbs/f352a915ddae2837.webp"
+ },
+ {
+  "id": "ek_dark_aura_rabbit_statue_dark",
+  "nome": "Dark Aura Rabbit Statue (Dark)",
+  "tipo": "Relic",
+  "set": "ek_set_dark_aura_rabbit_statue_dark",
+  "ef": {
+   "YangDmg": 15000,
+   "WD": 160,
+   "Cooldown": 40,
+   "AtkSpd": 100
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 204, simulador a=3289. Linhas do site: Yang Damage: 15,000; Weapon Damage (%): 160%; Reduce Skill Cooldown: 40%; Attack Speed increases: 100%; Maximum Martial Art Damage: 100%; Reduce Skill Recast: 40%. Não lançado/observações: \"Maximum Martial Art Damage: 100%\": sem chave de dano máximo de arte marcial | \"Reduce Skill Recast: 40%\": o site lista Recast separado; no jogo é a mesma linha 'Reduce Skill Cooldown/Recast' (já em Cooldown).",
+  "fonte": "https://9dragons.enku-mido.com/items/dark-aura-rabbit-statue-dark/",
+  "icone_url": "https://9dragons.enku-mido.com/item-upload/5b104f8980a6b7cef4691b3a45fe7b8089113f7deaf1c412f25428e37a84d9bf.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/item-upload/79cbd29f9bea6f7ecabaf9598317e5ad6142ee9ab471e5db9cfc64565d2ca2c2.jpg",
+  "thumb": "thumbs/189907553912a36c.webp"
+ },
+ {
+  "id": "ek_dark_aura_rabbit_statue_dark_high",
+  "nome": "Dark Aura Rabbit Statue (Dark, High)",
+  "tipo": "Relic",
+  "set": "ek_set_dark_aura_rabbit_dark_high",
+  "ef": {
+   "PCKDmg": 17000,
+   "Res": 5500,
+   "YinDmg": 18000,
+   "YYSB": 8000,
+   "WD": 170
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 204, simulador a=3290. Linhas do site: All Resistance: 5,500; Yin Damage: 18,000; YYSB Damage: 8,000; Damage Increase: 17,000; CK Damage Increase: 17,000; Weapon Damage (%): 170%. Os atributos listados pelo site incluem as linhas que ele repete na faixa de 1 peça do conjunto (ver nota do conjunto).",
+  "fonte": "https://9dragons.enku-mido.com/items/dark-aura-rabbit-statue-dark-high/",
+  "icone_url": "https://9dragons.enku-mido.com/item-upload/5b104f8980a6b7cef4691b3a45fe7b8089113f7deaf1c412f25428e37a84d9bf.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/item-upload/b74029c31013faeb7eb3120b13a8c9b812836c23900fce4b4edee01cf5a94e9a.jpg",
+  "thumb": "thumbs/189907553912a36c.webp"
+ },
+ {
+  "id": "ek_golden_moonlight_mirror",
+  "nome": "Golden Moonlight Mirror",
+  "tipo": "Relic",
+  "ef": {
+   "PCKDmg": 15000,
+   "Life": 30000,
+   "CritDmg": 150,
+   "Res": 3000,
+   "WD": 100,
+   "Crit": 100,
+   "CritDef": 100,
+   "Create": 20
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3294. Linhas do site: Max Life: 30,000; Critical Damage: 150%; All Resistance: 3,000; Damage Increase: 15,000; CK Damage Increase: 15,000; Weapon Damage (%): 100%; Critical Rate (%): 10%; Critical Defense: 100%; Create Chance: 20%.",
+  "fonte": "https://9dragons.enku-mido.com/items/golden-moonlight-mirror/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2024/12/golden_moonlight_mirror-profile.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2024/12/golden_moonlight_mirror-full.jpg",
+  "thumb": "thumbs/2cd3ec862ac14d37.webp"
+ },
+ {
+  "id": "ek_ice_crystal_lucky_silk_handkerchief",
+  "nome": "[Ice Crystal] Lucky Silk Handkerchief",
+  "tipo": "Relic",
+  "ef": {
+   "Exp": 150,
+   "Drop": 150,
+   "Create": 30,
+   "Refine": 150,
+   "KFExp": 150
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 157, simulador a=3310. Linhas do site: Experience: 150%; Item Drop Rate: 150%; Create Chance: 30%; Refine Success: 150%; Kung Fu Experience: 150%. Cannot be equipped together: [Ice Crystal] Ice Silk Scarf (True).",
+  "fonte": "https://9dragons.enku-mido.com/items/ice-crystal-lucky-silk-handkerchief/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2024/12/ice_crystal_lucky_silk_handkerchief-profile.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2024/12/ice_crystal_lucky_silk_handkerchief-full.jpg",
+  "thumb": "thumbs/72d5ac881ce9894a.webp"
+ },
+ {
+  "id": "ek_ice_crystal_ice_silk_scarf_true",
+  "nome": "[Ice Crystal] Ice Silk Scarf (True)",
+  "tipo": "Relic",
+  "ef": {
+   "Exp": 200,
+   "Drop": 200,
+   "Create": 50,
+   "Refine": 200,
+   "KFExp": 200
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 150, simulador a=3538. Linhas do site: Experience: 200%; Item Drop Rate: 200%; Create Chance: 50%; Refine Success: 200%; Kung Fu Experience: 200%.",
+  "fonte": "https://9dragons.enku-mido.com/items/ice-crystal-ice-silk-scarf-true/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2024/12/Ice-Crystal_Ice_Silk_Scarf_True-profile.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2024/12/Ice-Crystal_Ice_Silk_Scarf_True-full.jpg",
+  "thumb": "thumbs/e7b1809183002f0e.webp"
+ },
+ {
+  "id": "ek_blue_moonflower_ornament",
+  "nome": "Blue Moonflower Ornament",
+  "tipo": "Relic",
+  "ef": {
+   "PCKDmg": 17500,
+   "Exp": 20,
+   "Life": 30000,
+   "CritDmg": 250,
+   "Res": 1200,
+   "YinDmg": 8000,
+   "YYSB": 7000,
+   "Crit": 100,
+   "CritDef": 120,
+   "AtkSpd": 70,
+   "AbsHP": 4,
+   "AbsVE": 4,
+   "CC": 8,
+   "Vital": 30000
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 157, simulador a=3549. Linhas do site: Experience: 20%; Max Life: 30,000; Critical Damage: 250%; All Resistance: 1,200; Yin Damage: 8,000; YYSB Damage: 7,000; Damage Increase: 17,500; CK Damage Increase: 17,500; Critical Rate (%): 10%; Critical Defense: 120%; Attack Speed increases: 70%; Damage absorbed into Life: 4%; Damage absorbed into Vital Energy: 4%; Crowd Control Resistance: 8%; Vital Energy: 30,000.",
+  "fonte": "https://9dragons.enku-mido.com/items/blue-moonflower-ornament/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2022/12/blue_moobflower_ornament-profile.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2022/12/blue_moobflower_ornament-full.jpg",
+  "thumb": "thumbs/5c9d29d4ef60f944.webp"
+ },
+ {
+  "id": "ek_ice_crystal_ice_dragon_scale_bracelet",
+  "nome": "[Ice Crystal] Ice Dragon Scale Bracelet",
+  "tipo": "Relic",
+  "ef": {
+   "PCKDef": 30000,
+   "Life": 32500,
+   "Res": 8000,
+   "Crit": 300,
+   "CritDef": 450,
+   "CC": 40,
+   "AbsHP": 4,
+   "PvpDmgDown": 80
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 150, simulador a=3568. Linhas do site: Max Life: 32,500; All Resistance: 8,000; Critical Rate (%): 30%; Critical Defense: 450%; CK Defence: 30,000; Defence: 30,000; Crowd Control Resistance: 40%; Damage absorbed into Life: 4%; (PVP) dmg decrease: 80%.",
+  "fonte": "https://9dragons.enku-mido.com/items/ice-crystal-ice-dragon-scale-bracelet/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2024/12/ice_crystal_ice_dragon_scale_bracelet-profile.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2024/12/ice_crystal_ice_dragon_scale_bracelet-full.jpg",
+  "thumb": "thumbs/7182f558634717f8.webp"
+ },
+ {
+  "id": "ek_christmas_snowflake_extreme",
+  "nome": "[Christmas] Snowflake (Extreme)",
+  "tipo": "Relic",
+  "ef": {
+   "PCKDmg": 30000,
+   "Life": 30000,
+   "CritDmg": 250,
+   "WD": 250,
+   "Crit": 200,
+   "CritDef": 200,
+   "Drop": 75
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 150, simulador a=3571. Linhas do site: Max Life: 30,000; Critical Damage: 250%; Damage Increase: 30,000; CK Damage Increase: 30,000; Weapon Damage (%): 250%; Critical Rate (%): 20%; Critical Defense: 200%; Item Drop Rate: 75%. Cannot be equipped together: [Christmas] Red Snowflake.",
+  "fonte": "https://9dragons.enku-mido.com/items/christmas-snowflake-extreme/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2024/12/christmas_snowflake_extreme-profile.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2024/12/christmas_snowflake_extreme-full.jpg",
+  "thumb": "thumbs/382477a888fa3eaa.webp"
+ },
+ {
+  "id": "ek_christmas_red_snowflake",
+  "nome": "[Christmas] Red Snowflake",
+  "tipo": "Relic",
+  "ef": {
+   "PCKDmg": 25000,
+   "Life": 30000,
+   "CritDmg": 180,
+   "WD": 180,
+   "Crit": 120,
+   "Drop": 25
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 150, simulador a=3574. Linhas do site: Max Life: 30,000; Critical Damage: 180%; Damage Increase: 25,000; CK Damage Increase: 25,000; Weapon Damage (%): 180%; Critical Rate (%): 12%; Item Drop Rate: 25%.",
+  "fonte": "https://9dragons.enku-mido.com/items/christmas-red-snowflake/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2024/12/christmas_red_snowflake-profile.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2024/12/christmas_red_snowflake-full.jpg",
+  "thumb": "thumbs/7d16abc0db4414c6.webp"
+ },
+ {
+  "id": "ek_golden_christmas_wreath",
+  "nome": "Golden Christmas Wreath",
+  "tipo": "Relic",
+  "ef": {
+   "PCKDmg": 12000,
+   "Exp": 10,
+   "CritDmg": 270,
+   "Res": 4000,
+   "YinDmg": 7000,
+   "YYSB": 3000,
+   "WD": 200,
+   "Attr": 300,
+   "Crit": 100,
+   "AbsHP": 3,
+   "AbsVE": 3,
+   "Cooldown": 30
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3579. Linhas do site: Experience: 10%; Critical Damage: 270%; All Resistance: 4,000; Yin Damage: 7,000; YYSB Damage: 3,000; Damage Increase: 12,000; CK Damage Increase: 12,000; Weapon Damage (%): 200%; All Attributes: 300; Critical Rate (%): 10%; Damage absorbed into Life: 3%; Damage absorbed into Vital Energy: 3%; Reduce Skill Cooldown: 30%.",
+  "fonte": "https://9dragons.enku-mido.com/items/golden-christmas-wreath/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2024/12/golden_christmas_wreath-profile.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2024/12/golden_christmas_wreath-full.jpg",
+  "thumb": "thumbs/83624f3e419411f8.webp"
+ },
+ {
+  "id": "ek_full_moon_moonlight_bracelet",
+  "nome": "[Full Moon] Moonlight Bracelet",
+  "tipo": "Relic",
+  "set": "ek_set_fullmoon",
+  "ef": {
+   "PCKDmg": 10000,
+   "Life": 32500,
+   "CritDef": 100,
+   "CritDmg": 50,
+   "Cooldown": 50
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3584. Linhas do site: Max Life: 32,500; Critical Defense: 100%; Damage Increase: 10,000; CK Damage Increase: 10,000; Critical Damage: 50%; Reduce Skill Cooldown: 50%.",
+  "fonte": "https://9dragons.enku-mido.com/items/full-moon-moonlight-bracelet-headband-necklace/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/3584-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/3584-tooltip.webp",
+  "thumb": "thumbs/c7ab214eae9f4120.webp"
+ },
+ {
+  "id": "ek_full_moon_moonlight_headband",
+  "nome": "[Full Moon] Moonlight Headband",
+  "tipo": "Relic",
+  "set": "ek_set_fullmoon",
+  "ef": {
+   "Life": 32500,
+   "CritDmg": 100,
+   "AbsHP": 8,
+   "Crit": 100,
+   "Res": 3000
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=4128. Linhas do site: Max Life: 32,500; Critical Damage: 100%; Damage absorbed into Life: 8%; Critical Rate (%): 10%; All Resistance: 3,000.",
+  "fonte": "https://9dragons.enku-mido.com/items/full-moon-moonlight-headband/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/full-moon-moonlight-headband-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/full-moon-moonlight-headband-tooltip.webp",
+  "thumb": "thumbs/32f0c40bd8d855a0.webp"
+ },
+ {
+  "id": "ek_full_moon_moonlight_necklace",
+  "nome": "[Full Moon] Moonlight Necklace",
+  "tipo": "Relic",
+  "set": "ek_set_fullmoon",
+  "ef": {
+   "Life": 32500,
+   "WD": 150,
+   "Crit": 100,
+   "AtkSpd": 80,
+   "CC": 30
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=4129. Linhas do site: Max Life: 32,500; Weapon Damage (%): 150%; Critical Rate (%): 10%; Attack Speed increases: 80%; Crowd Control Resistance: 30%.",
+  "fonte": "https://9dragons.enku-mido.com/items/full-moon-moonlight-necklace/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/full-moon-moonlight-necklace-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/full-moon-moonlight-necklace-tooltip.webp",
+  "thumb": "thumbs/b9dd4263fe318392.webp"
+ },
+ {
+  "id": "ek_infinite_plate_high_low",
+  "nome": "Infinite Plate (High)",
+  "tipo": "Relic",
+  "set": "ek_set_infinite_plate",
+  "ef": {
+   "Life": 25000,
+   "WD": 100,
+   "Attr": 300,
+   "Crit": 100,
+   "PvpOffset": 50
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3589. Linhas do site: Max Life: 25,000; Weapon Damage (%): 100%; All Attributes: 300; Critical Rate (%): 10%; Offset Total Damage Reduce (PvP): 50%. Released 01.01.2015.",
+  "fonte": "https://9dragons.enku-mido.com/items/infinite-plate-high-low/",
+  "icone_url": "https://9dragons.enku-mido.com/item-upload/0ff223ab42a646ccbe99967bee7e1eeb45f17e13cec3b862aff485cd4eef361b.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/item-upload/14a5dd13b29a46039531f1c5ea5f59f403d596b3b9d468e27784f9aeabda1520.jpg",
+  "thumb": "thumbs/e7337a587fd46e9c.webp"
+ },
+ {
+  "id": "ek_infinite_plate_low",
+  "nome": "Infinite Plate (Low)",
+  "tipo": "Relic",
+  "set": "ek_set_infinite_plate",
+  "ef": {
+   "CritDmg": 100,
+   "Res": 1000,
+   "CritDef": 100,
+   "Vital": 25000,
+   "CC": 20
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=4141. Linhas do site: Critical Damage: 100%; All Resistance: 1,000; Critical Defense: 100%; Vital Energy: 25,000; Crowd Control Resistance: 20%.",
+  "fonte": "https://9dragons.enku-mido.com/items/infinite-plate-low/",
+  "icone_url": "https://9dragons.enku-mido.com/item-upload/04cab19f87a2be6cfe18a697989c463586372354ba16e7a9b9388b9da1dc6ebb.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/item-upload/407693a1061ad17a8512451aeec692f517b5d76beb71883a686d353614a4e159.jpg",
+  "thumb": "thumbs/aeb19917ff918274.webp"
+ },
+ {
+  "id": "ek_ice_crystal_black_dragon_scale_bracelet",
+  "nome": "[Ice Crystal] Black Dragon Scale Bracelet",
+  "tipo": "Relic",
+  "ef": {
+   "PCKDef": 30000,
+   "Life": 32500,
+   "Res": 5000,
+   "Crit": 250,
+   "CritDef": 300,
+   "CC": 20,
+   "AbsHP": 2,
+   "PvpDmgDown": 80
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 157, simulador a=3598. Linhas do site: Max Life: 32,500; All Resistance: 5,000; Critical Rate (%): 25%; Critical Defense: 300%; CK Defence: 30,000; Defence: 30,000; Crowd Control Resistance: 20%; Damage absorbed into Life: 2%; (PVP) dmg decrease: 80%. Cannot be equipped together: [Ice Crystal] Ice Dragon Scale Bracelet.",
+  "fonte": "https://9dragons.enku-mido.com/items/ice-crystal-black-dragon-scale-bracelet/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2023/12/ice_crystal_black_dragon_scale_bracelet-p.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2023/12/ice_crystal_black_dragon_scale_bracelet-full.jpg",
+  "thumb": "thumbs/02b21e57d2817297.webp"
+ },
+ {
+  "id": "ek_ice_crystal_black_dragon_orb",
+  "nome": "[Ice Crystal] Black Dragon Orb",
+  "tipo": "Relic",
+  "ef": {
+   "YinDmg": 20000,
+   "SoulDmg": 20000,
+   "Attr": 500
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 157, simulador a=3599. Linhas do site: Yin Damage: 20,000; Soul Damage: 20,000; All Attributes: 500. Página sem ícone nem tooltip.",
+  "fonte": "https://9dragons.enku-mido.com/items/ice-crystal-black-dragon-orb/"
+ },
+ {
+  "id": "ek_black_dragon_orb",
+  "nome": "Black Dragon Orb",
+  "tipo": "Relic",
+  "ef": {
+   "YinDmg": 10000,
+   "SoulDmg": 10000
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 157, simulador a=3600. Linhas do site: Yin Damage: 10,000; Soul Damage: 10,000. Página sem ícone nem tooltip.",
+  "fonte": "https://9dragons.enku-mido.com/items/black-dragon-orb/"
+ },
+ {
+  "id": "ek_true_jewel_of_life",
+  "nome": "[True] Jewel of Life",
+  "tipo": "Relic",
+  "ef": {
+   "PCKDmg": 15000,
+   "CritDmg": 150,
+   "Res": 1500,
+   "Crit": 150,
+   "Drop": 50
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3601. Linhas do site: Critical Damage: 150%; All Resistance: 1,500; Damage Increase: 15,000; CK Damage Increase: 15,000; Critical Rate (%): 15%; Item Drop Rate: 50%. Página sem ícone nem tooltip.",
+  "fonte": "https://9dragons.enku-mido.com/items/true-jewel-of-life/"
+ },
+ {
+  "id": "ek_blue_dragon_claw_ring",
+  "nome": "Blue Dragon Claw Ring",
+  "tipo": "Relic",
+  "set": "ek_set_blue_dragon_claw_ring_bone_necklace",
+  "ef": {
+   "PCKDmg": 20000,
+   "CritDmg": 120,
+   "Crit": 160,
+   "Cooldown": 50,
+   "AtkSpd": 80
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 204, simulador a=3602. Linhas do site: Critical Damage: 120%; Damage Increase: 20,000; CK Damage Increase: 20,000; Critical Rate (%): 16%; Reduce Skill Cooldown: 50%; Attack Speed increases: 80%.",
+  "fonte": "https://9dragons.enku-mido.com/items/blue-dragon-claw-ring/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/3602-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/3602-tooltip.webp",
+  "thumb": "thumbs/221e7f6cebca9722.webp"
+ },
+ {
+  "id": "ek_blue_dragon_bone_necklace",
+  "nome": "Blue Dragon Bone Necklace",
+  "tipo": "Relic",
+  "set": "ek_set_blue_dragon_claw_ring_bone_necklace",
+  "ef": {
+   "PCKDef": 13000,
+   "Res": 5000,
+   "WD": 130,
+   "CritDef": 150,
+   "PvpDmgDown": 75
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 204, simulador a=4111. Linhas do site: All Resistance: 5,000; Weapon Damage (%): 130%; CK Defence: 13,000; Defence: 13,000; Critical Defense: 150%; (PVP) dmg decrease: 75%.",
+  "fonte": "https://9dragons.enku-mido.com/items/blue-dragon-bone-necklace/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/4111-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/4111-tooltip.webp",
+  "thumb": "thumbs/d5c0e8743f21bdf7.webp"
+ },
+ {
+  "id": "ek_extreme_ring_plate_of_the_sun_guardian",
+  "nome": "[Extreme] Ring of the Sun Guardian",
+  "tipo": "Relic",
+  "set": "ek_set_sun_guardian",
+  "ef": {
+   "PCKDmg": 5000,
+   "Life": 32000,
+   "Crit": 100,
+   "CritDef": 180,
+   "WD": 150
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3608. Linhas do site: Max Life: 32,000; Critical Rate (%): 10%; Critical Defense: 180%; Weapon Damage (%): 150%; Damage Increase: 5,000; CK Damage Increase: 5,000.",
+  "fonte": "https://9dragons.enku-mido.com/items/extreme-ring-plate-of-the-sun-guardian/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/3608-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/3608-tooltip.webp",
+  "thumb": "thumbs/ffa80edb39e02f35.webp"
+ },
+ {
+  "id": "ek_extreme_plate_of_the_sun_guardian",
+  "nome": "[Extreme] Plate of the Sun Guardian",
+  "tipo": "Relic",
+  "set": "ek_set_sun_guardian",
+  "ef": {
+   "Life": 32000,
+   "CritDmg": 150,
+   "AbsHP": 8,
+   "Attr": 500,
+   "Res": 3000
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=4123. Linhas do site: Max Life: 32,000; Critical Damage: 150%; Damage absorbed into Life: 8%; All Attributes: 500; All Resistance: 3,000.",
+  "fonte": "https://9dragons.enku-mido.com/items/extreme-plate-of-the-sun-guardian/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/extreme-plate-of-the-sun-guardian-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/extreme-plate-of-the-sun-guardian-tooltip.webp",
+  "thumb": "thumbs/3c1adaaa6432ec81.webp"
+ },
+ {
+  "id": "ek_bead_plate_heavenly_fist",
+  "nome": "Bead Plate Heavenly Fist",
+  "tipo": "Relic",
+  "ef": {
+   "PCKDmg": 10000,
+   "PCKDef": 10000,
+   "Exp": 64,
+   "CritDmg": 50,
+   "WD": 40,
+   "Attr": 80,
+   "Crit": 40,
+   "AbsHP": 2
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3631. Linhas do site: Experience: 64%; Critical Damage: 50%; Damage Increase: 10,000; CK Damage Increase: 10,000; Weapon Damage (%): 40%; All Attributes: 80; Critical Rate (%): 4%; CK Defence: 10,000; Defence: 10,000; Damage absorbed into Life: 2%.",
+  "fonte": "https://9dragons.enku-mido.com/items/bead-plate-heavenly-fist/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2022/12/Bead-Plate-Heavenly-Fist.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2022/12/Bead-Plate-Heavenly-Fist-stats.jpg",
+  "thumb": "thumbs/628b4f5e5293a9b9.webp"
+ },
+ {
+  "id": "ek_unsealed_red_earrings_1",
+  "nome": "Unsealed Red Earrings 1",
+  "tipo": "Relic",
+  "set": "ek_set_unsealed_red_earrings",
+  "ef": {
+   "PCKDmg": 10000,
+   "AtkSpd": 60,
+   "Cooldown": 60,
+   "CritDmg": 25
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3632. Linhas do site: Attack Speed increases: 60%; Reduce Skill Cooldown: 60%; Damage Increase: 10,000; CK Damage Increase: 10,000; Critical Damage: 25%.",
+  "fonte": "https://9dragons.enku-mido.com/items/sealed-red-earrings-1-2/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/3632-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/3632-tooltip.webp",
+  "thumb": "thumbs/408692472da2262e.webp"
+ },
+ {
+  "id": "ek_unsealed_red_earrings_2",
+  "nome": "Unsealed Red Earrings 2",
+  "tipo": "Relic",
+  "set": "ek_set_unsealed_red_earrings",
+  "ef": {
+   "MoveSpd": 60,
+   "Crit": 40,
+   "Attr": 150,
+   "WD": 25
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=4121. Linhas do site: Movement Speed increases: 60%; Critical Rate (%): 4%; All Attributes: 150; Weapon Damage (%): 25%.",
+  "fonte": "https://9dragons.enku-mido.com/items/unsealed-red-earrings-2/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/unsealed-red-earrings-2-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/unsealed-red-earrings-2-tooltip.webp",
+  "thumb": "thumbs/8fae4a1adcbb36a9.webp"
+ },
+ {
+  "id": "ek_mighty_blue_dragon_badge",
+  "nome": "Mighty Blue Dragon Badge",
+  "tipo": "Relic",
+  "ef": {
+   "PCKDef": 10000,
+   "Exp": 21,
+   "Life": 31000,
+   "Res": 1000,
+   "Attr": 500,
+   "CritDef": 90,
+   "PvpDmgDown": 27,
+   "PhysRefl": 20,
+   "Vital": 27000,
+   "CC": 21
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 204, simulador a=3634. Linhas do site: Experience: 21%; Max Life: 31,000; All Resistance: 1,000; All Attributes: 500; Critical Defense: 90%; CK Defence: 10,000; Defence: 10,000; (PVP) dmg decrease: 27%; Physical Damage Reflect: 20%; Vital Energy: 27,000; Crowd Control Resistance: 21%.",
+  "fonte": "https://9dragons.enku-mido.com/items/mighty-blue-dragon-badge/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2023/12/Mighty-Blue-Dragon-Badge-p.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2023/12/Mighty-Blue-Dragon-Badge-stats.jpg",
+  "thumb": "thumbs/eb217c85ade50517.webp"
+ },
+ {
+  "id": "ek_blue_snake_ascension_crown",
+  "nome": "Blue Snake Ascension Crown",
+  "tipo": "Relic",
+  "ef": {
+   "PCKDmg": 25000,
+   "Life": 62500,
+   "CritDmg": 350,
+   "Res": 10000,
+   "YYSB": 10000,
+   "Attr": 700,
+   "Crit": 200,
+   "CritDef": 300,
+   "Drop": 200,
+   "CC": 40
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 151, simulador a=3644. Linhas do site: Max Life: 62,500; Critical Damage: 350%; All Resistance: 10,000; YYSB Damage: 10,000; Damage Increase: 25,000; CK Damage Increase: 25,000; All Attributes: 700; Critical Rate (%): 20%; Critical Defense: 300%; Item Drop Rate: 200%; Crowd Control Resistance: 40%.",
+  "fonte": "https://9dragons.enku-mido.com/items/blue-snake-ascension-crown/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2025/01/Blue-Snake-Ascension-Crown-profile.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2025/01/Blue-Snake-Ascension-Crown-full.jpg",
+  "thumb": "thumbs/c16c054fe5eca9b4.webp"
+ },
+ {
+  "id": "ek_extreme_heavenly_demon_ring",
+  "nome": "[Extreme] Heavenly Demon Ring",
+  "tipo": "Relic",
+  "set": "ek_set_heavenly_demon_ring",
+  "ef": {
+   "PCKDmg": 10000,
+   "Life": 32500,
+   "CritDef": 100,
+   "CritDmg": 150,
+   "Cooldown": 50
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3657. Linhas do site: Max Life: 32,500; Critical Defense: 100%; Damage Increase: 10,000; CK Damage Increase: 10,000; Critical Damage: 150%; Reduce Skill Cooldown: 50%.",
+  "fonte": "https://9dragons.enku-mido.com/items/extreme-heavenly-demon-ring-bracelet-earing/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/3657-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/3657-tooltip.webp",
+  "thumb": "thumbs/716bb87ea980983b.webp"
+ },
+ {
+  "id": "ek_extreme_heavenly_demon_earing",
+  "nome": "[Extreme] Heavenly Demon Earing",
+  "tipo": "Relic",
+  "set": "ek_set_heavenly_demon_ring",
+  "ef": {
+   "Life": 32500,
+   "Attr": 400,
+   "Crit": 100,
+   "AtkSpd": 100,
+   "CC": 30
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=4117. Linhas do site: Max Life: 32,500; All Attributes: 400; Critical Rate (%): 10%; Attack Speed increases: 100%; Crowd Control Resistance: 30%.",
+  "fonte": "https://9dragons.enku-mido.com/items/extreme-heavenly-demon-earing/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/extreme-heavenly-demon-earing-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/extreme-heavenly-demon-earing-tooltip.webp",
+  "thumb": "thumbs/2ea353c5009df01f.webp"
+ },
+ {
+  "id": "ek_extreme_heavenly_demon_bracelet",
+  "nome": "[Extreme] Heavenly Demon Bracelet",
+  "tipo": "Relic",
+  "set": "ek_set_heavenly_demon_ring",
+  "ef": {
+   "Life": 32500,
+   "CritDmg": 150,
+   "AbsHP": 10,
+   "Crit": 100,
+   "Res": 4000
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=4118. Linhas do site: Max Life: 32,500; Critical Damage: 150%; Damage absorbed into Life: 10%; Critical Rate (%): 10%; All Resistance: 4,000.",
+  "fonte": "https://9dragons.enku-mido.com/items/extreme-heavenly-demon-bracelet/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/extreme-heavenly-demon-bracelet-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/extreme-heavenly-demon-bracelet-tooltip.webp",
+  "thumb": "thumbs/888d2bd1e84a6570.webp"
+ },
+ {
+  "id": "ek_epic_seo_lu_hwas_jade_brooch",
+  "nome": "[Epic] Seo Lu Hwa's Jade Brooch",
+  "tipo": "Relic",
+  "set": "ek_set_epic_jade_brooch",
+  "ef": {
+   "PCKDmg": 27500,
+   "Crit": 198,
+   "CritDef": 200,
+   "AtkSpd": 176,
+   "Cooldown": 66
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 204, simulador a=3866. Linhas do site: Damage Increase: 27,500; CK Damage Increase: 27,500; Critical Rate (%): 19.8%; Critical Defense: 200%; Attack Speed increases: 176%; Reduce Skill Cooldown: 66%.",
+  "fonte": "https://9dragons.enku-mido.com/items/epic-seo-lu-hwas-jade-brooch/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2025/12/epic_seo_lu_hwas_jade_brooch-p.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2025/12/epic_seo_lu_hwas_jade_brooch.jpg",
+  "thumb": "thumbs/d7c8e26b642b72fb.webp"
+ },
+ {
+  "id": "ek_epic_seo_hwarangs_jade_brooch",
+  "nome": "[Epic] Seo Hwarang's Jade Brooch",
+  "tipo": "Relic",
+  "set": "ek_set_epic_jade_brooch",
+  "ef": {
+   "Life": 32000,
+   "Res": 820,
+   "Attr": 360,
+   "CritDef": 200,
+   "LifePct": 80
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 204, simulador a=3867. Linhas do site: Max Life: 32,000; All Resistance: 820; All Attributes: 360; Critical Defense: 200%; Max. Life (%): 80%.",
+  "fonte": "https://9dragons.enku-mido.com/items/epic-seo-hwarangs-jade-brooch/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2025/12/Epic-Seo-Hwarangs-Jade-Brooch-p.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2025/12/Epic-Seo-Hwarangs-Jade-Brooch.jpg",
+  "thumb": "thumbs/5594addb7f24ca38.webp"
+ },
+ {
+  "id": "ek_epic_hu_yinlings_jade_brooch",
+  "nome": "[Epic] Hu Yinling's Jade Brooch",
+  "tipo": "Relic",
+  "set": "ek_set_epic_jade_brooch",
+  "ef": {
+   "PCKDmg": 32000,
+   "CritDmg": 160,
+   "WD": 330,
+   "Crit": 135
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 204, simulador a=3868. Linhas do site: Critical Damage: 160%; Damage Increase: 32,000; CK Damage Increase: 32,000; Weapon Damage (%): 330%; Critical Rate (%): 13.5%.",
+  "fonte": "https://9dragons.enku-mido.com/items/epic-hu-yinlings-jade-brooch/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2025/12/Epic-Hu-Yinlings-Jade-Brooch-p.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2025/12/Epic-Hu-Yinlings-Jade-Brooch.jpg",
+  "thumb": "thumbs/a3995b3456976798.webp"
+ },
+ {
+  "id": "ek_epic_three_princesss_jade_brooch",
+  "nome": "[Epic] Three Princess's Jade Brooch",
+  "tipo": "Relic",
+  "set": "ek_set_epic_jade_brooch",
+  "ef": {
+   "CKDef": 32000,
+   "Life": 30000,
+   "CritDmg": 200,
+   "Attr": 240,
+   "AbsHP": 14
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 204, simulador a=3869. Linhas do site: Max Life: 30,000; Critical Damage: 200%; All Attributes: 240; CK Defence: 32,000; Damage absorbed into Life: 14%. Não lançado/observações: Defence None / CK Defence 32000 → Def/CKDef. O site lista só 'CK Defence 32,000' (sem Defence físico) → lançado como CKDef.",
+  "fonte": "https://9dragons.enku-mido.com/items/epic-three-princesss-jade-brooch/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2025/12/Epic-Seo-Three-Princesss-Jade-Brooch-p.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2025/12/Epic-Seo-Three-Princesss-Jade-Brooch.jpg",
+  "thumb": "thumbs/b218ba78bba02039.webp"
+ },
+ {
+  "id": "ek_dark_dragon_black_plate",
+  "nome": "Dark Dragon Black Plate",
+  "tipo": "Relic",
+  "set": "dark_dragon",
+  "ef": {
+   "PCKDmg": 25000,
+   "CritDmg": 300,
+   "WD": 150,
+   "Crit": 150,
+   "AbsHP": 4
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3699. Linhas do site: Critical Damage: 300%; Damage Increase: 25,000; CK Damage Increase: 25,000; Weapon Damage (%): 150%; Critical Rate (%): 15%; Damage absorbed into Life: 4%.",
+  "fonte": "https://9dragons.enku-mido.com/items/dark-dragon-black-plate/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/3699-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/3699-tooltip.webp",
+  "thumb": "thumbs/fbd371b16867b06d.webp"
+ },
+ {
+  "id": "ek_vajra_of_ascension",
+  "nome": "Vajra of Ascension",
+  "tipo": "Relic",
+  "ef": {
+   "PCKDmg": 55000,
+   "Life": 30000,
+   "CritDmg": 500,
+   "Res": 10000,
+   "YYSB": 10000,
+   "WD": 700,
+   "Attr": 500,
+   "CritDef": 300
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3706. Linhas do site: Max Life: 30,000; Critical Damage: 500%; All Resistance: 10,000; YYSB Damage: 10,000; Damage Increase: 55,000; CK Damage Increase: 55,000; Weapon Damage (%): 700%; All Attributes: 500; Critical Defense: 300%.",
+  "fonte": "https://9dragons.enku-mido.com/items/vajra-of-ascension/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2025/06/vajra_of_ascension.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2025/06/vajra_of_ascension-full.jpg",
+  "thumb": "thumbs/d13dcfd002d91e75.webp"
+ },
+ {
+  "id": "ek_extreme_ring_of_blazing_flame",
+  "nome": "[Extreme] Ring of Blazing Flame",
+  "tipo": "Relic",
+  "ef": {
+   "Life": 32000,
+   "CritDmg": 600,
+   "YangDmg": 25000,
+   "BodyDmg": 25000,
+   "WD": 150,
+   "Attr": 1000,
+   "CC": 10,
+   "Res": 5500
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3732. Linhas do site: Max Life: 32,000; Critical Damage: 600%; Yang Damage: 25,000; Body Damage: 25,000; Weapon Damage (%): 150%; All Attributes: 1,000; Crowd Control Resistance: 10%; All Resistance: 5,500.",
+  "fonte": "https://9dragons.enku-mido.com/items/extreme-ring-of-blazing-flame/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2025/08/extreme_ring_of_blazing_flame-p.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2025/08/extreme_ring_of_blazing_flame-stats.jpg",
+  "thumb": "thumbs/36660ea005eb44fa.webp"
+ },
+ {
+  "id": "ek_extreme_dragon_tiger_divine_token",
+  "nome": "[Extreme] Dragon Tiger Divine Token",
+  "tipo": "Relic",
+  "set": "ek_set_extreme_dragon_tiger",
+  "ef": {
+   "PCKDmg": 15000,
+   "Life": 32500,
+   "CritDmg": 200,
+   "Crit": 100,
+   "CC": 25
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3735. Linhas do site: Max Life: 32,500; Critical Damage: 200%; Critical Rate (%): 10%; Damage Increase: 15,000; CK Damage Increase: 15,000; Crowd Control Resistance: 25%.",
+  "fonte": "https://9dragons.enku-mido.com/items/extreme-dragon-tiger-divine-token-ring-of-the-dragon-tiger/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/3735-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/3735-tooltip.webp",
+  "thumb": "thumbs/bd06a5c318bf738b.webp"
+ },
+ {
+  "id": "ek_extreme_ring_of_the_dragon_tiger",
+  "nome": "[Extreme] Ring of the Dragon Tiger",
+  "tipo": "Relic",
+  "set": "ek_set_extreme_dragon_tiger",
+  "ef": {
+   "Life": 32500,
+   "Crit": 100,
+   "CritDef": 200,
+   "WD": 120,
+   "CC": 25
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=4119. Linhas do site: Max Life: 32,500; Critical Rate (%): 10%; Critical Defense: 200%; Weapon Damage (%): 120%; Crowd Control Resistance: 25%.",
+  "fonte": "https://9dragons.enku-mido.com/items/extreme-ring-of-the-dragon-tiger/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/extreme-ring-of-the-dragon-tiger-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/extreme-ring-of-the-dragon-tiger-tooltip.webp",
+  "thumb": "thumbs/6628e83d4b1b9c70.webp"
+ },
+ {
+  "id": "ek_dark_smoke_black_dragon_pauldrons",
+  "nome": "Dark Smoke Black Dragon Pauldrons",
+  "tipo": "Relic",
+  "set": "ek_set_dark_smoke",
+  "ef": {
+   "PCKDmg": 10000,
+   "Life": 32500,
+   "CritDef": 200,
+   "CritDmg": 150,
+   "Attr": 300
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3738. Linhas do site: Max Life: 32,500; Critical Defense: 200%; Damage Increase: 10,000; CK Damage Increase: 10,000; Critical Damage: 150%; All Attributes: 300.",
+  "fonte": "https://9dragons.enku-mido.com/items/dark-smoke-black-dragon-pauldrons-blood-crystal-necklace-soul-flask/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/3738-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/3738-tooltip.webp",
+  "thumb": "thumbs/f63ac6280a200450.webp"
+ },
+ {
+  "id": "ek_dark_smoke_blood_crystal_necklace",
+  "nome": "Dark Smoke Blood Crystal Necklace",
+  "tipo": "Relic",
+  "set": "ek_set_dark_smoke",
+  "ef": {
+   "PCKDmg": 10000,
+   "Life": 32500,
+   "CritDmg": 150,
+   "Crit": 150,
+   "Res": 5000
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=4115. Linhas do site: Max Life: 32,500; Critical Damage: 150%; Damage Increase: 10,000; CK Damage Increase: 10,000; Critical Rate (%): 15%; All Resistance: 5,000.",
+  "fonte": "https://9dragons.enku-mido.com/items/dark-smoke-blood-crystal-necklace/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/dark-smoke-blood-crystal-necklace-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/dark-smoke-blood-crystal-necklace-tooltip.webp",
+  "thumb": "thumbs/6b465033bae65ecd.webp"
+ },
+ {
+  "id": "ek_dark_smoke_soul_flask",
+  "nome": "Dark Smoke Soul Flask",
+  "tipo": "Relic",
+  "set": "ek_set_dark_smoke",
+  "ef": {
+   "PCKDef": 20000,
+   "Life": 32500,
+   "WD": 200,
+   "Crit": 150,
+   "CC": 30
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=4116. Linhas do site: Max Life: 32,500; Weapon Damage (%): 200%; Critical Rate (%): 15%; Defence: 20,000; CK Defence: 20,000; Crowd Control Resistance: 30%.",
+  "fonte": "https://9dragons.enku-mido.com/items/dark-smoke-soul-flask/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/dark-smoke-soul-flask-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/dark-smoke-soul-flask-tooltip.webp",
+  "thumb": "thumbs/bb2243375d1cff61.webp"
+ },
+ {
+  "id": "ek_golden_dragon_tiger_gate_badge",
+  "nome": "Golden Dragon Tiger Gate Badge",
+  "tipo": "Relic",
+  "ef": {
+   "Life": 30000,
+   "CritDmg": 400,
+   "WD": 250,
+   "Attr": 300,
+   "Crit": 300,
+   "CritDef": 350,
+   "AbsHP": 4
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3741. Linhas do site: Max Life: 30,000; Critical Damage: 400%; Weapon Damage (%): 250%; All Attributes: 300; Critical Rate (%): 30%; Critical Defense: 350%; Damage absorbed into Life: 4%.",
+  "fonte": "https://9dragons.enku-mido.com/items/golden-dragon-tiger-gate-badge/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2025/08/Golden_Dragon_Tiger_Gate_Badge-p.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2025/08/Golden_Dragon_Tiger_Gate_Badge-stats.jpg",
+  "thumb": "thumbs/5c351bd1b3cf60aa.webp"
+ },
+ {
+  "id": "ek_true_eulsas_ring",
+  "nome": "[True] Eulsa's Ring",
+  "tipo": "Relic",
+  "set": "ek_set_eulsa",
+  "ef": {
+   "Life": 30000,
+   "CritDmg": 200,
+   "Res": 10000,
+   "Crit": 200,
+   "CC": 20
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3744. Linhas do site: Max Life: 30,000; Critical Damage: 200%; All Resistance: 10,000; Critical Rate (%): 20%; Crowd Control Resistance: 20%.",
+  "fonte": "https://9dragons.enku-mido.com/items/true-eulsas-ring/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/3744-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/3744-tooltip.webp",
+  "thumb": "thumbs/fa83433c99910719.webp"
+ },
+ {
+  "id": "ek_true_eulsas_necklace",
+  "nome": "[True] Eulsa's Necklace",
+  "tipo": "Relic",
+  "set": "ek_set_eulsa",
+  "ef": {
+   "PCKDmg": 30000,
+   "WD": 200,
+   "Attr": 300,
+   "CritDef": 200,
+   "AbsHP": 8
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=4104. Linhas do site: Damage Increase: 30,000; CK Damage Increase: 30,000; Weapon Damage (%): 200%; All Attributes: 300; Critical Defense: 200%; Damage absorbed into Life: 8%.",
+  "fonte": "https://9dragons.enku-mido.com/items/true-eulsas-necklace/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/4104-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/4104-tooltip.webp",
+  "thumb": "thumbs/48330f011ea9d342.webp"
+ },
+ {
+  "id": "ek_absolute_truth",
+  "nome": "Absolute Truth",
+  "tipo": "Relic",
+  "ef": {
+   "PCKDmg": 25000,
+   "Life": 25000,
+   "CritDmg": 250,
+   "Crit": 250,
+   "CritDef": 250,
+   "Vital": 25000
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3747. Linhas do site: Max Life: 25,000; Critical Damage: 250%; Damage Increase: 25,000; CK Damage Increase: 25,000; Critical Rate (%): 25%; Critical Defense: 250%; Vital Energy: 25,000.",
+  "fonte": "https://9dragons.enku-mido.com/items/absolute-truth/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2025/08/Absolute_Truth-p.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2025/08/Absolute_Truth-stats.jpg",
+  "thumb": "thumbs/1a5a47b54a998497.webp"
+ },
+ {
+  "id": "ek_perfect_chintamani",
+  "nome": "Perfect Chintamani",
+  "tipo": "Relic",
+  "ef": {
+   "Life": 20000,
+   "CritDmg": 220,
+   "WD": 200,
+   "Crit": 250,
+   "CC": 20
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3750. Linhas do site: Max Life: 20,000; Critical Damage: 220%; Weapon Damage (%): 200%; Critical Rate (%): 25%; Crowd Control Resistance: 20%.",
+  "fonte": "https://9dragons.enku-mido.com/items/perfect-chintamani/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2025/08/Perfect-Chintamani-p.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2025/08/Perfect-Chintamani-stats.jpg",
+  "thumb": "thumbs/dc9587ccae09ab51.webp"
+ },
+ {
+  "id": "ek_true_blue_moonlight",
+  "nome": "True Blue Moonlight",
+  "tipo": "Relic",
+  "ef": {
+   "PCKDmg": 25000,
+   "Res": 2000,
+   "WD": 180,
+   "Crit": 250,
+   "CritDef": 250
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3753. Linhas do site: All Resistance: 2,000; Damage Increase: 25,000; CK Damage Increase: 25,000; Weapon Damage (%): 180%; Critical Rate (%): 25%; Critical Defense: 250%.",
+  "fonte": "https://9dragons.enku-mido.com/items/true-blue-moonlight/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2025/08/True-Blue-Moonlight-p.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2025/08/True-Blue-Moonlight-stats.jpg",
+  "thumb": "thumbs/44e2e3b99134857d.webp"
+ },
+ {
+  "id": "ek_azure_spirit_talisman",
+  "nome": "Azure Spirit Talisman",
+  "tipo": "Relic",
+  "ef": {
+   "PCKDmg": 28000,
+   "Life": 30000,
+   "Res": 7000,
+   "WD": 220,
+   "Crit": 300,
+   "CritDef": 400,
+   "AbsHP": 2,
+   "CC": 20
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3763. Linhas do site: Max Life: 30,000; All Resistance: 7,000; Damage Increase: 28,000; CK Damage Increase: 28,000; Weapon Damage (%): 220%; Critical Rate (%): 30%; Critical Defense: 400%; Damage absorbed into Life: 2%; Crowd Control Resistance: 20%.",
+  "fonte": "https://9dragons.enku-mido.com/items/azure-spirit-talisman/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2025/12/azure_spirit_talisman-p.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2025/12/azure_spirit_talisman.jpg",
+  "thumb": "thumbs/3da91cc9f5987d75.webp"
+ },
+ {
+  "id": "ek_bloodflame_talisman",
+  "nome": "Bloodflame Talisman",
+  "tipo": "Relic",
+  "ef": {
+   "Life": 30000,
+   "WD": 1000,
+   "PvpOffset": 50
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3766. Linhas do site: Max Life: 30,000; Weapon Damage (%): 1,000%; Offset Total Damage Reduce (PvP): 50%.",
+  "fonte": "https://9dragons.enku-mido.com/items/bloodflame-talisman/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2025/12/bloodflame_talisman-p.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2025/12/bloodflame_talisman.jpg",
+  "thumb": "thumbs/0965d4fb850f279d.webp"
+ },
+ {
+  "id": "ek_bright_spirit_orb",
+  "nome": "Bright Spirit Orb",
+  "tipo": "Relic",
+  "ef": {
+   "Exp": 100,
+   "Drop": 100,
+   "Create": 10,
+   "Refine": 100,
+   "KFExp": 100
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3769. Linhas do site: Experience: 100%; Item Drop Rate: 100%; Create Chance: 10%; Refine Success: 100%; Kung Fu Experience: 100%.",
+  "fonte": "https://9dragons.enku-mido.com/items/bright-spirit-orb/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2025/12/bright_spirit_orb-p.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2025/12/bright_spirit_orb.jpg",
+  "thumb": "thumbs/9d5b82a23c26ac51.webp"
+ },
+ {
+  "id": "ek_extreme_black_dragon_ring",
+  "nome": "[Extreme] Black Dragon Ring",
+  "tipo": "Relic",
+  "ef": {
+   "PCKDmg": 15000,
+   "Life": 60000,
+   "CritDmg": 220,
+   "Res": 50000,
+   "WD": 70,
+   "Crit": 220,
+   "CritDef": 350,
+   "CC": 25
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3772. Linhas do site: Max Life: 60,000; Critical Damage: 220%; All Resistance: 50,000; Damage Increase: 15,000; CK Damage Increase: 15,000; Weapon Damage (%): 70%; Critical Rate (%): 22%; Critical Defense: 350%; Crowd Control Resistance: 25%.",
+  "fonte": "https://9dragons.enku-mido.com/items/extreme-black-dragon-ring/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2025/12/extreme-black-dragon-ring-p.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2025/12/extreme-black-dragon-ring.jpg",
+  "thumb": "thumbs/030467773a528b52.webp"
+ },
+ {
+  "id": "ek_iron_blood_hainan_black_dragon_hairpin",
+  "nome": "Iron Blood Hainan Black Dragon Hairpin",
+  "tipo": "Relic",
+  "set": "ek_set_iron_blood_hainan_black_dragon",
+  "ef": {
+   "PCKDmg": 20000,
+   "CritDmg": 120,
+   "Crit": 160,
+   "AtkSpd": 80,
+   "Cooldown": 50
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3791. Linhas do site: Critical Damage: 120%; Damage Increase: 20,000; CK Damage Increase: 20,000; Critical Rate (%): 16%; Attack Speed increases: 80%; Reduce Skill Cooldown: 50%.",
+  "fonte": "https://9dragons.enku-mido.com/items/iron-blood-hainan-black-dragon-hairpin/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2025/12/Iron_Blood_Hainan_Black_Dragon_Hairpin-p.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2025/12/Iron_Blood_Hainan_Black_Dragon_Hairpin.jpg",
+  "thumb": "thumbs/6419e0010123b585.webp"
+ },
+ {
+  "id": "ek_iron_blood_hainan_sorcerer_mask",
+  "nome": "Iron Blood Hainan Sorcerer Mask",
+  "tipo": "Relic",
+  "set": "ek_set_iron_blood_hainan_black_dragon",
+  "ef": {
+   "PCKDef": 13000,
+   "Res": 5000,
+   "WD": 130,
+   "CritDef": 150,
+   "PvpDmgDown": 75
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3855. Linhas do site: All Resistance: 5,000; Weapon Damage (%): 130%; Critical Defense: 150%; CK Defence: 13,000; Defence: 13,000; (PVP) dmg decrease: 75%.",
+  "fonte": "https://9dragons.enku-mido.com/items/iron-blood-hainan-sorcerer-mask/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2021/12/Iron_Blood_Hainan_Sorcerer_Mask-p.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2021/12/Iron_Blood_Hainan_Sorcerer_Mask.jpg",
+  "thumb": "thumbs/a29053212a01a3f2.webp"
+ },
+ {
+  "id": "ek_heavenly_unity",
+  "nome": "Heavenly Unity",
+  "tipo": "Relic",
+  "ef": {
+   "Exp": 100,
+   "Life": 30000,
+   "CritDmg": 180,
+   "Res": 2000,
+   "Attr": 500,
+   "Crit": 180,
+   "Create": 50,
+   "AbsHP": 8,
+   "AtkSpd": 120,
+   "Cooldown": 80
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3796. Linhas do site: Experience: 100%; Max Life: 30,000; Critical Damage: 180%; All Resistance: 2,000; All Attributes: 500; Critical Rate (%): 18%; Create Chance: 50%; Damage absorbed into Life: 8%; Attack Speed increases: 120%; Reduce Skill Cooldown: 80%. Cannot be equipped together: Plate of Layers Abyss.",
+  "fonte": "https://9dragons.enku-mido.com/items/heavenly-unity/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2025/12/Heavenly_Unity-p.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2025/12/Heavenly_Unity.jpg",
+  "thumb": "thumbs/505e7baf9487d8fc.webp"
+ },
+ {
+  "id": "ek_plate_of_layers_abyss",
+  "nome": "Plate of Layers Abyss",
+  "tipo": "Relic",
+  "ef": {
+   "Exp": 25,
+   "Life": 18000,
+   "CritDmg": 60,
+   "Res": 400,
+   "Attr": 200,
+   "Crit": 60,
+   "Create": 20
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3809. Linhas do site: Experience: 25%; Max Life: 18,000; Critical Damage: 60%; All Resistance: 400; All Attributes: 200; Critical Rate (%): 6%; Create Chance: 20%. Cannot be equipped together: Golden Subjugation Hat Ornament (Precious); Heavenly Unity. Ícone do site é da versão '30 Days'.",
+  "fonte": "https://9dragons.enku-mido.com/items/plate-of-layers-abyss/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2023/01/Plate-of-Layers-Abyss-30-Days-p.jpg",
+  "thumb": "thumbs/eefbeeaced2a2055.webp"
+ },
+ {
+  "id": "ek_ultimate_soul_calming_bead",
+  "nome": "[Ultimate] Soul Calming Bead",
+  "tipo": "Relic",
+  "set": "ek_set_ultimate_soul_calming_bead_tablet",
+  "ef": {
+   "PCKDmg": 15000,
+   "Life": 30000,
+   "CritDmg": 300,
+   "YYSB": 5000,
+   "CC": 15
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=4061. Linhas do site: Max Life: 30,000; Critical Damage: 300%; YYSB Damage: 5,000; Damage Increase: 15,000; CK Damage Increase: 15,000; Crowd Control Resistance: 15%.",
+  "fonte": "https://9dragons.enku-mido.com/items/ultimate-soul-calming-bead/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/4061-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/4061-tooltip.webp",
+  "thumb": "thumbs/1f70c5501841b93c.webp"
+ },
+ {
+  "id": "ek_ultimate_soul_calming_tablet",
+  "nome": "[Ultimate] Soul Calming Tablet",
+  "tipo": "Relic",
+  "set": "ek_set_ultimate_soul_calming_bead_tablet",
+  "ef": {
+   "Res": 5000,
+   "WD": 250,
+   "Attr": 300,
+   "Crit": 250,
+   "CritDef": 250
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=4062. Linhas do site: All Resistance: 5,000; Weapon Damage (%): 250%; All Attributes: 300; Critical Rate (%): 25%; Critical Defense: 250%.",
+  "fonte": "https://9dragons.enku-mido.com/items/ultimate-soul-calming-tablet/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/4062-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/4062-tooltip.webp",
+  "thumb": "thumbs/284f46346c122540.webp"
+ },
+ {
+  "id": "ek_frozen_turtle_statue",
+  "nome": "Frozen Turtle Statue",
+  "tipo": "Relic",
+  "set": "frozen",
+  "ef": {
+   "PCKDmg": 25000,
+   "CritDmg": 250,
+   "MoveSpd": 85
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 181, simulador a=4124. Linhas do site: Damage Increase: 25,000; CK Damage Increase: 25,000; Critical Damage: 250%; Maximum Martial Art Damage: 100%; Movement Speed increases: 85%. Não lançado/observações: \"Maximum Martial Art Damage: 100%\": sem chave de dano máximo de arte marcial.",
+  "fonte": "https://9dragons.enku-mido.com/items/frozen-turtle-statue/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/frozen-turtle-statue-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/frozen-turtle-statue-tooltip.webp",
+  "thumb": "thumbs/8e0b07b4bf460641.webp"
+ },
+ {
+  "id": "ek_frozen_snake_statue",
+  "nome": "Frozen Snake Statue",
+  "tipo": "Relic",
+  "set": "frozen",
+  "ef": {
+   "PCKDef": 25000,
+   "Drop": 20,
+   "Res": 780,
+   "WD": 250,
+   "Crash": 60
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 181, simulador a=4125. Linhas do site: Item Drop Rate: 20%; All Resistance: 780; Defence: 25,000; CK Defence: 25,000; Weapon Damage (%): 250%; Crash Formation: 60%.",
+  "fonte": "https://9dragons.enku-mido.com/items/frozen-snake-statue/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/frozen-snake-statue-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/frozen-snake-statue-tooltip.webp",
+  "thumb": "thumbs/43242aa49c1df375.webp"
+ },
+ {
+  "id": "ek_pendant_of_the_flower_path",
+  "nome": "Pendant of the Flower Path",
+  "tipo": "Relic",
+  "set": "ek_set_flower_path",
+  "ef": {
+   "Life": 32500,
+   "CritDmg": 300,
+   "YYSB": 5000,
+   "Crit": 150,
+   "CritDef": 200
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=4138. Linhas do site: Max Life: 32,500; Critical Damage: 300%; YYSB Damage: 5,000; Critical Rate (%): 15%; Critical Defense: 200%. Released 01.10.2026.",
+  "fonte": "https://9dragons.enku-mido.com/items/pendant-of-the-flower-path/",
+  "icone_url": "https://9dragons.enku-mido.com/item-upload/543ada67777af5dabac0de62b8e3dabd5b018ea85c18c6b426e727bee17c6f46.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/item-upload/5872f3622e9e33ad8e1c662f69d7ee0209ccdb318243111919c18bcd73d9cfdc.jpg",
+  "thumb": "thumbs/b997912769f330fe.webp"
+ },
+ {
+  "id": "ek_hairpin_of_the_flower_path",
+  "nome": "Hairpin of the Flower Path",
+  "tipo": "Relic",
+  "set": "ek_set_flower_path",
+  "ef": {
+   "PCKDmg": 32500,
+   "Life": 32500,
+   "WD": 250,
+   "Crit": 200,
+   "AbsHP": 5
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=4139. Linhas do site: Max Life: 32,500; Damage Increase: 32,500; CK Damage Increase: 32,500; Weapon Damage (%): 250%; Critical Rate (%): 20%; Damage absorbed into Life: 5%. Released 01.10.2026.",
+  "fonte": "https://9dragons.enku-mido.com/items/hairpin-of-the-flower-path/",
+  "icone_url": "https://9dragons.enku-mido.com/item-upload/c08f5de4d83217a54bbe9e66aa3e984a47c15a7fc8a55bc34450e79d4ea41124.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/item-upload/873c0efb214f5472abe14496a2c938d32439692ad0683ce12822df2792efe5fa.jpg",
+  "thumb": "thumbs/c9923b9beabc656d.webp"
+ },
+ {
+  "id": "ek_shining_golden_bird_pendant",
+  "nome": "Shining Golden Bird Pendant",
+  "tipo": "Relic",
+  "ef": {
+   "Exp": 35,
+   "Life": 30000,
+   "CritDmg": 185,
+   "Res": 1800,
+   "YangDmg": 12000,
+   "YYSB": 16000,
+   "WD": 150,
+   "Attr": 880,
+   "Crit": 150,
+   "Create": 28,
+   "AbsHP": 5,
+   "AtkSpd": 110,
+   "Cooldown": 55
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=20. Linhas do site: Experience: 35%; Max Life: 30,000; Critical Damage: 185%; All Resistance: 1,800; Yang Damage: 12,000; YYSB Damage: 16,000; Weapon Damage (%): 150%; All Attributes: 880; Critical Rate (%): 15%; Create Chance: 28%; Damage absorbed into Life: 5%; Attack Speed increases: 110%; Reduce Skill Cooldown: 55%.",
+  "fonte": "https://9dragons.enku-mido.com/items/shining-golden-bird-pendant/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2024/02/shining_golden_bird_pendant-profile.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2024/02/shining_golden_bird_pendant-full.jpg",
+  "thumb": "thumbs/39ed91972e2b46f6.webp"
+ },
+ {
+  "id": "ek_cool_forest_vitality_eyeball_orb",
+  "nome": "Cool Forest Vitality Eyeball Orb",
+  "tipo": "Relic",
+  "ef": {
+   "PCKDmg": 17500,
+   "Exp": 24,
+   "CritDmg": 280,
+   "Res": 5600,
+   "BodyDmg": 19000,
+   "YYSB": 8500,
+   "WD": 180,
+   "Crit": 170,
+   "AbsHP": 4.5,
+   "AbsVE": 4.5,
+   "CC": 7,
+   "AtkSpd": 110,
+   "Cooldown": 42
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 204, simulador a=27. Linhas do site: Experience: 24%; Critical Damage: 280%; All Resistance: 5,600; Body Damage: 19,000; YYSB Damage: 8,500; Damage Increase: 17,500; CK Damage Increase: 17,500; Weapon Damage (%): 180%; Critical Rate (%): 17%; Damage absorbed into Life: 4.5%; Damage absorbed into Vital Energy: 4.5%; Crowd Control Resistance: 7%; Attack Speed increases: 110%; Reduce Skill Cooldown: 42%; Maximum Martial Art Damage: 110%. Não lançado/observações: \"Maximum Martial Art Damage: 110%\": sem chave de dano máximo de arte marcial.",
+  "fonte": "https://9dragons.enku-mido.com/items/cool-forest-vitality-eyeball-orb/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2024/02/cool_forest_vitality_eyeball_orb.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2024/02/cool_forest_vitality_eyeball_orb-full.jpg",
+  "thumb": "thumbs/061835295f3cec01.webp"
+ },
+ {
+  "id": "ek_red_decorative_bead",
+  "nome": "Red Decorative Bead",
+  "tipo": "Relic",
+  "ef": {
+   "PCKDmg": 18000,
+   "Exp": 25,
+   "CritDmg": 290,
+   "Res": 5700,
+   "SoulDmg": 19000,
+   "YYSB": 8800,
+   "WD": 190,
+   "Attr": 670,
+   "Crit": 175,
+   "AbsHP": 4.7,
+   "AbsVE": 4.7,
+   "CC": 10,
+   "Cooldown": 44
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 204, simulador a=3237. Linhas do site: Experience: 25%; Critical Damage: 290%; All Resistance: 5,700; Soul Damage: 19,000; YYSB Damage: 8,800; Damage Increase: 18,000; CK Damage Increase: 18,000; Weapon Damage (%): 190%; All Attributes: 670; Critical Rate (%): 17.5%; Damage absorbed into Life: 4.7%; Damage absorbed into Vital Energy: 4.7%; Crowd Control Resistance: 10%; Maximum Martial Art Damage: 120%; Reduce Skill Cooldown: 44%. Não lançado/observações: \"Maximum Martial Art Damage: 120%\": sem chave de dano máximo de arte marcial.",
+  "fonte": "https://9dragons.enku-mido.com/items/red-decorative-bead/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2024/12/red_decorative_bead-profile.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2024/12/red_decorative_bead-full.jpg",
+  "thumb": "thumbs/ada563634a1ce80a.webp"
+ },
+ {
+  "id": "ek_golden_subjugation_hat_ornament_precious",
+  "nome": "Golden Subjugation Hat Ornament (Precious)",
+  "tipo": "Relic",
+  "ef": {
+   "Exp": 30,
+   "Life": 26000,
+   "CritDmg": 120,
+   "Res": 1000,
+   "YYSB": 5000,
+   "Attr": 700,
+   "Crit": 120,
+   "Create": 22,
+   "AbsHP": 3.5,
+   "AtkSpd": 100,
+   "Cooldown": 52
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 204, simulador a=3239. Linhas do site: Experience: 30%; Max Life: 26,000; Critical Damage: 120%; All Resistance: 1,000; YYSB Damage: 5,000; All Attributes: 700; Critical Rate (%): 12%; Create Chance: 22%; Damage absorbed into Life: 3.5%; Attack Speed increases: 100%; Reduce Skill Cooldown: 52%.",
+  "fonte": "https://9dragons.enku-mido.com/items/golden-subjugation-hat-ornament-precious/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2024/12/golden_subjugation_hat_ornament_precious-profile.jpg",
+  "thumb": "thumbs/4b619770a60880ec.webp"
+ },
+ {
+  "id": "ek_earth_gods_magic_lantern",
+  "nome": "Earth God's Magic Lantern",
+  "tipo": "Relic",
+  "ef": {
+   "PCKDmg": 15000,
+   "Life": 30000,
+   "Res": 5000,
+   "YYSB": 7500,
+   "WD": 200,
+   "Crit": 200,
+   "CritDef": 200,
+   "CC": 15
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 150, simulador a=3240. Linhas do site: Max Life: 30,000; All Resistance: 5,000; YYSB Damage: 7,500; Damage Increase: 15,000; CK Damage Increase: 15,000; Weapon Damage (%): 200%; Critical Rate (%): 20%; Critical Defense: 200%; Crowd Control Resistance: 15%.",
+  "fonte": "https://9dragons.enku-mido.com/items/earth-gods-magic-lantern/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2024/12/earth_gods_magic_lantern-profile.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2024/12/earth_gods_magic_lantern-full.jpg",
+  "thumb": "thumbs/66fb101f85b16c9e.webp"
+ },
+ {
+  "id": "ek_golden_drop_of_abundance",
+  "nome": "Golden Drop of Abundance",
+  "tipo": "Belonging",
+  "set": "ek_set_abundance",
+  "ef": {
+   "PCKDef": 20000,
+   "Life": 32000,
+   "SoulDmg": 15000,
+   "CritDef": 225,
+   "Cooldown": 75
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Belonging Items\", nível requerido 150, simulador a=3311. Linhas do site: Max Life: 32,000; Soul Damage: 15,000; Critical Defense: 225%; CK Defence: 20,000; Defence: 20,000; Reduce Skill Cooldown: 75%.",
+  "fonte": "https://9dragons.enku-mido.com/items/golden-drop-of-abundance/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2024/12/golden_drop.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2024/12/golden_drop-full.jpg",
+  "thumb": "thumbs/328c7ef9ffc0b5aa.webp"
+ },
+ {
+  "id": "ek_golden_jade_of_abundance",
+  "nome": "Golden Jade of Abundance",
+  "tipo": "Belonging",
+  "set": "ek_set_abundance",
+  "ef": {
+   "Life": 32000,
+   "YinDmg": 15000,
+   "CritDef": 225,
+   "AbsHP": 6,
+   "AtkSpd": 75
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Belonging Items\", nível requerido 150, simulador a=4100. Linhas do site: Max Life: 32,000; Yin Damage: 15,000; Critical Defense: 225%; Damage absorbed into Life: 6%; Attack Speed increases: 75%.",
+  "fonte": "https://9dragons.enku-mido.com/items/golden-jade-of-abundance/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/4100-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/4100-tooltip.webp",
+  "thumb": "thumbs/872535c41eb4bf35.webp"
+ },
+ {
+  "id": "ek_heroic_mantle_of_crimson_flame",
+  "nome": "Heroic Mantle of Crimson Flame",
+  "tipo": "Belonging",
+  "ef": {
+   "Exp": 150,
+   "Life": 30000,
+   "WD": 100,
+   "Crit": 120,
+   "AtkSpd": 60
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Belonging Items\", nível requerido 240, simulador a=3590. Linhas do site: Experience: 150%; Max Life: 30,000; Weapon Damage (%): 100%; Critical Rate (%): 12%; Attack Speed increases: 60%.",
+  "fonte": "https://9dragons.enku-mido.com/items/heroic-mantle-of-crimson-flame/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2022/01/Heroic-Mantle-of-Crimson-Flame.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2022/01/Heroic-Mantle-of-Crimson-Flame-stats.jpg",
+  "thumb": "thumbs/9832c841ca4f7b19.webp"
+ },
+ {
+  "id": "ek_heroic_mantle_of_azure_waves",
+  "nome": "Heroic Mantle of Azure Waves",
+  "tipo": "Belonging",
+  "ef": {
+   "Exp": 150,
+   "Life": 30000,
+   "WD": 100,
+   "Crit": 120,
+   "AtkSpd": 60
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Belonging Items\", simulador a=3591. Linhas do site: Experience: 150%; Max Life: 30,000; Weapon Damage (%): 100%; Critical Rate (%): 12%; Attack Speed increases: 60%.",
+  "fonte": "https://9dragons.enku-mido.com/items/heroic-mantle-of-azure-waves/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2022/01/Heroic-Mantle-of-Azure-Waves.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2022/01/Heroic-Mantle-of-Azure-Waves-stats.jpg",
+  "thumb": "thumbs/c62a7a1388137ecb.webp"
+ },
+ {
+  "id": "ek_heroic_ring_of_crimson_flame",
+  "nome": "Heroic Ring of Crimson Flame",
+  "tipo": "Belonging",
+  "ef": {
+   "CritDmg": 120,
+   "CritDef": 120,
+   "Drop": 150
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Belonging Items\", nível requerido 240, simulador a=3592. Linhas do site: Critical Damage: 120%; Critical Defense: 120%; Item Drop Rate: 150%.",
+  "fonte": "https://9dragons.enku-mido.com/items/heroic-ring-of-crimson-flame/"
+ },
+ {
+  "id": "ek_heroic_ring_of_azure_waves",
+  "nome": "Heroic Ring of Azure Waves",
+  "tipo": "Belonging",
+  "ef": {
+   "CritDmg": 120,
+   "CritDef": 120,
+   "Drop": 150
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Belonging Items\", nível requerido 240, simulador a=3593. Linhas do site: Critical Damage: 120%; Critical Defense: 120%; Item Drop Rate: 150%.",
+  "fonte": "https://9dragons.enku-mido.com/items/heroic-ring-of-azure-waves/"
+ },
+ {
+  "id": "ek_extreme_mirisas_broken_hairpin",
+  "nome": "[Extreme] Mirisa's Broken Hairpin",
+  "tipo": "Belonging",
+  "set": "ek_set_extreme_mirisa",
+  "ef": {
+   "Life": 32000,
+   "Crit": 150,
+   "CritDef": 100,
+   "AbsHP": 5,
+   "AtkSpd": 80
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Belonging Items\", simulador a=3858. Linhas do site: Max Life: 32,000; Critical Rate (%): 15%; Critical Defense: 100%; Damage absorbed into Life: 5%; Attack Speed increases: 80%.",
+  "fonte": "https://9dragons.enku-mido.com/items/extreme-mirisas-broken-hairpin/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2024/12/extreme_mirisas_broken_hairpin-p.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2024/12/extreme_mirisas_broken_hairpin.jpg",
+  "thumb": "thumbs/f277e8f933ce18b9.webp"
+ },
+ {
+  "id": "ek_extreme_mirisas_bloodstained_hair_ornament",
+  "nome": "[Extreme] Mirisa's Bloodstained Hair Ornament",
+  "tipo": "Belonging",
+  "set": "ek_set_extreme_mirisa",
+  "ef": {
+   "Life": 32000,
+   "CritDmg": 150,
+   "CritDef": 100,
+   "AbsVE": 5,
+   "Cooldown": 65
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Belonging Items\", simulador a=3859. Linhas do site: Max Life: 32,000; Critical Damage: 150%; Critical Defense: 100%; Damage absorbed into Vital Energy: 5%; Reduce Skill Cooldown: 65%.",
+  "fonte": "https://9dragons.enku-mido.com/items/extreme-mirisas-bloodstained-hair-ornament/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2024/12/extreme_mirisas_bloodstained_hair_ornament-p.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2024/12/extreme_mirisas_bloodstained_hair_ornament.jpg",
+  "thumb": "thumbs/0d0a697c9d09c972.webp"
+ },
+ {
+  "id": "ek_black_dragon_travel_bag_1",
+  "nome": "Black Dragon Travel Bag 1",
+  "tipo": "Bag",
+  "par": "12",
+  "set": "ek_set_black_dragon_travel_bag",
+  "ef": {
+   "CritDmg": 15,
+   "Attr": 100,
+   "Crit": 30,
+   "CritDef": 20
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Bags\", simulador a=3630. Linhas do site: Critical Damage: 15%; All Attributes: 100; Critical Rate (%): 3%; Critical Defense: 20%.",
+  "fonte": "https://9dragons.enku-mido.com/items/black-dragon-travel-bag-1/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/3630-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/3630-tooltip.webp",
+  "thumb": "thumbs/cf1550a7dc556f8d.webp"
+ },
+ {
+  "id": "ek_black_dragon_travel_bag_2",
+  "nome": "Black Dragon Travel Bag 2",
+  "tipo": "Bag",
+  "par": "12",
+  "set": "ek_set_black_dragon_travel_bag",
+  "ef": {
+   "CritDmg": 15,
+   "Attr": 100,
+   "Crit": 30,
+   "CritDef": 20
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Bags\", simulador a=4110. Linhas do site: Critical Damage: 15%; All Attributes: 100; Critical Rate (%): 3%; Critical Defense: 20%.",
+  "fonte": "https://9dragons.enku-mido.com/items/black-dragon-travel-bag-2/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/4110-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/4110-tooltip.webp",
+  "thumb": "thumbs/cf1550a7dc556f8d.webp"
+ },
+ {
+  "id": "ek_bag_of_yellow_dragons_wrath_1",
+  "nome": "Bag of Yellow Dragon's Wrath 1",
+  "tipo": "Bag",
+  "par": "12",
+  "set": "ek_set_bag_of_yellow_dragons_wrath",
+  "ef": {
+   "Exp": 20,
+   "Life": 1500,
+   "CritDmg": 12,
+   "Crit": 15,
+   "CritDef": 10
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Bags\", simulador a=3676. Linhas do site: Experience: 20%; Max Life: 1,500; Critical Damage: 12%; Critical Rate (%): 1.5%; Critical Defense: 10%.",
+  "fonte": "https://9dragons.enku-mido.com/items/bag-of-yellow-dragons-wrath-1/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/3676-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/3676-tooltip.webp",
+  "thumb": "thumbs/2f238d57203570c5.webp"
+ },
+ {
+  "id": "ek_bag_of_yellow_dragons_wrath_2",
+  "nome": "Bag of Yellow Dragon's Wrath 2",
+  "tipo": "Bag",
+  "par": "12",
+  "set": "ek_set_bag_of_yellow_dragons_wrath",
+  "ef": {
+   "Exp": 20,
+   "Life": 1500,
+   "CritDmg": 12,
+   "Crit": 15,
+   "CritDef": 10
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Bags\", simulador a=3897. Linhas do site: Experience: 20%; Max Life: 1,500; Critical Damage: 12%; Critical Rate (%): 1.5%; Critical Defense: 10%.",
+  "fonte": "https://9dragons.enku-mido.com/items/bag-of-yellow-dragons-wrath-2/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/3897-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/3897-tooltip.webp",
+  "thumb": "thumbs/2f238d57203570c5.webp"
+ },
+ {
+  "id": "ek_shihui_travel_bag_1",
+  "nome": "Shihui Travel Bag 1",
+  "tipo": "Bag",
+  "par": "12",
+  "set": "ek_set_shihui_travel_bag",
+  "ef": {
+   "Life": 5000,
+   "CritDmg": 30,
+   "Crit": 35,
+   "CritDef": 25
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Bags\", simulador a=4026. Linhas do site: Max Life: 5,000; Critical Damage: 30%; Critical Rate (%): 3.5%; Critical Defense: 25%.",
+  "fonte": "https://9dragons.enku-mido.com/items/shihui-travel-bag-1/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2025/12/Shihui-Travel-Bag-1-2-p.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2025/12/Shihui-Travel-Bag-1.jpg",
+  "thumb": "thumbs/9d4df69fcff6c4ed.webp"
+ },
+ {
+  "id": "ek_shihui_travel_bag_2",
+  "nome": "Shihui Travel Bag 2",
+  "tipo": "Bag",
+  "par": "12",
+  "set": "ek_set_shihui_travel_bag",
+  "ef": {
+   "Life": 5000,
+   "CritDmg": 30,
+   "Crit": 35,
+   "CritDef": 25
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Bags\", simulador a=4029. Linhas do site: Max Life: 5,000; Critical Damage: 30%; Critical Rate (%): 3.5%; Critical Defense: 25%.",
+  "fonte": "https://9dragons.enku-mido.com/items/shihui-travel-bag-2/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2025/12/Shihui-Travel-Bag-1-2-p.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2025/12/Shihui-Travel-Bag-2.jpg",
+  "thumb": "thumbs/9d4df69fcff6c4ed.webp"
+ },
+ {
+  "id": "ek_orange_halloween_bag_3_4",
+  "nome": "Orange Halloween Bag 3",
+  "tipo": "Bag",
+  "par": "34",
+  "set": "ek_set_orange_halloween",
+  "ef": {
+   "Life": 4700,
+   "Vital": 4700,
+   "CritDef": 200,
+   "Drop": 12,
+   "YangDmg": 2000
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Bags\", nível requerido 204, simulador a=3655. Linhas do site: Max Life: 4,700; Vital Energy: 4,700; Critical Defense: 200%; Item Drop Rate: 12%; Yang Damage: 2,000.",
+  "fonte": "https://9dragons.enku-mido.com/items/orange-halloween-bag-3-4/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/3655-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/3655-tooltip.webp",
+  "thumb": "thumbs/9cd38042709b5655.webp"
+ },
+ {
+  "id": "ek_orange_halloween_bag_4",
+  "nome": "Orange Halloween Bag 4",
+  "tipo": "Bag",
+  "par": "34",
+  "set": "ek_set_orange_halloween",
+  "ef": {
+   "Life": 4700,
+   "Vital": 4700,
+   "CritDef": 200,
+   "Drop": 12,
+   "YangDmg": 2000
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Bags\", nível requerido 204, simulador a=4112. Linhas do site: Max Life: 4,700; Vital Energy: 4,700; Critical Defense: 200%; Item Drop Rate: 12%; Yang Damage: 2,000.",
+  "fonte": "https://9dragons.enku-mido.com/items/orange-halloween-bag-4/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/orange-halloween-bag-4-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/orange-halloween-bag-4-tooltip.webp",
+  "thumb": "thumbs/6964702028b9bf7f.webp"
+ },
+ {
+  "id": "ek_blooming_cloud_bag_3",
+  "nome": "Blooming Cloud Bag 3",
+  "tipo": "Bag",
+  "par": "34",
+  "set": "ek_set_blooming_cloud_bag",
+  "ef": {
+   "CritDmg": 100,
+   "Res": 2000,
+   "WD": 40,
+   "Crit": 20
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Bags\", simulador a=3799. Linhas do site: Critical Damage: 100%; All Resistance: 2,000; Weapon Damage (%): 40%; Critical Rate (%): 2%.",
+  "fonte": "https://9dragons.enku-mido.com/items/blooming-cloud-bag-3/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/3799-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/3799-tooltip.webp",
+  "thumb": "thumbs/fe93beec2281cb1d.webp"
+ },
+ {
+  "id": "ek_blooming_cloud_bag_4",
+  "nome": "Blooming Cloud Bag 4",
+  "tipo": "Bag",
+  "par": "34",
+  "set": "ek_set_blooming_cloud_bag",
+  "ef": {
+   "CritDmg": 100,
+   "Res": 2000,
+   "WD": 40,
+   "Crit": 20
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Bags\", simulador a=4055. Linhas do site: Critical Damage: 100%; All Resistance: 2,000; Weapon Damage (%): 40%; Critical Rate (%): 2%.",
+  "fonte": "https://9dragons.enku-mido.com/items/blooming-cloud-bag-4/",
+  "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/4055-icon.webp",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/4055-tooltip.webp",
+  "thumb": "thumbs/fe93beec2281cb1d.webp"
+ },
+ {
+  "id": "ek_royal_lapis_blue_dragon_outfit_m_f",
+  "nome": "[Royal Lapis] Blue Dragon Outfit M/F",
+  "tipo": "Deco",
+  "orn": "deco",
+  "ef": {
+   "PCKDmg": 15000,
+   "PCKDef": 30000,
+   "Life": 30000,
+   "CritDmg": 500,
+   "Res": 32500,
+   "WD": 150,
+   "Attr": 500,
+   "Crit": 200,
+   "CritDef": 120,
+   "CC": 10
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Costumes\", simulador a=3686. Linhas do site: Max Life: 30,000; Critical Damage: 500%; All Resistance: 32,500; Damage Increase: 15,000; CK Damage Increase: 15,000; Weapon Damage (%): 150%; All Attributes: 500; Critical Rate (%): 20%; Critical Defense: 120%; CK Defence: 30,000; Defence: 30,000; Crowd Control Resistance: 10%.",
+  "fonte": "https://9dragons.enku-mido.com/items/royal-lapis-blue-dragon-outfit-m-f/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2025/03/royal_lapis-blue-dragon-outfit.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2025/03/royal_lapis-blue-dragon-outfit-full.jpg",
+  "thumb": "thumbs/bc0b77256263ca66.webp"
+ },
+ {
+  "id": "ek_light_soul_of_dark_fate_m_f",
+  "nome": "Light Soul of Dark Fate - M/F",
+  "tipo": "Deco",
+  "orn": "deco",
+  "ef": {
+   "PCKDmg": 30000,
+   "Life": 30000,
+   "CritDmg": 600,
+   "Res": 30000,
+   "YYSB": 5000,
+   "WD": 250,
+   "Attr": 700,
+   "Crit": 250,
+   "CritDef": 300,
+   "CC": 10
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Costumes\", simulador a=3709. Linhas do site: Max Life: 30,000; Critical Damage: 600%; All Resistance: 30,000; YYSB Damage: 5,000; Damage Increase: 30,000; CK Damage Increase: 30,000; Weapon Damage (%): 250%; All Attributes: 700; Critical Rate (%): 25%; Critical Defense: 300%; Crowd Control Resistance: 10%.",
+  "fonte": "https://9dragons.enku-mido.com/items/light-soul-of-dark-fate-m-f/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2025/06/light_soul_of_dark_fate-deco-p.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2025/06/light_soul_of_dark_fate-deco.jpg",
+  "thumb": "thumbs/a1350b030989b74f.webp"
+ },
+ {
+  "id": "ek_year_of_the_pig_golden_pig_costume_m_f",
+  "nome": "Year of the Pig - Golden Pig Costume M/F",
+  "tipo": "Deco",
+  "orn": "deco",
+  "ef": {
+   "Attr": 30,
+   "Crit": 25,
+   "CritDmg": 20,
+   "Drop": 20,
+   "Exp": 30,
+   "MoveSpd": 100,
+   "AtkSpd": 15,
+   "Cooldown": 10
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Costumes\", simulador a=3713. Linhas do site: All Attributes: 30; Critical Rate (%): 2.5%; Critical Damage: 20%; Item Drop Rate: 20%; Experience: 30%; Movement Speed increases: 100%; Attack Speed increases: 15%; Reduce Skill Cooldown: 10%.",
+  "fonte": "https://9dragons.enku-mido.com/items/year-of-the-pig-golden-pig-costume-m-f/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2025/06/Year_of_the_pig_golden_pig_costume-p.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2025/06/Year_of_the_pig_golden_pig_costume.jpg",
+  "thumb": "thumbs/06dcbb64878c3906.webp"
+ },
+ {
+  "id": "ek_blue_flower_golden_embroidery_m_f",
+  "nome": "Blue Flower Golden Embroidery M/F",
+  "tipo": "Deco",
+  "orn": "deco",
+  "ef": {
+   "PCKDmg": 15000,
+   "Life": 20000,
+   "CritDmg": 450,
+   "Res": 15000,
+   "WD": 75,
+   "Attr": 300,
+   "Crit": 150,
+   "CritDef": 50,
+   "Drop": 50,
+   "Vital": 20000
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Costumes\", simulador a=3716. Linhas do site: Max Life: 20,000; Critical Damage: 450%; All Resistance: 15,000; Damage Increase: 15,000; CK Damage Increase: 15,000; Weapon Damage (%): 75%; All Attributes: 300; Critical Rate (%): 15%; Critical Defense: 50%; Item Drop Rate: 50%; Vital Energy: 20,000.",
+  "fonte": "https://9dragons.enku-mido.com/items/blue-flower-golden-embroidery-m-f/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2025/06/blue_flower_golden_embroidery-p.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2025/06/blue_flower_golden_embroidery.jpg",
+  "thumb": "thumbs/d729b43586189bff.webp"
+ },
+ {
+  "id": "ek_winged_splendor_black_voilet_white_mist",
+  "nome": "Winged Splendor Black/Voilet/White Mist",
+  "tipo": "Deco",
+  "orn": "deco",
+  "ef": {
+   "PCKDmg": 18000,
+   "Exp": 24,
+   "Life": 32000,
+   "CritDmg": 260,
+   "Res": 7777,
+   "SoulDmg": 17500,
+   "YYSB": 7777,
+   "WD": 190,
+   "Attr": 700,
+   "Crit": 177.77,
+   "CritDef": 210,
+   "Drop": 20,
+   "PvpOffset": 77.77,
+   "AbsHP": 4.5
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Costumes\", nível requerido 204, simulador a=3724. Linhas do site: Experience: 24%; Max Life: 32,000; Critical Damage: 260%; All Resistance: 7,777; Soul Damage: 17,500; YYSB Damage: 7,777; Damage Increase: 18,000; CK Damage Increase: 18,000; Weapon Damage (%): 190%; All Attributes: 700; Critical Rate (%): 17.777%; Critical Defense: 210%; Item Drop Rate: 20%; Offset Total Damage Reduce (PvP): 77.77%; Damage absorbed into Life: 4.5%.",
+  "fonte": "https://9dragons.enku-mido.com/items/winged-splendor-black-voilet-white-mist/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2025/06/winged_splendor-deco.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2025/06/winged_splendor-deco-full.jpg",
+  "thumb": "thumbs/5d80810ce13e0c3c.webp"
+ },
+ {
+  "id": "ek_dress_of_sorrow_m_f",
+  "nome": "Dress of Sorrow M/F",
+  "tipo": "Deco",
+  "orn": "deco",
+  "ef": {
+   "CritDmg": 450,
+   "Res": 5000,
+   "YYSB": 10000,
+   "Attr": 200,
+   "Crit": 200,
+   "CritDef": 50,
+   "AbsHP": 2,
+   "AbsVE": 2,
+   "CC": 15
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Costumes\", simulador a=3727. Linhas do site: Critical Damage: 450%; All Resistance: 5,000; YYSB Damage: 10,000; All Attributes: 200; Critical Rate (%): 20%; Critical Defense: 50%; Damage absorbed into Life: 2%; Damage absorbed into Vital Energy: 2%; Crowd Control Resistance: 15%.",
+  "fonte": "https://9dragons.enku-mido.com/items/dress-of-sorrow-m-f/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2024/06/dress-of-sorrow-p.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2024/06/dress-of-sorrow.jpg",
+  "thumb": "thumbs/9cb74126cbfb628e.webp"
+ },
+ {
+  "id": "ek_spirit_messenger_costume_m_f",
+  "nome": "Spirit Messenger Costume (M/F)",
+  "tipo": "Deco",
+  "orn": "deco",
+  "ef": {
+   "PCKDef": 30000,
+   "Life": 30000,
+   "CritDmg": 600,
+   "Res": 25000,
+   "YYSB": 5000,
+   "WD": 700,
+   "Attr": 800,
+   "Crit": 300,
+   "ResPct": 15,
+   "CC": 20
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Costumes\", simulador a=3775. Linhas do site: Max Life: 30,000; Critical Damage: 600%; All Resistance: 25,000; YYSB Damage: 5,000; Weapon Damage (%): 700%; All Attributes: 800; Critical Rate (%): 30%; All Resistence (%): 15%; CK Defence: 30,000; Defence: 30,000; Crowd Control Resistance: 20%.",
+  "fonte": "https://9dragons.enku-mido.com/items/spirit-messenger-costume-m-f/",
+  "icone_url": "https://9dragons.enku-mido.com/media/2025/12/spirit_messenger_costume-p.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/2025/12/spirit_messenger_costume.jpg",
+  "thumb": "thumbs/24afeb6bda20c7d1.webp"
+ },
+ {
+  "id": "ek_black_rabbit_elder_costume_m_f_high",
+  "nome": "Black Rabbit Elder Costume (M/F High)",
+  "tipo": "Deco",
+  "orn": "deco",
+  "set": "ek_set_dark_aura_rabbit_dark_high",
+  "ef": {
+   "Life": 32000,
+   "WD": 180,
+   "Attr": 400,
+   "CritDef": 200,
+   "Drop": 20
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Costumes\", nível requerido 205, simulador a=4136. Linhas do site: Max Life: 32,000; Weapon Damage (%): 180%; All Attributes: 400; Critical Defense: 200%; Item Drop Rate: 20%.",
+  "fonte": "https://9dragons.enku-mido.com/items/black-rabbit-elder-costume-m-f-high/",
+  "icone_url": "https://9dragons.enku-mido.com/item-upload/2a67620dd4fd286c99cdbf9ae58fbd1e86547833a9be1bf92f5c48d074b2fda6.jpg",
+  "tooltip_url": "https://9dragons.enku-mido.com/item-upload/0589989860ddb38f07a2487b9e6f38af5159fc1ddfbb5cdcaf95b7d65942d223.jpg",
+  "thumb": "thumbs/2bdf10e4eeb261d5.webp"
+ },
+ {
+  "id": "ek_jade_dragon_weapon",
+  "nome": "Jade Dragon Weapon",
+  "tipo": "arma",
+  "subtipo": "Outro",
+  "refino_ref": null,
+  "scroll_ref": null,
+  "orn": "arma",
+  "ef": {
+   "YangDmg": 15000,
+   "AbsHP": 3,
+   "CritDmg": 150,
+   "Crit": 120,
+   "WD": 80
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Weapons\", simulador a=4143. Linhas do site: Yang Damage: 15,000; Damage absorbed into Life: 3%; Critical Damage: 150%; Critical Rate (%): 12%; Weapon Damage (%): 80%. Weapon types: Sword, Saber, Staff, Gloves, Dagger, Axe, Wheels, Spear, Spade, Bracers. Nicknames: Jade-Waffe, Sapphire Willow. O site agrupa 10 tipos (Sword, Saber, Staff, Gloves, Dagger, Axe, Wheels, Spear, Spade, Bracers) numa página só, sem dano base nem refino: lançado como subtipo 'Outro'.",
+  "fonte": "https://9dragons.enku-mido.com/items/jade-dragon-weapon/",
+  "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/jade-dragon-weapon-stats.jpg"
+ }
+]

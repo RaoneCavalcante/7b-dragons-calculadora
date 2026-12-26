@@ -1,0 +1,38 @@
+{
+ "_descricao": "Cenário do dry-run. O catálogo da cópia temporária é recuado para 22/12/2026 (sem o pacote novos-dez2026), simulando o momento em que o elmo [Mystic Sea] ainda não existia — o print sub-001 é exatamente a imagem 31 do docx que gerou aquele pacote. Assim o caso 'item novo' usa um print real e dá para comparar o resultado do pipeline com o cadastro manual feito na época.",
+ "catalogo": {
+  "remover_pacotes": [
+   "novos-dez2026"
+  ]
+ },
+ "esperado": {
+  "5eb00000-0000-4000-8000-000000000001": [
+   "aguardando_revisao",
+   "novo",
+   "sub-001"
+  ],
+  "5eb00000-0000-4000-8000-000000000002": [
+   "recusado",
+   "duplicado",
+   "sub-002"
+  ],
+  "5eb00000-0000-4000-8000-000000000003": [
+   "recusado",
+   "ilegivel",
+   "sub-003"
+  ],
+  "5eb00000-0000-4000-8000-000000000004": [
+   "recusado",
+   "duplicado",
+   "sub-004"
+  ]
+ },
+ "_ids": {
+  "5eb00000-0000-4000-8000-000000000000": "sub-000",
+  "5eb00000-0000-4000-8000-000000000001": "sub-001",
+  "5eb00000-0000-4000-8000-000000000002": "sub-002",
+  "5eb00000-0000-4000-8000-000000000003": "sub-003",
+  "5eb00000-0000-4000-8000-000000000004": "sub-004"
+ },
+ "_convencao": "sub-004 (Dark Soul Spear +18 +2) era conflito porque o pacote base soma as opções [grau] e o WD do scroll no ef; com a convenção C3 (lib/mapeamento.mjs) a leitura 'completa' bate com o catálogo → duplicado."
+}

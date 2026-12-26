@@ -1,0 +1,44 @@
+{
+ "contribuicao_id": "5eb00000-0000-4000-8000-000000000002",
+ "legivel": true,
+ "itens": [
+  {
+   "imagem": "1.png",
+   "nome": "Red Christmas Bag 1 (M)",
+   "tipo": "Bag",
+   "par": "12",
+   "genero": "M",
+   "linhas": [
+    "Maximum Life increases by 4900",
+    "Maximum Vital Energy increased by 4900",
+    "Critical Defense increases by 210%",
+    "All Attribution increases by 550",
+    "Yang Damage increases by 2100"
+   ],
+   "linhas_base": [
+    "Requires 12 of Dissolved Body"
+   ],
+   "set": {
+    "nome": "Red Christmas Bag",
+    "membros": [
+     "Red Christmas Bag 1 (M)",
+     "Red Christmas Bag 2 (M)"
+    ],
+    "ativacao": null
+   },
+   "linhas_set": [
+    "Increases YYSB Damage by 720",
+    "All Resistance increases by 1100",
+    "Level up faster with a 26% increase on Exp points",
+    "Critical Rate increases by 5000/10000"
+   ],
+   "icone": {
+    "x": 17,
+    "y": 11,
+    "w": 30,
+    "h": 30
+   },
+   "confianca": 0.97
+  }
+ ]
+}

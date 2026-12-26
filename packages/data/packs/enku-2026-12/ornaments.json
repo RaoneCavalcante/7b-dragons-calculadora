@@ -1,0 +1,14 @@
+[
+ {
+  "id": "ek_death_soul_monument_weapon_ornament",
+  "nome": "Death Soul Monument [Weapon Ornament]",
+  "alvo": "arma",
+  "ef_arma": {
+   "Exp": 25,
+   "Drop": 15
+  },
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Weapon Ornaments\", simulador a=3759. Linhas do site: Experience: 25%; Item Drop Rate: 15%.",
+  "fonte": "https://9dragons.enku-mido.com/items/death-soul-monument-weapon-ornament/",
+  "thumb": "thumbs/35d1ab80bb8a226b.webp"
+ }
+]
