@@ -1,15 +1,17 @@
 import { podeTransitar, proximaExecucao, estimarETA, SLA_PADRAO, ESTADOS, TRANSICOES, QUEM_PODE, ABERTOS, FINAIS, RETENCAO_PADRAO } from "../src/fluxo.js";
 let falhas = 0; const ok = (c, m) => { console.log((c ? "  ✔ " : "  ✖ ") + m); if (!c) falhas++; };
 const iso = d => d && d.toISOString().slice(0, 16);
+// Agenda antiga (2×/dia, 48 h de revisão) continua coberta passando o SLA explícito.
+const S2 = { execucoesUTC: [9, 21], capacidade: 40, revisaoHoras: 48, publicacaoHoras: 1 };
 ok(ESTADOS.every(e => e in TRANSICOES), "todo estado tem transições declaradas");
 ok(podeTransitar("recebido", "em_analise").ok && !podeTransitar("recebido", "publicado").ok, "recebido → em análise sim; → publicado não");
 ok(!podeTransitar("aguardando_revisao", "recusado").ok && podeTransitar("aguardando_revisao", "recusado", { motivo: "duplicado" }).ok, "recusa exige motivo");
 ok(!podeTransitar("publicado", "recusado", { motivo: "x" }).ok, "publicado é final");
-ok(iso(proximaExecucao("2026-12-25T10:00:00Z")) === "2026-12-25T21:00", "próxima execução no mesmo dia");
-ok(iso(proximaExecucao("2026-12-25T21:00:00Z")) === "2026-12-26T09:00", "às 21:00 em ponto, a próxima é amanhã 09:00");
-ok(iso(estimarETA({ agora: "2026-12-25T10:00:00Z", posicao: 1 })) === "2026-12-27T22:00", "recebido 1º da fila: 21:00 + 48 h revisão + 1 h");
-ok(iso(estimarETA({ agora: "2026-12-25T10:00:00Z", posicao: SLA_PADRAO.capacidade + 1 })) === "2026-12-28T10:00", "fila além da capacidade: uma execução depois");
-ok(iso(estimarETA({ estado: "aguardando_revisao", agora: "2026-12-26T00:00:00Z", analisadoEm: "2026-12-25T21:00:00Z" })) === "2026-12-27T22:00", "aguardando revisão: janela restante");
+ok(iso(proximaExecucao("2026-12-25T10:00:00Z", S2)) === "2026-12-25T21:00", "próxima execução no mesmo dia");
+ok(iso(proximaExecucao("2026-12-25T21:00:00Z", S2)) === "2026-12-26T09:00", "às 21:00 em ponto, a próxima é amanhã 09:00");
+ok(iso(estimarETA({ agora: "2026-12-25T10:00:00Z", posicao: 1, sla: S2 })) === "2026-12-27T22:00", "recebido 1º da fila: 21:00 + 48 h revisão + 1 h");
+ok(iso(estimarETA({ agora: "2026-12-25T10:00:00Z", posicao: S2.capacidade + 1, sla: S2 })) === "2026-12-28T10:00", "fila além da capacidade: uma execução depois");
+ok(iso(estimarETA({ estado: "aguardando_revisao", agora: "2026-12-26T00:00:00Z", analisadoEm: "2026-12-25T21:00:00Z", sla: S2 })) === "2026-12-27T22:00", "aguardando revisão: janela restante");
 ok(estimarETA({ estado: "publicado" }) === null, "estado final sem ETA");
 ok(estimarETA({ estado: "cancelado" }) === null, "cancelado é final, sem ETA");
 ok(podeTransitar("recebido", "cancelado", { ator: "usuario" }).ok && !podeTransitar("em_analise", "recebido", { ator: "usuario" }).ok, "usuário só cancela em recebido");
@@ -18,7 +20,12 @@ ok(Object.values(QUEM_PODE).every(m => Object.entries(m).every(([de, ps]) => ps.
 ok(!podeTransitar("aguardando_revisao", "publicado", { ator: "moderador" }).ok && podeTransitar("aguardando_revisao", "aprovado", { ator: "moderador" }).ok, "moderador aprova (→ aprovado), não publica");
 ok(podeTransitar("aprovado", "publicado", { ator: "pipeline" }).ok && !podeTransitar("aprovado", "publicado", { ator: "moderador" }).ok, "só o pós-deploy (pipeline) publica um aprovado");
 ok(podeTransitar("aprovado", "em_analise", { ator: "moderador" }).ok && podeTransitar("aprovado", "recusado", { ator: "moderador", motivo: "outro" }).ok, "aprovado ainda pode voltar para análise ou ser recusado antes do deploy");
-ok(iso(estimarETA({ estado: "aprovado", agora: "2026-12-26T00:00:00Z", analisadoEm: "2026-12-25T21:00:00Z" })) === "2026-12-27T22:00", "aprovado: mesma janela de aguardando revisão");
+ok(iso(estimarETA({ estado: "aprovado", agora: "2026-12-26T00:00:00Z", analisadoEm: "2026-12-25T21:00:00Z", sla: S2 })) === "2026-12-27T22:00", "aprovado: mesma janela de aguardando revisão");
 ok(ABERTOS.join() === "recebido,em_analise,aguardando_revisao,aprovado" && ABERTOS.every(e => !FINAIS.includes(e)), "ABERTOS = estados não finais");
 ok(RETENCAO_PADRAO.canceladoDias < RETENCAO_PADRAO.recusadoDias && RETENCAO_PADRAO.orcamentoBytes < 1024 ** 3, "retenção padrão cabe no 1 GB do plano Free");
+// Agenda atual: de hora em hora, 12 h de revisão, 1 h de publicação.
+ok(SLA_PADRAO.execucoesUTC.length === 24 && SLA_PADRAO.revisaoHoras === 12, "padrão: análise de hora em hora e 12 h de revisão");
+ok(iso(proximaExecucao("2026-12-26T20:20:00Z")) === "2026-12-26T21:00", "hora em hora: próxima é a hora cheia seguinte");
+ok(iso(estimarETA({ agora: "2026-12-26T20:20:00Z", posicao: 1 })) === "2026-12-27T10:00", "hora em hora: 21:00 + 12 h + 1 h");
+ok(iso(estimarETA({ agora: "2026-12-26T20:20:00Z", posicao: SLA_PADRAO.capacidade * 2 + 1 })) === "2026-12-27T12:00", "fila cresce: 81º espera 2 execuções a mais");
 console.log(falhas ? `\n${falhas} FALHA(S)` : "\nFLUXO OK"); process.exit(falhas ? 1 : 0);

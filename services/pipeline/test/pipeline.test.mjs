@@ -15,6 +15,11 @@ import { decidir, montarPayload } from "../scripts/run.mjs";
 import { limparStorage } from "../scripts/cleanup-storage.mjs";
 import { buscarPendentes, tipoImagem } from "../scripts/fetch-pending.mjs";
 import { conferirEscopo } from "../scripts/check-pr.mjs";
+import { estimarETA } from "../../../packages/contrib/src/fluxo.js";
+// ETA esperado sai da mesma configuração do pipeline (services/pipeline/config.json), não de números fixos.
+const CFG_SLA = lerJSON(path.join(PIPELINE, "config.json")).sla;
+const SLA_T = { execucoesUTC: CFG_SLA.execucoesUTC, capacidade: CFG_SLA.capacidade, revisaoHoras: CFG_SLA.revisaoHoras, publicacaoHoras: CFG_SLA.publicacaoHoras };
+const etaEsperado = o => estimarETA({ ...o, sla: SLA_T })?.toISOString();
 
 let falhas = 0;
 const ok = (c, m) => { console.log((c ? "  ✔ " : "  ✖ ") + m); if (!c) falhas++; };
@@ -132,11 +137,12 @@ const indice = await indiceCatalogo();
   ok(s2.rejection_reason === "duplicado" && s2.rejection_note === "Já está na ferramenta" && s2.duplicate_of === S(0) && s2.eta === null, "recusa grava rejection_reason/rejection_note/duplicate_of e zera o ETA");
   ok(s1.status_note === "Item lido" && s1.result_pack_version === "1.1.0" && s1.pr_url.endsWith("/pull/9") && s1.eta_reason !== "Item lido", "revisão grava pr_url, result_pack_version e a mensagem em status_note (eta_reason continua sendo a explicação do ETA)");
   const fila = await recalcularFila(db, { agora }), f = id => fila.find(x => x.id === id);
-  ok(f(S(1)).eta === "2026-12-27T22:05:00.000Z" && f(S(0)).eta === "2026-12-26T22:10:00.000Z", "ETA em aguardando_revisao = analyzed_at + 48 h + 1 h");
-  ok(f(S(4)).posicao_fila === null && f(S(4)).eta === "2026-12-27T22:05:00.000Z", "em_analise (sem resultado ainda): sem posição, ETA = agora + 48 h + 1 h");
+  const an = id => db.db.submissions.find(s => s.id === id).analyzed_at;
+  ok(f(S(1)).eta === etaEsperado({ estado: "aguardando_revisao", agora, analisadoEm: an(S(1)) }) && f(S(0)).eta === etaEsperado({ estado: "aguardando_revisao", agora, analisadoEm: an(S(0)) }), `ETA em aguardando_revisao = analyzed_at + ${SLA_T.revisaoHoras} h + ${SLA_T.publicacaoHoras} h`);
+  ok(f(S(4)).posicao_fila === null && f(S(4)).eta === etaEsperado({ estado: "em_analise", agora }), `em_analise (sem resultado ainda): sem posição, ETA = agora + ${SLA_T.revisaoHoras} h + ${SLA_T.publicacaoHoras} h`);
   await aplicarResultados(db, [{ id: S(3), para: "recebido", resumo: {} }, { id: S(4), para: "recebido", resumo: {} }], { runId: "T", agora });
   const fila2 = await recalcularFila(db, { agora }), g = id => fila2.find(x => x.id === id);
-  ok(g(S(3)).posicao_fila === 1 && g(S(4)).posicao_fila === 2 && g(S(4)).eta === "2026-12-28T10:00:00.000Z", "devolvidas à fila: posição 1..n por ordem de envio; ETA = próxima execução (09:00 UTC) + 49 h");
+  ok(g(S(3)).posicao_fila === 1 && g(S(4)).posicao_fila === 2 && g(S(4)).eta === etaEsperado({ estado: "recebido", agora, posicao: 2 }), "devolvidas à fila: posição 1..n por ordem de envio; ETA = próxima execução + revisão + publicação");
   ok(await db.falhasAnteriores(S(3)) === 1, "falhas anteriores contadas pela trilha de eventos (em_analise → recebido)");
   const sem = await marcarPublicados(db, { prUrls: ["https://github.com/x/y/pull/9"], versao: "1.1.0", agora });
   ok(sem.feitos.length === 0 && sem.pendentes[0]?.id === S(1) && /payload/.test(sem.pendentes[0].motivo) && s1.status === "aguardando_revisao", "pós-deploy sem payload não publica (não dá para conferir que foi ao ar)");

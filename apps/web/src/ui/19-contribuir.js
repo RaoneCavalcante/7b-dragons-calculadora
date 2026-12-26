@@ -10,7 +10,6 @@ function ctData(iso, hora = true) { if (!iso) return ""; const d = new Date(iso)
   return d.toLocaleString(ctLoc(), hora ? { weekday:"short", day:"numeric", month:"short", hour:"2-digit", minute:"2-digit" } : { day:"numeric", month:"short", year:"numeric" }); }
 // Para os roteiros de QA (o estado fica no bloco da interface, fora do escopo global).
 function ctQa() { return { ctb, busca }; }
-const ctHoraUTC = h => new Date(Date.UTC(2026, 0, 1, h)).toLocaleTimeString(ctLoc(), { hour:"2-digit", minute:"2-digit" });
 const ctTipo = k => t("ct.t." + (CTB.TIPOS_ENVIO.includes(k) ? k : "item"));
 const ctErro = e => t("ct.e." + (["duplicado", "limite_diario", "limite_imagens", "sessao", "rede", "invalido", "permissao", "nao_encontrado"].includes(e?.codigo) ? e.codigo : (ctOnline() ? "outro" : "rede")),
   { n:e?.codigo === "limite_diario" ? CTB.LIMITES.enviosPor24h : CTB.LIMITES.imagensEnvio });
@@ -50,7 +49,7 @@ function ctFoco(sel) { setTimeout(() => $(sel)?.focus(), 0); }
 // ----- login -----
 function ctLoginHTML() {
   return `<div class="ctcard ctlogin"><b>${t("ct.loginTit")}</b><p class="hint">${t("ct.loginTxt")}</p>
-    <div class="ctprov"><button class="cap ctdisc" data-ctentrar="discord"><span class="pv" aria-hidden="true">D</span>${esc(t("ct.entrarCom", { p:"Discord" }))}</button><button class="cap ghost" data-ctentrar="google"><span class="pv" aria-hidden="true">G</span>${esc(t("ct.entrarCom", { p:"Google" }))}</button></div>
+    <div class="ctprov"><button class="cap ctdisc" data-ctentrar="discord"><span class="pv" aria-hidden="true">D</span>${esc(t("ct.entrarCom", { p:"Discord" }))}</button>${ctProvedores().includes("google") ? `<button class="cap ghost" data-ctentrar="google"><span class="pv" aria-hidden="true">G</span>${esc(t("ct.entrarCom", { p:"Google" }))}</button>` : ""}</div>
     ${ctb.aviso ? `<p class="erro" role="alert">${esc(ctb.aviso)}</p>` : ""}</div>`;
 }
 function ctUsuarioHTML() {
@@ -121,11 +120,21 @@ async function ctEnviar() {
   } finally { ctb.enviando = null; }
   drawCtb(); if (ctb.recibo) ctFoco("#ctrec");
 }
+// Provedores de login liberados (config.js). Só aparece o botão do que está ligado no Supabase.
+const ctProvedores = () => { const p = (globalThis.CALC9D_CONFIG || {}).contrib?.provedores; return Array.isArray(p) && p.length ? p : ["discord"]; };
+// Quando o agente analisa: próxima execução, mais uma volta a cada "capacidade" envios na frente.
+function ctAnalise(c) {
+  if (!c.queue_position) return null;
+  let ex = CTB.proximaExecucao(new Date()); const voltas = Math.max(0, Math.ceil(c.queue_position / CTB.SLA_PADRAO.capacidade) - 1);
+  for (let i = 0; i < voltas; i++) ex = CTB.proximaExecucao(ex);
+  return ex;
+}
 function ctReciboHTML() {
-  const c = ctb.recibo.c, h = CTB.SLA_PADRAO.execucoesUTC;
+  const c = ctb.recibo.c, an = ctAnalise(c);
   return `<div class="ctrec" id="ctrec" tabindex="-1"><span class="ctok" aria-hidden="true">✓</span><h4>${t("ct.recebido")}</h4>
+    ${an ? `<p class="cteta">${t("ct.analise", { data:`<b>${esc(ctData(an))}</b>` })}</p>` : ""}
     <p class="cteta">${t("ct.previsto", { data:`<b>${esc(ctData(c.eta))}</b>` })}</p>
-    ${c.queue_position ? `<p class="hint">${esc(t("ct.posicao", { n:c.queue_position, h1:ctHoraUTC(h[0]), h2:ctHoraUTC(h[1] ?? h[0]) }))}</p>` : ""}
+    ${c.queue_position ? `<p class="hint">${esc(t("ct.posicao", { n:c.queue_position, r:CTB.SLA_PADRAO.revisaoHoras }))}</p>` : ""}
     ${ctb.recibo.ignoradas ? `<p class="hint">${esc(t("ct.ignoradas", { n:ctb.recibo.ignoradas }))}</p>` : ""}
     <p class="hint">${t("ct.recNota")}</p></div>
     <div class="bar"><button class="cap ghost" data-ct="mais">${t("ct.enviarMais")}</button><button class="cap" data-ctaba="minhas">${t("ct.abaMinhas")}</button></div>`;

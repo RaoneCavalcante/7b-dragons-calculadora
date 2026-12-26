@@ -68,9 +68,9 @@ export function podeTransitar(de, para, { motivo, ator } = {}) {
 
 // Configuração padrão do SLA (o pipeline grava a efetiva em services/pipeline/config).
 export const SLA_PADRAO = {
-  execucoesUTC: [9, 21],     // pipeline roda 2×/dia: 09:00 e 21:00 UTC (06:00 e 18:00 em Brasília)
+  execucoesUTC: Array.from({ length: 24 }, (_, h) => h), // pipeline roda de hora em hora (sai na hora quando a fila está vazia)
   capacidade: 40,            // contribuições analisadas por execução
-  revisaoHoras: 48,          // janela do moderador após a análise
+  revisaoHoras: 12,          // janela do moderador após a análise
   publicacaoHoras: 1,        // build + deploy depois da aprovação
 };
 

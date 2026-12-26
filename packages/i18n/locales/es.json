@@ -576,7 +576,7 @@
  "ct.e.outro": "error inesperado",
  "ct.recebido": "¡Recibido!",
  "ct.previsto": "Previsto en la calculadora para el {data}",
- "ct.posicao": "Posición {n} en la cola · el análisis corre 2 veces al día ({h1} y {h2})",
+ "ct.posicao": "Posición {n} en la cola · el agente analiza cada hora; el moderador tiene hasta {r} h para revisar",
  "ct.recNota": "La fecha se actualiza a medida que avanza la cola. Un moderador revisa todo antes de publicar.",
  "ct.ignoradas": "{n|# imagen repetida se omitió|# imágenes repetidas se omitieron}",
  "ct.enviarMais": "Enviar más",
@@ -685,5 +685,6 @@
  "bag.agrupar": "Agrupar por",
  "bag.porTipo": "Tipo",
  "bag.porModelo": "Modelo",
- "bag.ordemForca": "Más fuerte a la izquierda (daño que añade el ítem)"
+ "bag.ordemForca": "Más fuerte a la izquierda (daño que añade el ítem)",
+ "ct.analise": "Análisis del agente: {data}"
 }

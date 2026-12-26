@@ -576,7 +576,7 @@
  "ct.e.outro": "unexpected error",
  "ct.recebido": "Received!",
  "ct.previsto": "Expected in the calculator by {data}",
- "ct.posicao": "Position {n} in the queue · analysis runs twice a day ({h1} and {h2})",
+ "ct.posicao": "Position {n} in the queue · the agent analyzes every hour; the moderator has up to {r} h to review",
  "ct.recNota": "The date updates as the queue moves. A moderator reviews everything before it goes live.",
  "ct.ignoradas": "{n|# repeated image was skipped|# repeated images were skipped}",
  "ct.enviarMais": "Send more",
@@ -685,5 +685,6 @@
  "bag.agrupar": "Group by",
  "bag.porTipo": "Type",
  "bag.porModelo": "Model",
- "bag.ordemForca": "Strongest on the left (damage the item adds)"
+ "bag.ordemForca": "Strongest on the left (damage the item adds)",
+ "ct.analise": "Agent analysis: {data}"
 }

@@ -46,13 +46,16 @@ grant execute on all functions in schema tests to anon, authenticated, service_r
 select plan(9);
 select tests.new_user('a'); select tests.new_user('b');
 
--- casos fixos (os mesmos de packages/contrib/test/fluxo.test.mjs)
+-- casos fixos da agenda antiga (2×/dia, 48 h), os mesmos de packages/contrib/test/fluxo.test.mjs com S2
+update public.app_settings set sla_run_hours_utc = '{9,21}', sla_review_hours = 48;
 select is(public.next_pipeline_run('2026-12-25T10:00:00Z'), '2026-12-25T21:00:00Z'::timestamptz, 'próxima execução no mesmo dia');
 select is(public.next_pipeline_run('2026-12-25T21:00:00Z'), '2026-12-26T09:00:00Z'::timestamptz, 'às 21:00 em ponto → amanhã 09:00');
 select is(public.compute_eta('recebido', '2026-12-25T10:00:00Z', 1), '2026-12-27T22:00:00Z'::timestamptz, '1º da fila');
 select is(public.compute_eta('recebido', '2026-12-25T10:00:00Z', 41), '2026-12-28T10:00:00Z'::timestamptz, 'além da capacidade');
 select is(public.compute_eta('aguardando_revisao', '2026-12-26T00:00:00Z', 1, '2026-12-25T21:00:00Z'),
           '2026-12-27T22:00:00Z'::timestamptz, 'aguardando revisão: janela restante');
+-- volta à agenda em produção (hora em hora, 12 h) para o resto do arquivo
+update public.app_settings set sla_run_hours_utc = '{0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23}', sla_review_hours = 12;
 
 -- ETA gravado no insert = compute_eta(posição na fila)
 select tests.login('a'); insert into public.submissions (kind) values ('item');

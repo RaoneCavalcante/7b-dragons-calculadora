@@ -576,7 +576,7 @@
  "ct.e.outro": "lỗi không mong muốn",
  "ct.recebido": "Đã nhận!",
  "ct.previsto": "Dự kiến có trong máy tính trước {data}",
- "ct.posicao": "Vị trí {n} trong hàng chờ · phân tích 2 lần mỗi ngày ({h1} và {h2})",
+ "ct.posicao": "Vị trí {n} trong hàng đợi · tác tử phân tích mỗi giờ; người kiểm duyệt có tối đa {r} giờ để duyệt",
  "ct.recNota": "Ngày sẽ cập nhật khi hàng chờ di chuyển. Người kiểm duyệt xem lại mọi thứ trước khi đăng.",
  "ct.ignoradas": "{n|Đã bỏ qua # ảnh trùng|Đã bỏ qua # ảnh trùng}",
  "ct.enviarMais": "Gửi thêm",
@@ -685,5 +685,6 @@
  "bag.agrupar": "Nhóm theo",
  "bag.porTipo": "Loại",
  "bag.porModelo": "Mẫu",
- "bag.ordemForca": "Mạnh nhất bên trái (sát thương vật phẩm thêm vào)"
+ "bag.ordemForca": "Mạnh nhất bên trái (sát thương vật phẩm thêm vào)",
+ "ct.analise": "Tác tử phân tích: {data}"
 }
