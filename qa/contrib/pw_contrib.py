@@ -54,7 +54,7 @@ with sync_playwright() as p:
     # ---------------- 1600 px, inglês ----------------
     br, pg, erros = abrir(p, 1600, 1000, lang="en")
     menu_contrib(pg)
-    ok(pg.locator(".ctlogin").count() == 1 and pg.locator("[data-ctentrar]").count() == 2, "sem login: cartão com Discord e Google")
+    ok(pg.locator(".ctlogin").count() == 1 and pg.locator('[data-ctentrar="discord"]').count() == 1 and pg.locator('[data-ctentrar="google"]').count() == 0, "sem login: cartão só com Discord (Google aparece quando entrar em config.contrib.provedores)")
     ok(pg.locator(".ctdemo").count() == 1, "modo demonstração sinalizado (sem Supabase configurado)")
     shot(pg, "1600-login"); checar(pg, "1600 login", erros)
     entrar(pg)
