@@ -49,7 +49,7 @@ const Motor3 = (() => {
   const SEM_SELADO = ["arma", "arma2", "Hat", "Jacket", "Pants", "Boots", "Wristbands", "Deco", "Bag1", "Bag2", "Bag3", "Bag4"];
   const temSelado = slot => /^R(?:[1-9]|1[0-6])$/.test(slot) || slot === "Belonging1" || slot === "Belonging2";
   // Valores confirmados no jogo por opção e grau (os outros o jogador digita do tooltip).
-  const SELADO_CONHECIDO = { "yin_pct|highest":7, "yang_pct|highest":7, "soul_pct|highest":7, "body_pct|highest":7 };
+  const SELADO_CONHECIDO = { "yin_pct|highest":7, "yang_pct|highest":7, "soul_pct|highest":7, "body_pct|highest":7, "drop|highest":5 };
   const SELADO_MAX = 6;
   const SELADO_LISTA = [
     ["ar_pct", "Attack Rate", "%", "ARPct", "c", 100, 6], ["ck_rate", "Chi Kung Rate", "%", "CKARPct", "c", 100, 6],

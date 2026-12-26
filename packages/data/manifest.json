@@ -145,6 +145,22 @@
     "pets": 7,
     "sets": 25
    }
+  },
+  {
+   "id": "comunidade-2026-12",
+   "global": "PACOTE_COMUNIDADE_2026_12",
+   "versao": "2026.12.26",
+   "meta": "packs/comunidade-2026-12/pack.json",
+   "arquivos": [
+    "packs/comunidade-2026-12/sets.json",
+    "packs/comunidade-2026-12/items.json",
+    "packs/comunidade-2026-12/ornaments.json"
+   ],
+   "contagem": {
+    "itens": 7,
+    "ornamentos": 4,
+    "sets": 2
+   }
   }
  ]
 }

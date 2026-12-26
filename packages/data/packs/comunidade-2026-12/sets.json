@@ -1,0 +1,52 @@
+{
+ "cm_set_qingdao_certified_bag": {
+  "nome": "Qingdao Certified Bag",
+  "categoria": "bag",
+  "ativacao": {
+   "2": 4
+  },
+  "linhas": [
+   {
+    "CritDmg": 70
+   },
+   {
+    "Res": 850
+   },
+   {
+    "YYSB": 550
+   },
+   {
+    "Crit": 43
+   }
+  ],
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas do conjunto (Bag 3 + Bag 4). 'Maximum Martial Art Damage +18%' não tem chave no motor (fica só aqui)."
+ },
+ "cm_set_radiant_talisman": {
+  "nome": "Radiant Talisman (par)",
+  "categoria": "belonging",
+  "ativacao": {
+   "2": 6
+  },
+  "linhas": [
+   {
+    "Life": 24000
+   },
+   {
+    "DmgFlat": 10000
+   },
+   {
+    "CKDmgFlat": 10000
+   },
+   {
+    "YYSB": 12000
+   },
+   {
+    "CritDmg": 120
+   },
+   {
+    "Crit": 120
+   }
+  ],
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Caixa do conjunto igual nas duas peças (Pearl + Sapphire)."
+ }
+}

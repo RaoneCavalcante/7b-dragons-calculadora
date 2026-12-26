@@ -69,10 +69,14 @@ export function aplicarMudancas({ dirDados = path.join(RAIZ, "packages/data"), m
 
   // manifest
   const fMan = path.join(dirDados, "manifest.json"), man = lerJSON(fMan);
+  // Outras coleções que já existiam no pacote (ex.: ornaments.json cadastrado à mão) continuam no manifesto.
+  const i = man.pacotes.findIndex(p => p.id === id), anterior = i >= 0 ? man.pacotes[i] : null;
+  const outros = Object.entries(resto).filter(([, v]) => v && typeof v === "object" && typeof v.$arquivo === "string").map(([, v]) => `packs/${id}/${v.$arquivo}`);
+  const contOutros = Object.fromEntries(Object.entries(anterior?.contagem || {}).filter(([k]) => !["itens", "sets", "mesclas"].includes(k)));
   const entrada = { id, global, versao: metaOrdenado.versao, meta: `packs/${id}/pack.json`,
-    arquivos: [...(Object.keys(sets).length ? [`packs/${id}/sets.json`] : []), `packs/${id}/items.json`],
-    contagem: { itens: itens.filter(x => !x._mesclar).length, ...(Object.keys(sets).length ? { sets: Object.keys(sets).length } : {}), ...(itens.some(x => x._mesclar) ? { mesclas: itens.filter(x => x._mesclar).length } : {}) } };
-  const i = man.pacotes.findIndex(p => p.id === id); if (i < 0) man.pacotes.push(entrada); else man.pacotes[i] = entrada;
+    arquivos: [...(Object.keys(sets).length ? [`packs/${id}/sets.json`] : []), `packs/${id}/items.json`, ...outros],
+    contagem: { itens: itens.filter(x => !x._mesclar).length, ...contOutros, ...(Object.keys(sets).length ? { sets: Object.keys(sets).length } : {}), ...(itens.some(x => x._mesclar) ? { mesclas: itens.filter(x => x._mesclar).length } : {}) } };
+  if (i < 0) man.pacotes.push(entrada); else man.pacotes[i] = entrada;
 
   // versão + CHANGELOG (uma entrada por execução; reexecução reescreve a mesma entrada sem subir de novo)
   const fLog = path.join(dirDados, "CHANGELOG.md"), log = fs.readFileSync(fLog, "utf8"), marca = `<!-- execução ${runId} -->`;

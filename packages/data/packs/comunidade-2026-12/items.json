@@ -1,0 +1,119 @@
+[
+ {
+  "id": "cm_dark_soul_dagger",
+  "nome": "Dark Soul Dagger",
+  "tipo": "arma",
+  "subtipo": "Dagger",
+  "orn": "arma",
+  "refino_ref": 0,
+  "ef": {
+   "WD": 180,
+   "Life": 15000,
+   "Vital": 15000,
+   "Crit": 150,
+   "CritDmg": 180,
+   "AR": -28
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Weapon Dmg 180%, Max Life 15000, Max Vital 15000, Crit Rate 14000/10000 (+1000/10000 da base = 150), Crit Dmg 180%. Base: Damage 9255~14386, Attack Rate -28, Balance 20, requer Str/Dex 295. Linhas de Option Exchange (aleatórias, variam por jogador) não entram: no print: Str +22, Absorb Life 15/1000, Soul Damage 20%, Con +27, Physical Damage 35%, Wis +22. Skill: Heavenly Purple Moon Dagger.",
+  "thumb": "thumbs/f1cc180f2c4c8af3.webp"
+ },
+ {
+  "id": "cm_dark_soul_polearm",
+  "nome": "Dark Soul Polearm",
+  "tipo": "arma",
+  "subtipo": "Polearm",
+  "orn": "arma",
+  "refino_ref": 15,
+  "ef": {
+   "WD": 180,
+   "Life": 15000,
+   "Vital": 15000,
+   "Crit": 150,
+   "CritDmg": 180,
+   "AR": -28
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026 (+15, 4 ornamentos P/CK Dmg 3000 + YYSB 750). Linhas fixas iguais à Dark Soul Dagger. Base: Damage 8266~15122 (+47246 do refino +15), Attack Rate -28, Balance 30, requer Str/Dex 336. Linha de classe [Warrior] Atk Success +4720 não vale para Chi Kung. Skill: Burning Sun Strike.",
+  "thumb": "thumbs/bfd81ab8fa09fcaa.webp"
+ },
+ {
+  "id": "cm_qingdao_certified_bag_3",
+  "nome": "Qingdao Certified Bag 3 (M)",
+  "tipo": "Bag",
+  "par": "34",
+  "set": "cm_set_qingdao_certified_bag",
+  "ef": {
+   "Life": 4200,
+   "Vital": 4200,
+   "CritDef": 140,
+   "Attr": 500,
+   "YangDmg": 900
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Requer 12 of Dissolved Body.",
+  "thumb": "thumbs/7ba6da7a744f9b1d.webp"
+ },
+ {
+  "id": "cm_qingdao_certified_bag_4",
+  "nome": "Qingdao Certified Bag 4 (M)",
+  "tipo": "Bag",
+  "par": "34",
+  "set": "cm_set_qingdao_certified_bag",
+  "ef": {
+   "Life": 4200,
+   "Vital": 4200,
+   "CritDef": 140,
+   "Attr": 500,
+   "YangDmg": 900
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Requer 12 of Dissolved Body.",
+  "thumb": "thumbs/59f22451d16d57c1.webp"
+ },
+ {
+  "id": "cm_radiant_pearl_talisman",
+  "nome": "Radiant Pearl Talisman",
+  "tipo": "Belonging",
+  "set": "cm_set_radiant_talisman",
+  "ef": {
+   "CritDmg": 140,
+   "Res": 1000,
+   "DmgFlat": 24000,
+   "CKDmgFlat": 24000,
+   "CritDef": 330
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Requer 12 of Dissolved Body. Aceita Sealed Extension (6/6).",
+  "thumb": "thumbs/47406bdba18cdd3d.webp"
+ },
+ {
+  "id": "cm_radiant_sapphire_talisman",
+  "nome": "Radiant Sapphire Talisman",
+  "tipo": "Belonging",
+  "set": "cm_set_radiant_talisman",
+  "ef": {
+   "WD": 140,
+   "Attr": 800,
+   "Crit": 140,
+   "AbsHP": 8,
+   "CC": 28
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Requer 12 of Dissolved Body. Absorb Life 80/1000; resiste a controle 28%. Aceita Sealed Extension (6/6).",
+  "thumb": "thumbs/f5d30dae823bb4f7.webp"
+ },
+ {
+  "id": "cm_robe_of_passion_m",
+  "nome": "Robe of Passion (Male)",
+  "tipo": "Deco",
+  "orn": "roupa",
+  "ef": {
+   "Res": 5000,
+   "CritDef": 50,
+   "AbsHP": 2,
+   "AbsVE": 2,
+   "CC": 15,
+   "Attr": 200,
+   "Crit": 200,
+   "CritDmg": 450,
+   "YYSB": 10000
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Absorb Life e Vital 20/1000 cada; resiste a controle 15%. O print mostra 2/4 slots de ornamento.",
+  "thumb": "thumbs/a9831445bcd71781.webp"
+ }
+]

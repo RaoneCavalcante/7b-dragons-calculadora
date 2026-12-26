@@ -1,0 +1,21 @@
+{
+ "formato": "calc9d-pacote",
+ "versao_formato": 3,
+ "id": "comunidade-2026-12",
+ "nome": "Comunidade — dezembro de 2026",
+ "versao": "2026.12.26",
+ "data": "2026-12-26",
+ "depende": [
+  "base"
+ ],
+ "descricao": "Itens lidos de prints do jogo (dono do projeto e comunidade). Só o que o print mostra; o que não tem chave no motor fica na nota.",
+ "sets": {
+  "$arquivo": "sets.json"
+ },
+ "itens": {
+  "$arquivo": "items.json"
+ },
+ "ornamentos": {
+  "$arquivo": "ornaments.json"
+ }
+}

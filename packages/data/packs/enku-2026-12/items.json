@@ -1161,9 +1161,12 @@
    "Res": 400,
    "Attr": 200,
    "Crit": 60,
-   "Create": 20
+   "Create": 20,
+   "AbsHP": 3,
+   "AtkSpd": 100,
+   "Cooldown": 50
   },
-  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3809. Linhas do site: Experience: 25%; Max Life: 18,000; Critical Damage: 60%; All Resistance: 400; All Attributes: 200; Critical Rate (%): 6%; Create Chance: 20%. Cannot be equipped together: Golden Subjugation Hat Ornament (Precious); Heavenly Unity. Ícone do site é da versão '30 Days'.",
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", simulador a=3809. Linhas do site: Experience: 25%; Max Life: 18,000; Critical Damage: 60%; All Resistance: 400; All Attributes: 200; Critical Rate (%): 6%; Create Chance: 20%. Cannot be equipped together: Golden Subjugation Hat Ornament (Precious); Heavenly Unity. Ícone do site é da versão '30 Days'. | Corrigido pelo print do jogo (26/12/2026): faltavam Absorb Life 30/1000, Attack Speed 100% e Cooldown 50%.",
   "fonte": "https://9dragons.enku-mido.com/items/plate-of-layers-abyss/",
   "icone_url": "https://9dragons.enku-mido.com/media/2023/01/Plate-of-Layers-Abyss-30-Days-p.jpg",
   "thumb": "thumbs/eefbeeaced2a2055.webp"
@@ -1214,7 +1217,7 @@
    "CritDmg": 250,
    "MoveSpd": 85
   },
-  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 181, simulador a=4124. Linhas do site: Damage Increase: 25,000; CK Damage Increase: 25,000; Critical Damage: 250%; Maximum Martial Art Damage: 100%; Movement Speed increases: 85%. Não lançado/observações: \"Maximum Martial Art Damage: 100%\": sem chave de dano máximo de arte marcial.",
+  "nota": "Fonte: 9dragons.enku-mido.com (servidor Tao), categoria \"Relics\", nível requerido 181, simulador a=4124. Linhas do site: Damage Increase: 25,000; CK Damage Increase: 25,000; Critical Damage: 250%; Maximum Martial Art Damage: 100%; Movement Speed increases: 85%. Não lançado/observações: \"Maximum Martial Art Damage: 100%\": sem chave de dano máximo de arte marcial. | Print do jogo (26/12/2026) confere; 'Maximum Martial Art Damage +100%' não tem chave no motor.",
   "fonte": "https://9dragons.enku-mido.com/items/frozen-turtle-statue/",
   "icone_url": "https://9dragons.enku-mido.com/media/catalog-repair/frozen-turtle-statue-icon.webp",
   "tooltip_url": "https://9dragons.enku-mido.com/media/catalog-repair/frozen-turtle-statue-tooltip.webp",

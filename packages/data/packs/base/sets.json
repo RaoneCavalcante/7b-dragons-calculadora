@@ -403,8 +403,10 @@
  "frozen": {
   "categoria": "relic",
   "nome": "Frozen Statues (trio)",
+  "nota": "Print do jogo (26/12/2026): com 2 estátuas quaisquer acendem 6 linhas; com as 3, as 12. Vale a quantidade de peças, não quais.",
   "ativacao": {
    "1": 3,
+   "2": 6,
    "3": 12
   },
   "linhas": [
