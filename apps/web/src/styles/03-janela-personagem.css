@@ -164,7 +164,7 @@
 .ophd{display:flex;align-items:center;gap:8px;margin-bottom:8px}.ophd b{color:var(--ac2)}.ophd small{flex:1;font-size:11.5px}
 .opick .row{margin-bottom:8px}.opick .busca.bs{margin:0 0 8px}
 .olist{display:flex;flex-direction:column;gap:4px;max-height:300px;overflow:auto;padding-right:2px}
-.oop{display:grid;grid-template-columns:36px minmax(0,1fr);gap:8px;align-items:center;text-align:left;border:1px solid #2a2620;background:#0b0b0d;border-radius:12px;padding:5px 8px 5px 5px;cursor:pointer}
+.oop{flex:none;display:grid;grid-template-columns:36px minmax(0,1fr);gap:8px;align-items:center;text-align:left;border:1px solid #2a2620;background:#0b0b0d;border-radius:12px;padding:5px 8px 5px 5px;cursor:pointer}
 .oop:hover{border-color:var(--gold)}.oop.on{border-color:var(--ac);background:#2a1209}
 .oop .sq{width:36px;cursor:pointer}.oop>span:last-child{display:flex;flex-direction:column}.oop b{font-size:12.5px}.oop small{font-size:11.5px;color:#8fd0ff}
 /* tabela (YYSB) */

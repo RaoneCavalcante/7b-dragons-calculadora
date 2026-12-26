@@ -48,5 +48,33 @@
    }
   ],
   "nota": "Print do jogo enviado pelo dono em 26/12/2026. Caixa do conjunto igual nas duas peças (Pearl + Sapphire)."
+ },
+ "cm_set_10s": {
+  "nome": "[10s] (Nine-Tail Fox, Demonized Orb, Double Smasher, Black Witch Goku)",
+  "categoria": "relic",
+  "ativacao": {
+   "4": 6
+  },
+  "linhas": [
+   {
+    "Exp": 120
+   },
+   {
+    "Res": 500
+   },
+   {
+    "Crit": 40
+   },
+   {
+    "Drop": 120
+   },
+   {
+    "Attr": 150
+   },
+   {
+    "CritDmg": 60
+   }
+  ],
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Caixa igual nas 4 peças. Nos prints as linhas estão apagadas (conjunto incompleto); quantas peças acendem cada linha ainda não foi visto — assumido o conjunto completo (4 peças). Pendente: print com 2 e 3 peças."
  }
 }

@@ -15,7 +15,9 @@
    "AR": -28
   },
   "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Weapon Dmg 180%, Max Life 15000, Max Vital 15000, Crit Rate 14000/10000 (+1000/10000 da base = 150), Crit Dmg 180%. Base: Damage 9255~14386, Attack Rate -28, Balance 20, requer Str/Dex 295. Linhas de Option Exchange (aleatórias, variam por jogador) não entram: no print: Str +22, Absorb Life 15/1000, Soul Damage 20%, Con +27, Physical Damage 35%, Wis +22. Skill: Heavenly Purple Moon Dagger.",
-  "thumb": "thumbs/f1cc180f2c4c8af3.webp"
+  "thumb": "thumbs/f1cc180f2c4c8af3.webp",
+  "dano_min": 9255,
+  "dano_max": 14386
  },
  {
   "id": "cm_dark_soul_polearm",
@@ -33,7 +35,9 @@
    "AR": -28
   },
   "nota": "Print do jogo enviado pelo dono em 26/12/2026 (+15, 4 ornamentos P/CK Dmg 3000 + YYSB 750). Linhas fixas iguais à Dark Soul Dagger. Base: Damage 8266~15122 (+47246 do refino +15), Attack Rate -28, Balance 30, requer Str/Dex 336. Linha de classe [Warrior] Atk Success +4720 não vale para Chi Kung. Skill: Burning Sun Strike.",
-  "thumb": "thumbs/bfd81ab8fa09fcaa.webp"
+  "thumb": "thumbs/bfd81ab8fa09fcaa.webp",
+  "dano_min": 8266,
+  "dano_max": 15122
  },
  {
   "id": "cm_qingdao_certified_bag_3",
@@ -115,5 +119,645 @@
   },
   "nota": "Print do jogo enviado pelo dono em 26/12/2026. Absorb Life e Vital 20/1000 cada; resiste a controle 15%. O print mostra 2/4 slots de ornamento.",
   "thumb": "thumbs/a9831445bcd71781.webp"
+ },
+ {
+  "id": "cm_jade_sapphire_willow_sword",
+  "nome": "Jade Dragon's Sapphire Willow Sword",
+  "tipo": "arma",
+  "subtipo": "Sword",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_min": 8256,
+  "dano_max": 11960,
+  "ef": {
+   "YangDmg": 15000,
+   "AbsHP": 3,
+   "CritDmg": 150,
+   "WD": 80,
+   "Crit": 134,
+   "AR": -32
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Yang Damage 15000, Absorb Life 30/1000, Crit Dmg 150%, Crit Rate 12000/10000, Weapon Dmg 80%. Base: Damage 8256~11960, Crit Rate base 1400/10000, Attack Rate -32, Balance 20. Requer 12 of Heavenly Immortal, Str/Dex 340. Crit = linha fixa + base.",
+  "thumb": "thumbs/c7dd093d06f0f25b.webp"
+ },
+ {
+  "id": "cm_jade_sapphire_willow_saber",
+  "nome": "Jade Dragon's Sapphire Willow Saber",
+  "tipo": "arma",
+  "subtipo": "Saber",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_min": 8256,
+  "dano_max": 11960,
+  "ef": {
+   "YangDmg": 15000,
+   "AbsHP": 3,
+   "CritDmg": 150,
+   "WD": 80,
+   "Crit": 135,
+   "AR": -32
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Yang Damage 15000, Absorb Life 30/1000, Crit Dmg 150%, Crit Rate 12000/10000, Weapon Dmg 80%. Base: Damage 8256~11960, Crit Rate base 1500/10000, Attack Rate -32, Balance 20. Requer 12 of Heavenly Immortal, Str/Dex 340. Crit = linha fixa + base.",
+  "thumb": "thumbs/829d943d7d752b70.webp"
+ },
+ {
+  "id": "cm_jade_sapphire_willow_staff",
+  "nome": "Jade Dragon's Sapphire Willow Staff",
+  "tipo": "arma",
+  "subtipo": "Staff",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_min": 9244,
+  "dano_max": 11417,
+  "ef": {
+   "YangDmg": 15000,
+   "AbsHP": 3,
+   "CritDmg": 150,
+   "WD": 80,
+   "Crit": 139,
+   "AR": -32
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Yang Damage 15000, Absorb Life 30/1000, Crit Dmg 150%, Crit Rate 12000/10000, Weapon Dmg 80%. Base: Damage 9244~11417, Crit Rate base 1900/10000, Attack Rate -32, Balance 15. Requer 12 of Heavenly Immortal, Str/Dex 340. Crit = linha fixa + base.",
+  "thumb": "thumbs/40b70038988c7de4.webp"
+ },
+ {
+  "id": "cm_jade_sapphire_willow_dagger",
+  "nome": "Jade Dragon's Sapphire Willow Dagger",
+  "tipo": "arma",
+  "subtipo": "Dagger",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_min": 7713,
+  "dano_max": 11989,
+  "ef": {
+   "YangDmg": 15000,
+   "AbsHP": 3,
+   "CritDmg": 150,
+   "WD": 80,
+   "Crit": 134,
+   "AR": -32
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Yang Damage 15000, Absorb Life 30/1000, Crit Dmg 150%, Crit Rate 12000/10000, Weapon Dmg 80%. Base: Damage 7713~11989, Crit Rate base 1400/10000, Attack Rate -32, Balance 20. Requer 12 of Heavenly Immortal, Str/Dex 295. Crit = linha fixa + base.",
+  "thumb": "thumbs/d86f5f33052e377e.webp"
+ },
+ {
+  "id": "cm_jade_sapphire_willow_axe",
+  "nome": "Jade Dragon's Sapphire Willow Axe",
+  "tipo": "arma",
+  "subtipo": "Axe",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_min": 7713,
+  "dano_max": 11989,
+  "ef": {
+   "YangDmg": 15000,
+   "AbsHP": 3,
+   "CritDmg": 150,
+   "WD": 80,
+   "Crit": 134,
+   "AR": -32
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Yang Damage 15000, Absorb Life 30/1000, Crit Dmg 150%, Crit Rate 12000/10000, Weapon Dmg 80%. Base: Damage 7713~11989, Crit Rate base 1400/10000, Attack Rate -32, Balance 20. Requer 12 of Heavenly Immortal, Str/Dex 295. Crit = linha fixa + base.",
+  "thumb": "thumbs/e5ab11deca063940.webp"
+ },
+ {
+  "id": "cm_jade_sapphire_willow_wheel",
+  "nome": "Jade Dragon's Sapphire Willow Wheels",
+  "tipo": "arma",
+  "subtipo": "Wheel",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_min": 9248,
+  "dano_max": 11417,
+  "ef": {
+   "YangDmg": 15000,
+   "AbsHP": 3,
+   "CritDmg": 150,
+   "WD": 80,
+   "Crit": 139,
+   "AR": -32
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Yang Damage 15000, Absorb Life 30/1000, Crit Dmg 150%, Crit Rate 12000/10000, Weapon Dmg 80%. Base: Damage 9248~11417, Crit Rate base 1900/10000, Attack Rate -32, Balance 15. Requer 12 of Heavenly Immortal, Str/Dex 340. Crit = linha fixa + base.",
+  "thumb": "thumbs/7e2a1be9b71aac4b.webp"
+ },
+ {
+  "id": "cm_jade_sapphire_willow_spear",
+  "nome": "Jade Dragon's Sapphire Willow Spear",
+  "tipo": "arma",
+  "subtipo": "Spear",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_min": 6889,
+  "dano_max": 12602,
+  "ef": {
+   "YangDmg": 15000,
+   "AbsHP": 3,
+   "CritDmg": 150,
+   "WD": 80,
+   "Crit": 124.5,
+   "AR": -32
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Yang Damage 15000, Absorb Life 30/1000, Crit Dmg 150%, Crit Rate 12000/10000, Weapon Dmg 80%. Base: Damage 6889~12602, Crit Rate base 450/10000, Attack Rate -32, Balance 30. Requer 12 of Heavenly Immortal, Str/Dex 340. Crit = linha fixa + base.",
+  "thumb": "thumbs/94702ea24e9940a4.webp"
+ },
+ {
+  "id": "cm_jade_sapphire_willow_spade",
+  "nome": "Jade Dragon's Sapphire Willow Spade",
+  "tipo": "arma",
+  "subtipo": "Polearm",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_min": 6889,
+  "dano_max": 12602,
+  "ef": {
+   "YangDmg": 15000,
+   "AbsHP": 3,
+   "CritDmg": 150,
+   "WD": 80,
+   "Crit": 124.5,
+   "AR": -32
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Yang Damage 15000, Absorb Life 30/1000, Crit Dmg 150%, Crit Rate 12000/10000, Weapon Dmg 80%. Base: Damage 6889~12602, Crit Rate base 450/10000, Attack Rate -32, Balance 30. Requer 12 of Heavenly Immortal, Str/Dex 340. Crit = linha fixa + base.",
+  "thumb": "thumbs/c602ff3c852b2470.webp"
+ },
+ {
+  "id": "cm_jade_sapphire_willow_bracer",
+  "nome": "Jade Dragon's Sapphire Willow Bracers",
+  "tipo": "arma",
+  "subtipo": "Bracer",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_tipo": "ck",
+  "dano_min": 9646,
+  "dano_max": 12440,
+  "ef": {
+   "YangDmg": 15000,
+   "AbsHP": 3,
+   "CritDmg": 150,
+   "WD": 80,
+   "Crit": 134
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Yang Damage 15000, Absorb Life 30/1000, Crit Dmg 150%, Crit Rate 12000/10000, Weapon Dmg 80%. Base: CK Damage 9646~12440, Crit Rate base 1400/10000. Requer 12 of Heavenly Immortal, Wis/Dex 295. Crit = linha fixa + base.",
+  "thumb": "thumbs/f9c9e140eb26a165.webp"
+ },
+ {
+  "id": "cm_dark_sapphire_willow_sword",
+  "nome": "Dark Sapphire Willow Sword",
+  "tipo": "arma",
+  "subtipo": "Sword",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_min": 5589,
+  "dano_max": 8280,
+  "ef": {
+   "Life": 6500,
+   "Vital": 6500,
+   "CritDmg": 60,
+   "WD": 20,
+   "Crit": 64,
+   "AR": -28
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Max Life 6500, Max Vital 6500, Crit Dmg 60%, Crit Rate 5000/10000, Weapon Dmg 20%. Base: Damage 5589~8280, Crit Rate base 1400/10000, Attack Rate -28, Balance 20. Requer 12 of Heavenly Immortal, Str/Dex 240. Crit = linha fixa + base.",
+  "thumb": "thumbs/57cdff3b06c63f39.webp"
+ },
+ {
+  "id": "cm_dark_sapphire_willow_saber",
+  "nome": "Dark Sapphire Willow Saber",
+  "tipo": "arma",
+  "subtipo": "Saber",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_min": 5589,
+  "dano_max": 8280,
+  "ef": {
+   "Life": 6500,
+   "Vital": 6500,
+   "CritDmg": 60,
+   "WD": 20,
+   "Crit": 65,
+   "AR": -28
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Max Life 6500, Max Vital 6500, Crit Dmg 60%, Crit Rate 5000/10000, Weapon Dmg 20%. Base: Damage 5589~8280, Crit Rate base 1500/10000, Attack Rate -28, Balance 20. Requer 12 of Heavenly Immortal, Str/Dex 240. Crit = linha fixa + base.",
+  "thumb": "thumbs/6a8802e0226d3b39.webp"
+ },
+ {
+  "id": "cm_dark_sapphire_willow_staff",
+  "nome": "Dark Sapphire Willow Staff",
+  "tipo": "arma",
+  "subtipo": "Staff",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_min": 6258,
+  "dano_max": 7904,
+  "ef": {
+   "Life": 6500,
+   "Vital": 6500,
+   "CritDmg": 60,
+   "WD": 20,
+   "Crit": 69,
+   "AR": -28
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Max Life 6500, Max Vital 6500, Crit Dmg 60%, Crit Rate 5000/10000, Weapon Dmg 20%. Base: Damage 6258~7904, Crit Rate base 1900/10000, Attack Rate -28, Balance 15. Requer 12 of Heavenly Immortal, Str/Dex 240. Crit = linha fixa + base.",
+  "thumb": "thumbs/e25d8c1c2b9297e6.webp"
+ },
+ {
+  "id": "cm_dark_sapphire_willow_gloves",
+  "nome": "Dark Sapphire Willow Gloves",
+  "tipo": "arma",
+  "subtipo": "Gloves",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_min": 5221,
+  "dano_max": 8300,
+  "ef": {
+   "Life": 6500,
+   "Vital": 6500,
+   "CritDmg": 60,
+   "WD": 20,
+   "Crit": 64,
+   "AR": -28
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Max Life 6500, Max Vital 6500, Crit Dmg 60%, Crit Rate 5000/10000, Weapon Dmg 20%. Base: Damage 5221~8300, Crit Rate base 1400/10000, Attack Rate -28, Balance 20. Requer 12 of Heavenly Immortal, Str/Dex 195. Crit = linha fixa + base.",
+  "thumb": "thumbs/45ce45f68ac10be1.webp"
+ },
+ {
+  "id": "cm_dark_sapphire_willow_dagger",
+  "nome": "Dark Sapphire Willow Dagger",
+  "tipo": "arma",
+  "subtipo": "Dagger",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_min": 5221,
+  "dano_max": 8300,
+  "ef": {
+   "Life": 6500,
+   "Vital": 6500,
+   "CritDmg": 60,
+   "WD": 20,
+   "Crit": 64,
+   "AR": -28
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Max Life 6500, Max Vital 6500, Crit Dmg 60%, Crit Rate 5000/10000, Weapon Dmg 20%. Base: Damage 5221~8300, Crit Rate base 1400/10000, Attack Rate -28, Balance 20. Requer 12 of Heavenly Immortal, Str/Dex 195. Crit = linha fixa + base.",
+  "thumb": "thumbs/74b80d6262f85e37.webp"
+ },
+ {
+  "id": "cm_dark_sapphire_willow_axe",
+  "nome": "Dark Sapphire Willow Axe",
+  "tipo": "arma",
+  "subtipo": "Axe",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_min": 5221,
+  "dano_max": 8300,
+  "ef": {
+   "Life": 6500,
+   "Vital": 6500,
+   "CritDmg": 60,
+   "WD": 20,
+   "Crit": 64,
+   "AR": -28
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Max Life 6500, Max Vital 6500, Crit Dmg 60%, Crit Rate 5000/10000, Weapon Dmg 20%. Base: Damage 5221~8300, Crit Rate base 1400/10000, Attack Rate -28, Balance 20. Requer 12 of Heavenly Immortal, Str/Dex 195. Crit = linha fixa + base.",
+  "thumb": "thumbs/56152bb00e62ad11.webp"
+ },
+ {
+  "id": "cm_dark_sapphire_willow_wheel",
+  "nome": "Dark Sapphire Willow Wheels",
+  "tipo": "arma",
+  "subtipo": "Wheel",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_min": 6260,
+  "dano_max": 7904,
+  "ef": {
+   "Life": 6500,
+   "Vital": 6500,
+   "CritDmg": 60,
+   "WD": 20,
+   "Crit": 69,
+   "AR": -28
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Max Life 6500, Max Vital 6500, Crit Dmg 60%, Crit Rate 5000/10000, Weapon Dmg 20%. Base: Damage 6260~7904, Crit Rate base 1900/10000, Attack Rate -28, Balance 15. Requer 12 of Heavenly Immortal, Str/Dex 240. Crit = linha fixa + base.",
+  "thumb": "thumbs/5f8a23ec8da189bc.webp"
+ },
+ {
+  "id": "cm_dark_sapphire_willow_spear",
+  "nome": "Dark Sapphire Willow Spear",
+  "tipo": "arma",
+  "subtipo": "Spear",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_min": 4663,
+  "dano_max": 8725,
+  "ef": {
+   "Life": 6500,
+   "Vital": 6500,
+   "CritDmg": 60,
+   "WD": 20,
+   "Crit": 54.5,
+   "AR": -28
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Max Life 6500, Max Vital 6500, Crit Dmg 60%, Crit Rate 5000/10000, Weapon Dmg 20%. Base: Damage 4663~8725, Crit Rate base 450/10000, Attack Rate -28, Balance 30. Requer 12 of Heavenly Immortal, Str/Dex 240. Crit = linha fixa + base.",
+  "thumb": "thumbs/e5f42853feeec25d.webp"
+ },
+ {
+  "id": "cm_dark_sapphire_willow_spade",
+  "nome": "Dark Sapphire Willow Spade",
+  "tipo": "arma",
+  "subtipo": "Polearm",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_min": 4663,
+  "dano_max": 8726,
+  "ef": {
+   "Life": 6500,
+   "Vital": 6500,
+   "CritDmg": 60,
+   "WD": 20,
+   "Crit": 54.5,
+   "AR": -28
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Max Life 6500, Max Vital 6500, Crit Dmg 60%, Crit Rate 5000/10000, Weapon Dmg 20%. Base: Damage 4663~8726, Crit Rate base 450/10000, Attack Rate -28, Balance 30. Requer 12 of Heavenly Immortal, Str/Dex 240. Crit = linha fixa + base.",
+  "thumb": "thumbs/9bd3807b4830bbe1.webp"
+ },
+ {
+  "id": "cm_dark_sapphire_willow_bracer",
+  "nome": "Dark Sapphire Willow Bracers",
+  "tipo": "arma",
+  "subtipo": "Bracer",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_tipo": "ck",
+  "dano_min": 6530,
+  "dano_max": 8612,
+  "ef": {
+   "Life": 6500,
+   "Vital": 6500,
+   "CritDmg": 60,
+   "WD": 20,
+   "Crit": 64
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Max Life 6500, Max Vital 6500, Crit Dmg 60%, Crit Rate 5000/10000, Weapon Dmg 20%. Base: CK Damage 6530~8612, Crit Rate base 1400/10000. Requer 12 of Heavenly Immortal, Wis/Dex 195. Crit = linha fixa + base.",
+  "thumb": "thumbs/9742950ff1a9f14b.webp"
+ },
+ {
+  "id": "cm_glacial_sapphire_willow_sword",
+  "nome": "Glacial Sapphire Willow Sword",
+  "tipo": "arma",
+  "subtipo": "Sword",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_min": 7621,
+  "dano_max": 11224,
+  "ef": {
+   "Life": 10000,
+   "Vital": 10000,
+   "CritDmg": 100,
+   "WD": 40,
+   "Crit": 99,
+   "AR": -30
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Max Life 10000, Max Vital 10000, Crit Dmg 100%, Crit Rate 8500/10000, Weapon Dmg 40%. Base: Damage 7621~11224, Crit Rate base 1400/10000, Attack Rate -30, Balance 20. Requer 12 of Heavenly Immortal, Str/Dex 340. Crit = linha fixa + base.",
+  "thumb": "thumbs/15e1280d95eff863.webp"
+ },
+ {
+  "id": "cm_glacial_sapphire_willow_saber",
+  "nome": "Glacial Sapphire Willow Saber",
+  "tipo": "arma",
+  "subtipo": "Saber",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_min": 7621,
+  "dano_max": 11224,
+  "ef": {
+   "Life": 10000,
+   "Vital": 10000,
+   "CritDmg": 100,
+   "WD": 40,
+   "Crit": 100,
+   "AR": -30
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Max Life 10000, Max Vital 10000, Crit Dmg 100%, Crit Rate 8500/10000, Weapon Dmg 40%. Base: Damage 7621~11224, Crit Rate base 1500/10000, Attack Rate -30, Balance 20. Requer 12 of Heavenly Immortal, Str/Dex 340. Crit = linha fixa + base.",
+  "thumb": "thumbs/0d014c168bdc295d.webp"
+ },
+ {
+  "id": "cm_glacial_sapphire_willow_staff",
+  "nome": "Glacial Sapphire Willow Staff",
+  "tipo": "arma",
+  "subtipo": "Staff",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_min": 8533,
+  "dano_max": 10714,
+  "ef": {
+   "Life": 10000,
+   "Vital": 10000,
+   "CritDmg": 100,
+   "WD": 40,
+   "Crit": 104,
+   "AR": -30
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Max Life 10000, Max Vital 10000, Crit Dmg 100%, Crit Rate 8500/10000, Weapon Dmg 40%. Base: Damage 8533~10714, Crit Rate base 1900/10000, Attack Rate -30, Balance 15. Requer 12 of Heavenly Immortal, Str/Dex 340. Crit = linha fixa + base.",
+  "thumb": "thumbs/150dd6e1ccc0c79d.webp"
+ },
+ {
+  "id": "cm_glacial_sapphire_willow_gloves",
+  "nome": "Glacial Sapphire Willow Gloves",
+  "tipo": "arma",
+  "subtipo": "Gloves",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_min": 7120,
+  "dano_max": 11251,
+  "ef": {
+   "Life": 10000,
+   "Vital": 10000,
+   "CritDmg": 100,
+   "WD": 40,
+   "Crit": 99,
+   "AR": -30
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Max Life 10000, Max Vital 10000, Crit Dmg 100%, Crit Rate 8500/10000, Weapon Dmg 40%. Base: Damage 7120~11251, Crit Rate base 1400/10000, Attack Rate -30, Balance 20. Requer 12 of Heavenly Immortal, Str/Dex 295. Crit = linha fixa + base.",
+  "thumb": "thumbs/0f530d7c82eaad8b.webp"
+ },
+ {
+  "id": "cm_glacial_sapphire_willow_dagger",
+  "nome": "Glacial Sapphire Willow Dagger",
+  "tipo": "arma",
+  "subtipo": "Dagger",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_min": 7120,
+  "dano_max": 11251,
+  "ef": {
+   "Life": 10000,
+   "Vital": 10000,
+   "CritDmg": 100,
+   "WD": 40,
+   "Crit": 99,
+   "AR": -30
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Max Life 10000, Max Vital 10000, Crit Dmg 100%, Crit Rate 8500/10000, Weapon Dmg 40%. Base: Damage 7120~11251, Crit Rate base 1400/10000, Attack Rate -30, Balance 20. Requer 12 of Heavenly Immortal, Str/Dex 295. Crit = linha fixa + base.",
+  "thumb": "thumbs/a99040f4b6e65622.webp"
+ },
+ {
+  "id": "cm_glacial_sapphire_willow_axe",
+  "nome": "Glacial Sapphire Willow Axe",
+  "tipo": "arma",
+  "subtipo": "Axe",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_min": 7120,
+  "dano_max": 11251,
+  "ef": {
+   "Life": 10000,
+   "Vital": 10000,
+   "CritDmg": 100,
+   "WD": 40,
+   "Crit": 99,
+   "AR": -30
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Max Life 10000, Max Vital 10000, Crit Dmg 100%, Crit Rate 8500/10000, Weapon Dmg 40%. Base: Damage 7120~11251, Crit Rate base 1400/10000, Attack Rate -30, Balance 20. Requer 12 of Heavenly Immortal, Str/Dex 295. Crit = linha fixa + base.",
+  "thumb": "thumbs/6a4f0faa270aa9aa.webp"
+ },
+ {
+  "id": "cm_glacial_sapphire_willow_wheel",
+  "nome": "Glacial Sapphire Willow Wheels",
+  "tipo": "arma",
+  "subtipo": "Wheel",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_min": 8537,
+  "dano_max": 10714,
+  "ef": {
+   "Life": 10000,
+   "Vital": 10000,
+   "CritDmg": 100,
+   "WD": 40,
+   "Crit": 104,
+   "AR": -30
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Max Life 10000, Max Vital 10000, Crit Dmg 100%, Crit Rate 8500/10000, Weapon Dmg 40%. Base: Damage 8537~10714, Crit Rate base 1900/10000, Attack Rate -30, Balance 15. Requer 12 of Heavenly Immortal, Str/Dex 340. Crit = linha fixa + base.",
+  "thumb": "thumbs/f5a56443c351aaff.webp"
+ },
+ {
+  "id": "cm_glacial_sapphire_willow_spear",
+  "nome": "Glacial Sapphire Willow Spear",
+  "tipo": "arma",
+  "subtipo": "Spear",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_min": 6359,
+  "dano_max": 11827,
+  "ef": {
+   "Life": 10000,
+   "Vital": 10000,
+   "CritDmg": 100,
+   "WD": 40,
+   "Crit": 89.5,
+   "AR": -30
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Max Life 10000, Max Vital 10000, Crit Dmg 100%, Crit Rate 8500/10000, Weapon Dmg 40%. Base: Damage 6359~11827, Crit Rate base 450/10000, Attack Rate -30, Balance 30. Requer 12 of Heavenly Immortal, Str/Dex 340. Crit = linha fixa + base.",
+  "thumb": "thumbs/c3fd7d4b231bfbc5.webp"
+ },
+ {
+  "id": "cm_glacial_sapphire_willow_spade",
+  "nome": "Glacial Sapphire Willow Spade",
+  "tipo": "arma",
+  "subtipo": "Polearm",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_min": 6359,
+  "dano_max": 11827,
+  "ef": {
+   "Life": 10000,
+   "Vital": 10000,
+   "CritDmg": 100,
+   "WD": 40,
+   "Crit": 89.5,
+   "AR": -30
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Max Life 10000, Max Vital 10000, Crit Dmg 100%, Crit Rate 8500/10000, Weapon Dmg 40%. Base: Damage 6359~11827, Crit Rate base 450/10000, Attack Rate -30, Balance 30. Requer 12 of Heavenly Immortal, Str/Dex 340. Crit = linha fixa + base.",
+  "thumb": "thumbs/937e498b76ac6b0b.webp"
+ },
+ {
+  "id": "cm_glacial_sapphire_willow_bracer",
+  "nome": "Glacial Sapphire Willow Bracers",
+  "tipo": "arma",
+  "subtipo": "Bracer",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_tipo": "ck",
+  "dano_min": 8904,
+  "dano_max": 11674,
+  "ef": {
+   "Life": 10000,
+   "Vital": 10000,
+   "CritDmg": 100,
+   "WD": 40,
+   "Crit": 99
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas fixas: Max Life 10000, Max Vital 10000, Crit Dmg 100%, Crit Rate 8500/10000, Weapon Dmg 40%. Base: CK Damage 8904~11674, Crit Rate base 1400/10000. Requer 12 of Heavenly Immortal, Wis/Dex 295. Crit = linha fixa + base.",
+  "thumb": "thumbs/4d6b5dbfbfff13c9.webp"
+ },
+ {
+  "id": "cm_10s_ring_eternal_nine_tail_fox",
+  "nome": "Ring of Eternal Nine-Tail Fox [10s]",
+  "tipo": "Relic",
+  "set": "cm_set_10s",
+  "ef": {
+   "AtkSpd": 120,
+   "Cooldown": 50,
+   "DmgFlat": 22000,
+   "CKDmgFlat": 22000,
+   "Crit": 180
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Relic (não pode usar 2 iguais); aceita Sealed Item Option.",
+  "thumb": "thumbs/58bd3fcca3fb5027.webp"
+ },
+ {
+  "id": "cm_10s_face_shaped_demonized_orb",
+  "nome": "Face-shaped Demonized Orb [10s]",
+  "tipo": "Relic",
+  "set": "cm_set_10s",
+  "ef": {
+   "Attr": 180,
+   "Life": 25000,
+   "CritDmg": 185,
+   "AbsHP": 11,
+   "CKDef": 30400
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Relic (não pode usar 2 iguais); aceita Sealed Item Option. Absorb Life 110/1000.",
+  "thumb": "thumbs/39901caf2ee46da8.webp"
+ },
+ {
+  "id": "cm_10s_beads_of_double_smasher",
+  "nome": "Beads of Double Smasher [10s]",
+  "tipo": "Relic",
+  "set": "cm_set_10s",
+  "ef": {
+   "Attr": 270,
+   "Res": 505,
+   "Life": 32000,
+   "CritDef": 170,
+   "LifePct": 65
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Relic (não pode usar 2 iguais); aceita Sealed Item Option. 'Max. Life increases by 65%' → LifePct 65.",
+  "thumb": "thumbs/9ef7955289c1720a.webp"
+ },
+ {
+  "id": "cm_10s_tophat_black_witch_goku",
+  "nome": "Top-hat of Black Witch Goku [10s]",
+  "tipo": "Relic",
+  "set": "cm_set_10s",
+  "ef": {
+   "WD": 300,
+   "DmgFlat": 29000,
+   "CKDmgFlat": 29000,
+   "Crit": 100,
+   "CritDmg": 130
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Relic (não pode usar 2 iguais); aceita Sealed Item Option.",
+  "thumb": "thumbs/31d1ffbaa64d130b.webp"
  }
 ]
