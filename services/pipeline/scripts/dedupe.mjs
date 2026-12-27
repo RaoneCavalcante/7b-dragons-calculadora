@@ -32,7 +32,8 @@ export function classificar(item, indice, { temThumb = false, efAlternativos = [
     return { acao: "novo" };
   }
   // Compara no mesmo nível de referência de refino/scroll; nível diferente também é conflito (precisa de revisão).
-  const formas = [["canonica", item.ef], ...efAlternativos.filter(Boolean).map(ef => ["opcoes+scroll", ef])];
+  // Cada alternativa é um ef (rótulo "opcoes+scroll") ou [rótulo, ef].
+  const formas = [["canonica", item.ef], ...efAlternativos.filter(Boolean).map(a => Array.isArray(a) ? a : ["opcoes+scroll", a]).filter(a => a[1])];
   for (const c of cands) {
     const mesmoNivel = (c.refino_ref ?? null) === (item.refino_ref ?? null) && (c.scroll_ref ?? null) === (item.scroll_ref ?? null);
     const forma = mesmoNivel && formas.find(([, ef]) => efIguais(ef, c.ef));

@@ -686,5 +686,12 @@
  "bag.porTipo": "Tipo",
  "bag.porModelo": "Modelo",
  "bag.ordemForca": "Mais forte à esquerda (dano que o item acrescenta)",
- "ct.analise": "Análise do agente: {data}"
+ "ct.analise": "Análise do agente: {data}",
+ "ln.addRuna": "+ Adicionar linha de runa",
+ "ln.addAdicao": "+ Adicionar linha [Addition]",
+ "ln.editar": "Editar",
+ "ln.vistas": "Vistas no jogo",
+ "ln.outras": "Outras opções",
+ "ln.notaRuna": "As Option Switch Runes são sorteadas em cada arma. Copie opção, grau e valor do seu tooltip.",
+ "ln.notaAdicao": "O [Addition] é sorteado no refino (por volta de +10 a +13) e pode ser trocado com item de cash. Copie do seu tooltip."
 }

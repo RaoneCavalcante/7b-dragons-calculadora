@@ -79,3 +79,16 @@ body.arrastando #tip,body.arrastando #eqpop{display:none!important}
 #edl[hidden]{display:none}   /* .cap define display: sem isto o atributo hidden não esconde o Baixar quando downloads = null */
 .lres{background:var(--s2);border-radius:14px;padding:10px 14px;font-weight:700;font-size:13.5px}
 @media (max-width:760px){.lrow{grid-template-columns:44px minmax(0,1fr)}.lpv{width:44px;height:44px}.lact{grid-column:1/-1;justify-content:flex-end}.lact .cap.sm,.lact .x.sm{min-height:44px}.lact .x.sm{width:44px}.bar .cap{min-height:44px}.lenv .cap{min-height:44px;width:100%}}
+
+/* [Chi Kung] (rótulo amarelo, texto oliva), [Addition] laranja, [High End] amarelo, runas: rótulo amarelo + texto vermelho (como no jogo) */
+.gcl .gh{color:#ffe14a}
+.gc .lnb{margin:2px 0}
+.gc .lnh{margin:4px 0 0;color:#ffd23c;font-size:13px}.gc .lnh span{color:#ffd23c}
+.gc .lncs{display:flex;flex-direction:column;gap:0}
+.gcl.lna li,.lna .lnc{color:#ff9a3c}.gcl.lnr li,.lnr .lnc{color:#ff5a4f}.lnr .lnl{color:#ffd23c}
+.lnc{display:block;width:100%;text-align:left;background:transparent;border:0;border-radius:4px;padding:1px 0;margin:0;min-height:22px;font:inherit;font-size:13px;line-height:1.3;white-space:normal;cursor:pointer;overflow-wrap:anywhere}
+.lnc:hover,.lnc.on{background:#1d140a;box-shadow:0 0 0 3px #1d140a,0 0 0 4px #6a4a2a}
+.lnc.vz{color:var(--mu)!important;border:1px dashed #3a3d44;border-radius:999px;text-align:center;min-height:34px;margin-top:4px;padding:4px 10px}
+.lned{margin:8px 0}
+@media (max-width:760px){.lnc,#eqpop .lnc{min-height:44px}.lnc.vz{min-height:44px}}
+.lned .sledh{grid-template-columns:minmax(0,1fr) auto}.lned .sledh small{grid-column:1/-1;grid-row:2;color:var(--mu)}

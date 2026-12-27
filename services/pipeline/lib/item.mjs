@@ -60,5 +60,8 @@ export function montarItem(x, { contribuicaoId, catalogoSets = {}, prefixo = "cm
     for (const [k, v] of Object.entries(m.efOpcoes)) efCompleto[k] = Math.round(((efCompleto[k] || 0) + v) * 1e6) / 1e6;
     if (wdScroll) efCompleto.WD = Math.round(((efCompleto.WD || 0) + wdScroll) * 1e6) / 1e6;
   }
-  return { item, set, setId, problemas, semRegra: [...m.semRegra, ...semRegraSet], efCompleto };
+  // C4: forma "com scroll" (C2 + WD do scroll, sem as runas). É como a arma do pacote base fica desde que as
+  //  Option Switch Runes passaram a ser da build de cada jogador (26/12/2026).
+  const efScroll = wdScroll ? { ...m.ef, WD: Math.round(((m.ef.WD || 0) + wdScroll) * 1e6) / 1e6 } : null;
+  return { item, set, setId, problemas, semRegra: [...m.semRegra, ...semRegraSet], efCompleto, efScroll };
 }

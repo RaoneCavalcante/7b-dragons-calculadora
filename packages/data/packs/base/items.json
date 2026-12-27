@@ -12,12 +12,10 @@
    "Life": 15000,
    "Vital": 15000,
    "Crit": 150,
-   "CritDmg": 210,
-   "CritDef": 20,
-   "AR": -28,
-   "Drop": 16
+   "CritDmg": 180,
+   "AR": -28
   },
-  "nota": "Weapon Dmg 180% + 20% do +2 (medido). Base 8.266~15.122 +101.450 (refino). Opções: Max/Min Weapon Dmg +25/20%, Phys Dmg +20%. Skill Flaming Sunlight Spear."
+  "nota": "Weapon Dmg 180% + 20% do +2 (medido). Base 8.266~15.122 +101.450 (refino). As 6 Option Switch Runes do print (Crit Dmg 30%, Drop 16%, Crit Def 20%, Max/Min Weapon Dmg 25/20%, Physical Damage 20%) são de cada jogador: ficam no campo de runas. Skill Flaming Sunlight Spear."
  },
  {
   "id": "sword",
@@ -45,13 +43,14 @@
    "CKDef": 225,
    "CKAR": 750,
    "CKDmgPct2": 15,
-   "LifePct": 10,
-   "BodyRes": 70,
-   "PvpDef": 1.5,
    "Dodge": 10,
    "LifeMed": 876,
    "CKDmgMed": 6970
-  }
+  },
+  "high_end": {
+   "PvpDef": 1.5
+  },
+  "nota": "Linhas [Addition] e [High End] separadas (26/12/2026): [Addition] é de cada jogador (editável no refino); [High End] (PVP) 150/10000 só no +15."
  },
  {
   "id": "ds_jacket",
@@ -69,11 +68,12 @@
    "CKDef": 750,
    "VitalPct": 15,
    "VitalMed": 295,
-   "CKCritDodge": 15,
-   "ARPct": 10,
-   "BodyRes": 70,
+   "CKCritDodge": 15
+  },
+  "high_end": {
    "PvpDef": 1.5
-  }
+  },
+  "nota": "Linhas [Addition] e [High End] separadas (26/12/2026): [Addition] é de cada jogador (editável no refino); [High End] (PVP) 150/10000 só no +15."
  },
  {
   "id": "ds_pants",
@@ -84,17 +84,19 @@
   "orn": "roupa",
   "ef": {
    "Attr": 300,
-   "PvpDef": 31.5,
+   "PvpDef": 30,
    "Def": 14000,
    "CritDmg": 80,
    "Crit": 100,
    "CKDef": 600,
    "Life": 1500,
    "Vital": 1500,
-   "CKCritDodge": 15,
-   "Con": 20,
-   "YangDmg": 70
-  }
+   "CKCritDodge": 15
+  },
+  "high_end": {
+   "PvpDef": 1.5
+  },
+  "nota": "Linhas [Addition] e [High End] separadas (26/12/2026): [Addition] é de cada jogador (editável no refino); [High End] (PVP) 150/10000 só no +15."
  },
  {
   "id": "ds_boots",
@@ -110,11 +112,12 @@
    "Attr": 200,
    "CritDef": 175,
    "CKDef": 375,
-   "CKDodge": 1500,
-   "AbsHP": 1,
-   "WDflat": 160,
+   "CKDodge": 1500
+  },
+  "high_end": {
    "PvpDef": 1.5
-  }
+  },
+  "nota": "Linhas [Addition] e [High End] separadas (26/12/2026): [Addition] é de cada jogador (editável no refino); [High End] (PVP) 150/10000 só no +15."
  },
  {
   "id": "ds_wrist",
@@ -131,11 +134,12 @@
    "CKBalance": 50,
    "CKDef": 150,
    "Crit": 15,
-   "Wis": 15,
-   "CKARPct": 10,
-   "BodyRes": 70,
+   "Wis": 15
+  },
+  "high_end": {
    "PvpDef": 1.5
-  }
+  },
+  "nota": "Linhas [Addition] e [High End] separadas (26/12/2026): [Addition] é de cada jogador (editável no refino); [High End] (PVP) 150/10000 só no +15."
  },
  {
   "id": "xmas_deco",

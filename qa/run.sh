@@ -12,6 +12,7 @@ roda qa/tip/pw_tip.py
 roda qa/i18n/pw_i18n.py
 roda qa/contrib/pw_contrib.py --sem-shots
 roda qa/limpar/pw_limpar.py
+roda qa/linhas/pw_linhas.py
 if [ "${1:-}" = "--rapido" ]; then roda qa/visual/pw_visual.py --only 1600 --lang en; roda qa/visual/pw_visual.py --only 390 --lang en
 else roda qa/visual/pw_visual.py; roda qa/v14/pw_v14.py; roda qa/modal/pw_modal.py; roda qa/rev/pw_rev.py; roda qa/parity/pw_parity.py; fi
 [ $falhas -eq 0 ] && echo "QA: tudo verde" || echo "QA: $falhas suíte(s) com falha"

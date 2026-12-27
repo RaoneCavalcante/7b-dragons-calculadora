@@ -1,0 +1,14 @@
+[
+ {
+  "id": "ep_11",
+  "nome": "Nirvana Epithet",
+  "ef": {
+   "CritDmg": 150,
+   "CritDef": 100,
+   "Crit": 100,
+   "Life": 30000,
+   "Drop": 250
+  },
+  "nota": "Print do jogo (26/12/2026): Damage increases by 150% on Critical Hit; Critical Defense increases by 100%; Critical Rate increases by 10000/10000; Maximum Life increases by 30000; Increased every Item Drop Rate by 250%. Substitui o registro sem atributos do pacote base."
+ }
+]

@@ -686,5 +686,12 @@
  "bag.porTipo": "Tipo",
  "bag.porModelo": "Modelo",
  "bag.ordemForca": "Más fuerte a la izquierda (daño que añade el ítem)",
- "ct.analise": "Análisis del agente: {data}"
+ "ct.analise": "Análisis del agente: {data}",
+ "ln.addRuna": "+ Añadir línea de runa",
+ "ln.addAdicao": "+ Añadir línea [Addition]",
+ "ln.editar": "Editar",
+ "ln.vistas": "Vistas en el juego",
+ "ln.outras": "Otras opciones",
+ "ln.notaRuna": "Las Option Switch Runes se sortean en cada arma. Copia opción, grado y valor de tu tooltip.",
+ "ln.notaAdicao": "El [Addition] se sortea al refinar (entre +10 y +13 aprox.) y se puede cambiar con un ítem de cash. Cópialo de tu tooltip."
 }

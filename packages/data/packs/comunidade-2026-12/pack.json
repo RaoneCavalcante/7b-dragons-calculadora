@@ -17,5 +17,8 @@
  },
  "ornamentos": {
   "$arquivo": "ornaments.json"
+ },
+ "epithets": {
+  "$arquivo": "epithets.json"
  }
 }

@@ -1,0 +1,44 @@
+// Option Switch Runes (arma), [Addition] (roupas) e [High End] (+15): o que soma, onde e quando.
+import { criarRequire, DIR_API } from "./shim.mjs";
+const require = criarRequire(); const P = DIR_API + "/";
+const Catalogo = require(P + "catalog.js"), M = require(P + "engine3.js");
+const cat = Catalogo.criarCatalogo([require(P + "data3.js"), require(P + "pesquisa3.js")]);
+let falhas = 0, n = 0; const ok = (c, msg) => { n++; console.log(c ? "  ✔" : "  ✖", msg); if (!c) falhas++; };
+const BASE = { attr:{ Str:0, Ess:0, Wis:0, Con:0, Dex:0 }, Life:0, Vital:-12 };
+const Z = () => ({ Str:Array(10).fill(0), Ess:Array(10).fill(0), Wis:Array(10).fill(0), Con:Array(10).fill(0), Dex:Array(10).fill(0) });
+const B = (x = {}) => M.sanearBuild({ v:3, nivel:252, chi:{ Str:8, Ess:8, Wis:8, Con:8, Dex:8 }, slots:{}, orn:{}, elixir:Z(), band:{}, guardian:{ pet:"none", skills:[] }, comrade:{ Res:[0,0,0,0] }, refino:{}, scroll:{}, ...x }, cat).build;
+const r = b => M.calcular(b, cat, BASE).r;
+
+// Runas
+const semR = B({ slots:{ arma:"spear" } }), comR = B({ slots:{ arma:"spear" }, runas:{ arma:{ lines:[{ opt:"crit_dmg", grade:"medium", val:30 }, { opt:"drop", grade:"highest", val:16 }] } } });
+ok(Math.abs(r(comR).CritDmg - r(semR).CritDmg - 30) < 1e-9, "runa Crit Dmg 30% soma 30 no Crit Dmg");
+ok(comR.runas.arma.lines.length === 2 && comR.runas.arma.lines[0].grade === "medium", "runas guardam opção, grau e valor");
+const sete = B({ slots:{ arma:"spear" }, runas:{ arma:{ lines:Array(8).fill({ opt:"str", grade:"low", val:5 }) } } });
+ok(sete.runas.arma.lines.length === M.RUNA_MAX, "no máximo 6 runas");
+ok(!B({ slots:{ Hat:"ds_hat" }, runas:{ Hat:{ lines:[{ opt:"str", val:5 }] } } }).runas, "roupa não tem runas");
+ok(!B({ runas:{ arma:{ lines:[{ opt:"str", val:5 }] } } }).runas, "sem arma equipada, as runas saem");
+const absl = B({ slots:{ arma:"spear" }, runas:{ arma:{ lines:[{ opt:"abs_life", grade:"low", val:15 }] } } });
+ok(Math.abs(r(absl).AbsHP - r(semR).AbsHP - 1.5) < 1e-9, "Absorb Life 15‰ = 1,5% (fator 0,1)");
+ok(M.RUNA_CONHECIDO["phys_pct|high"] === 35 && M.RUNA_CONHECIDO["drop|highest"] === 16, "valores vistos nos prints ficam na tabela");
+
+// [Addition]
+const ad = B({ slots:{ Pants:"ds_pants" }, refino:{ Pants:15 }, adicao:{ Pants:{ lines:[{ opt:"con", val:20 }, { opt:"yang_dmg", val:70 }, { opt:"str", val:9 }] } } });
+ok(ad.adicao.Pants.lines.length === 2 && !("grade" in ad.adicao.Pants.lines[0]), "[Addition]: 2 linhas, sem grau");
+ok(!B({ slots:{ arma:"spear" }, adicao:{ arma:{ lines:[{ opt:"con", val:20 }] } } }).adicao, "arma não tem [Addition]");
+const sAd = B({ slots:{ Pants:"ds_pants" }, refino:{ Pants:15 } });
+ok(r(ad).Life > r(sAd).Life, `[Addition] Con +20 entra no cálculo (Life ${r(sAd).Life} → ${r(ad).Life})`);
+
+// [High End]
+const he15 = B({ slots:{ Hat:"ds_hat" }, refino:{ Hat:15 } }), he14 = B({ slots:{ Hat:"ds_hat" }, refino:{ Hat:14 } });
+ok(Math.abs(r(he15).PvpDef - r(he14).PvpDef - 1.5) < 1e-9, "[High End] PVP 150/10000 só no +15");
+ok(cat.item("ds_pants").ef.PvpDef === 30 && cat.item("ds_pants").high_end.PvpDef === 1.5, "Pants: PvP roxo 30 + [High End] 1,5");
+
+// Troca, mover e limpar
+let b = B({ slots:{ arma:"spear", Hat:"ds_hat" }, runas:{ arma:{ lines:[{ opt:"str", grade:"low", val:5 }] } }, adicao:{ Hat:{ lines:[{ opt:"life_pct", val:10 }] } } });
+ok(!M.equipar(b, cat, "arma", "sword").build.runas, "trocar a arma apaga as runas da anterior");
+ok(!M.equipar(b, cat, "Hat", null).build.adicao, "tirar a roupa apaga o [Addition]");
+ok(!M.limparBuild(b, "ref").adicao && M.limparBuild(b, "ref").runas, "vassourinha Refine apaga [Addition], não as runas");
+ok(!M.limparBuild(b, "armas").runas, "vassourinha Armas leva as runas");
+ok(!M.limparBuild(b, "tudo").runas && !M.limparBuild(b, "tudo").adicao, "vassourinha Tudo zera runas e [Addition]");
+console.log(falhas ? `\n${falhas} FALHA(S) de ${n}` : `\nTODOS OS ${n} TESTES PASSARAM`);
+process.exit(falhas ? 1 : 0);

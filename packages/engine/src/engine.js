@@ -73,6 +73,24 @@ const Motor3 = (() => {
   const SELADO = Object.fromEntries(SELADO_LISTA.map(([id, en, unid, chave, cat, cap, pad, fator]) => [id, { id, en, unid, chave, cat, cap, pad, fator:fator || 1 }]));
   // Chaves que só valem em combate (r.combate). Inclui as mesmas chaves vindas de itens/conjuntos (ex.: set Demon-faced, Yin Damage %).
   const COMBATE_CHAVES = ["YinDmgPct", "YangDmgPct", "SoulDmgPct", "BodyDmgPct", "DmgVsHuman", "DmgVsBeast", "ExpDay", "ExpNight", "MinWDPct", "MaxWDPct"];
+  // ---------- Option Switch Runes (arma) e [Addition] (roupas) ----------
+  // Runas: até 6 linhas sorteadas na arma, com grau (Lowest..Highest); trocam com item de cash (Option Exchange).
+  // [Addition]: 2 linhas sorteadas na roupa ao refinar (entre +10 e +13); também trocam com item de cash.
+  // Usam a mesma lista de opções do Sealed, mais as que só apareceram nelas. Valores vistos nos prints do jogo; o resto o jogador digita.
+  const OPC_EXTRA = [["crit_def", "Critical Defense", "%", "CritDef", "c", 500, 20], ["wd_flat", "Weapon Damage", "", "WDflat", "c", 5000, 160], ["yang_dmg", "Yang Damage", "", "YangDmg", "c", 100000, 70]];
+  const OPCOES = { ...SELADO, ...Object.fromEntries(OPC_EXTRA.map(([id, en, unid, chave, cat, cap, pad, fator]) => [id, { id, en, unid, chave, cat, cap, pad, fator:fator || 1 }])) };
+  const OPCOES_LISTA = [...SELADO_LISTA.map(x => x[0]), ...OPC_EXTRA.map(x => x[0])];
+  const RUNA_MAX = 6, ADICAO_MAX = 2;
+  const temRunas = slot => slot === "arma";
+  const temAdicao = slot => ["Hat", "Jacket", "Pants", "Boots", "Wristbands"].includes(slot);
+  // Vistos: Dark Soul Spear (+18) e Dark Soul Dagger.
+  const RUNA_CONHECIDO = { "crit_dmg|medium":30, "drop|highest":16, "crit_def|medium":20, "max_wd|low":25, "min_wd|lowest":20, "phys_pct|lowest":20, "phys_pct|high":35,
+    "str|lowest":22, "con|low":27, "wis|lowest":22, "abs_life|low":15, "soul_pct|lowest":20 };
+  // Vistos no Dragon Slayer +15 (Hat, Jacket, Pants, Boots, Wristbands): opção → valor.
+  const ADICAO_VISTO = { life_pct:10, res_body:70, ar_pct:10, ck_rate:10, con:20, yang_dmg:70, abs_life:10, wd_flat:160 };
+  const LINHAS_CAMPO = { runas:{ max:RUNA_MAX, ok:temRunas, grau:true }, adicao:{ max:ADICAO_MAX, ok:temAdicao, grau:false } };
+  // Efeito das linhas de um slot (‰ × 0,1 = %).
+  function efLinhas(lines, max) { const ef = {}; (Array.isArray(lines) ? lines : []).slice(0, max).forEach(l => { const o = l && OPCOES[l.opt]; const v = o ? num(l.val) * o.fator : 0; if (v) ef[o.chave] = (ef[o.chave] || 0) + v; }); return ef; }
   // Máximo de slots selados de um slot da build: o do item (catálogo) vence; senão o que o jogador informou; senão desconhecido (null).
   const seladoMax = (build, cat, slot) => { if (!temSelado(slot)) return 0; const it = cat && cat.item(build?.slots?.[slot]); const m = it && Number.isInteger(it.sealed_max) ? it.sealed_max : build?.sealed?.[slot]?.max; return Number.isInteger(m) ? m : null; };
   // Quanto cada ponto de atributo gera. Medido em dois pontos:
@@ -192,6 +210,8 @@ const Motor3 = (() => {
       if (it.set) { pecasSet[it.set] ||= new Set(); if (pecasSet[it.set].has(it.id)) avisos.push(`"${it.nome}" está equipado mais de uma vez; para o conjunto conta como 1 peça.`); pecasSet[it.set].add(it.id); contagem[it.set] = pecasSet[it.set].size; }
     }
     const refino = estadoRefino(build, cat);
+    // [High End]: linha da roupa que só existe com refino +15.
+    for (const e of refino) { if (e.slot === "arma") continue; const it = cat.item(slots[e.slot]); if (it && it.high_end && (e.nivel ?? 0) >= 15) add(`[High End] ${it.nome}`, it.high_end, 1, e.slot, { k:"high_end", nome:it.nome, slot:e.slot }); }
     for (const e of refino) { avisos.push(...e.avisos); add(`Refino ${e.slot} (+${e.ref ?? "?"} → +${e.nivel ?? "?"}${e.slot === "arma" ? `, scroll +${e.scroll}` : ""})`, e.delta, 1, e.slot, { k:"ref", slot:e.slot, ref:e.ref, nivel:e.nivel, scroll:e.slot === "arma" ? e.scroll : null }); }
     const setsAtivos = [];
     for (const sid in contagem) {
@@ -214,6 +234,15 @@ const Motor3 = (() => {
       const mx = seladoMax(build, cat, slot), ef = {};
       sd.lines.slice(0, mx === null ? SELADO_MAX : mx).forEach(l => { const o = l && SELADO[l.opt]; const v = o ? num(l.val) * o.fator : 0; if (v) { ef[o.chave] = (ef[o.chave] || 0) + v; selado[o.chave] = (selado[o.chave] || 0) + v; } });
       add(`Sealed Extension ${it.nome}`, ef, 1, slot, { k:"sealed", nome:it.nome, slot });
+    }
+    // Option Switch Runes (arma) e [Addition] (roupas): somam como linha de item, só no slot certo.
+    for (const campo in LINHAS_CAMPO) {
+      const C = LINHAS_CAMPO[campo];
+      for (const slot in (build[campo] || {})) {
+        if (!slotOk[slot] || !C.ok(slot)) continue;
+        const it = cat.item(slots[slot]), ef = efLinhas(build[campo][slot]?.lines, C.max);
+        add(`${campo === "runas" ? "Option Switch Runes" : "[Addition]"} ${it.nome}`, ef, 1, slot, { k:campo, nome:it.nome, slot });
+      }
     }
     const ep = cat.epithet(build.epithet); if (ep && ep.ef) add(`Epithet ${ep.nome}`, ep.ef);
     for (const bid in (build.band || {})) { const b = cat.band.find(x => x.id === bid), q = Math.max(0, Math.min(5, Math.round(num(build.band[bid])))); if (b && q) add(`Band ${b.nome} ×${q}`, b.ef, q); }
@@ -315,18 +344,19 @@ const Motor3 = (() => {
     for (const s in b.scroll) { if (s !== "arma") { delete b.scroll[s]; continue; } b.scroll[s] = clampScroll(b.scroll[s]); }
     for (const s in b.orn) { const q = ORN_QTD[s] || 0; if (b.orn[s].length > q) { b.orn[s] = b.orn[s].slice(0, q); avisos.push(`Ornamentos de ${s} limitados a ${q}.`); } }
     if (b.guardian?.skills?.length > 2) { b.guardian.skills = b.guardian.skills.slice(0, 2); avisos.push("Pet: só 2 skills ativas."); }
-    sanearSelado(b, cat, avisos);
+    sanearSelado(b, cat, avisos); sanearLinhas(b, cat, avisos);
     return { build:b, avisos };
   }
   // Define item num slot. Ao trocar de item, zera ornamentos e refino escolhidos daquele slot (volta ao nível de referência do novo item).
   function equipar(build, cat, slot, itemId) {
     const b = JSON.parse(JSON.stringify(build));
     b.slots ||= {}; b.orn ||= {}; b.refino ||= {}; b.scroll ||= {};
-    if (!itemId) { delete b.slots[slot]; delete b.orn[slot]; delete b.refino[slot]; if (b.sealed) delete b.sealed[slot]; if (slot === "arma") delete b.scroll.arma; return { ok:true, build:b }; }
+    const semLinhas = () => { for (const c in LINHAS_CAMPO) { if (b[c]) { delete b[c][slot]; if (!Object.keys(b[c]).length) delete b[c]; } } };
+    if (!itemId) { delete b.slots[slot]; delete b.orn[slot]; delete b.refino[slot]; if (b.sealed) delete b.sealed[slot]; semLinhas(); if (slot === "arma") delete b.scroll.arma; return { ok:true, build:b }; }
     const it = cat.item(itemId);
     if (!it) return { ok:false, msg:`Item "${itemId}" não existe.`, build };
     if (CAT && !CAT.slotAceita(slot, it)) return { ok:false, msg:`"${it.nome}" não cabe no slot ${slot}.`, build };
-    if (b.slots[slot] !== itemId) { delete b.orn[slot]; delete b.refino[slot]; if (b.refTipo) delete b.refTipo[slot]; if (b.sealed) delete b.sealed[slot]; if (slot === "arma") delete b.scroll.arma; }
+    if (b.slots[slot] !== itemId) { delete b.orn[slot]; delete b.refino[slot]; if (b.refTipo) delete b.refTipo[slot]; if (b.sealed) delete b.sealed[slot]; semLinhas(); if (slot === "arma") delete b.scroll.arma; }
     b.slots[slot] = itemId;
     return { ok:true, build:b };
   }
@@ -366,7 +396,7 @@ const Motor3 = (() => {
     const id = b.slots[de]; if (!id || de === para) return { ok:!!id, build:b };
     const outro = b.slots[para];
     if (!CAT.slotAceita(para, cat.item(id)) || (outro && !CAT.slotAceita(de, cat.item(outro)))) return { ok:false, msg:"naoCabe", build };
-    for (const k of ["slots", "orn", "refino", "refTipo", "sealed"]) { if (!b[k]) continue; const a = b[k][de], c = b[k][para]; delete b[k][de]; delete b[k][para]; if (a !== undefined) b[k][para] = a; if (c !== undefined) b[k][de] = c; }
+    for (const k of ["slots", "orn", "refino", "refTipo", "sealed", "runas", "adicao"]) { if (!b[k]) continue; const a = b[k][de], c = b[k][para]; delete b[k][de]; delete b[k][para]; if (a !== undefined) b[k][para] = a; if (c !== undefined) b[k][de] = c; }
     return { ok:true, build:b, troca:!!outro };
   }
   function definirRefino(build, slot, nivel, scroll) {
@@ -432,6 +462,31 @@ const Motor3 = (() => {
     if (Object.keys(out).length) b.sealed = out; else delete b.sealed;
     return b;
   }
+  // Runas/[Addition] da build: { slot: { lines:[{ opt, grade?, val }] } }. Opção desconhecida sai; valor 0..teto;
+  //  só nos slots que têm a mecânica (runas: arma; [Addition]: 5 roupas); no máximo 6 / 2 linhas.
+  function sanearLinhas(b, cat, avisos = []) {
+    const obj = x => x && typeof x === "object" && !Array.isArray(x);
+    for (const campo in LINHAS_CAMPO) {
+      if (b[campo] === undefined) continue;
+      if (!obj(b[campo])) { delete b[campo]; continue; }
+      const C = LINHAS_CAMPO[campo], out = {}, nome = campo === "runas" ? "Option Switch Runes" : "[Addition]";
+      for (const slot in b[campo]) {
+        const sd = b[campo][slot]; if (!obj(sd)) continue;
+        if (!C.ok(slot)) { avisos.push(`${nome} ${slot}: este slot não tem ${nome}; linhas removidas.`); continue; }
+        if (cat && !b.slots?.[slot]) continue;
+        const ls = (Array.isArray(sd.lines) ? sd.lines : []).filter(l => obj(l) && OPCOES[l.opt]).map(l => {
+          const op = OPCOES[l.opt]; let v = lerNumero(l.val); if (!Number.isFinite(v)) v = 0;
+          const v0 = v; v = Math.max(0, Math.min(op.cap, Math.round(v * 100) / 100));
+          if (v !== v0) avisos.push(`${nome} ${slot}: ${op.en} ${v0} ajustado para ${v}.`);
+          return C.grau ? { opt:op.id, grade:SELADO_GRAUS.includes(l.grade) ? l.grade : null, val:v } : { opt:op.id, val:v };
+        });
+        if (ls.length > C.max) avisos.push(`${nome} ${slot}: ${ls.length} linhas; o máximo é ${C.max}.`);
+        if (ls.length) out[slot] = { lines:ls.slice(0, C.max) };
+      }
+      if (Object.keys(out).length) b[campo] = out; else delete b[campo];
+    }
+    return b;
+  }
   // Saneamento único de qualquer build que entra na interface (carregar, importar, "usar simulação como atual").
   // Nunca lança exceção. Retorna { build, avisos }. Com `cat`, também passa por normalizarBuild (slots/ornamentos).
   function sanearBuild(build, cat) {
@@ -473,7 +528,7 @@ const Motor3 = (() => {
     for (const s in b.slots) if (typeof b.slots[s] !== "string" || !b.slots[s]) delete b.slots[s];
     for (const s in b.orn) b.orn[s] = Array.isArray(b.orn[s]) ? b.orn[s].map(x => typeof x === "string" ? x : "") : [];
     if (b.refTipo !== undefined && !obj(b.refTipo)) delete b.refTipo;
-    sanearSelado(b, null, avisos);
+    sanearSelado(b, null, avisos); sanearLinhas(b, null, avisos);
     if (cat) { const r = normalizarBuild(b, cat); return { build:r.build, avisos:[...avisos, ...r.avisos] }; }
     return { build:b, avisos };
   }
@@ -564,28 +619,30 @@ const Motor3 = (() => {
   const LIMPAR_GRUPOS = [...Object.keys(LIMPAR_SLOTS), "epithet", "orn", "ref", "chi", "elixir", "yysb", "pet", "band", "tudo"];
   function limparBuild(build, grupo) {
     const b = sanearBuild(build).build;
-    const tirar = lst => lst.forEach(s => { delete b.slots[s]; delete b.orn[s]; delete b.refino[s]; delete b.scroll[s]; if (b.refTipo) delete b.refTipo[s]; if (b.sealed) delete b.sealed[s]; });
+    const tirar = lst => lst.forEach(s => { delete b.slots[s]; delete b.orn[s]; delete b.refino[s]; delete b.scroll[s]; if (b.refTipo) delete b.refTipo[s]; if (b.sealed) delete b.sealed[s]; if (b.runas) delete b.runas[s]; if (b.adicao) delete b.adicao[s]; });
+    const enxugar = () => { for (const c of ["sealed", "runas", "adicao"]) if (b[c] && !Object.keys(b[c]).length) delete b[c]; };
     const zeraChi = () => { for (const a of ATRIBUTOS) b.chi[a] = CHI_MIN; };
     const zeraElixir = () => { for (const a of ATRIBUTOS) { b.elixir[a] = Array(10).fill(0); b.elixirP[a] = Array(10).fill(false); } };
     if (LIMPAR_SLOTS[grupo]) tirar(LIMPAR_SLOTS[grupo]);
     else if (grupo === "epithet") b.epithet = "";
     else if (grupo === "orn") b.orn = {};
-    else if (grupo === "ref") { b.refino = {}; b.scroll = {}; delete b.refTipo; }
+    else if (grupo === "ref") { b.refino = {}; b.scroll = {}; delete b.refTipo; delete b.adicao; }
     else if (grupo === "chi") zeraChi();
     else if (grupo === "elixir") zeraElixir();
     else if (grupo === "yysb") b.comrade = { ...b.comrade, Res:[0, 0, 0, 0] };
     else if (grupo === "pet") b.guardian = { pet:"none", skills:[] };
     else if (grupo === "band") b.band = {};
     else if (grupo === "tudo") {
-      tirar(Object.keys(b.slots)); b.slots = {}; b.orn = {}; b.refino = {}; b.scroll = {}; delete b.refTipo; delete b.sealed;
+      tirar(Object.keys(b.slots)); b.slots = {}; b.orn = {}; b.refino = {}; b.scroll = {}; delete b.refTipo; delete b.sealed; delete b.runas; delete b.adicao;
       b.epithet = ""; zeraChi(); zeraElixir(); b.comrade = { Res:[0, 0, 0, 0] }; b.guardian = { pet:"none", skills:[] }; b.band = {};
     } else throw new Error("grupo de limpeza desconhecido: " + grupo);
+    enxugar();
     return b;
   }
   // O que um grupo limparia agora (para desligar o botão quando não há nada).
   function temParaLimpar(build, grupo) { try { return JSON.stringify(limparBuild(build, grupo)) !== JSON.stringify(sanearBuild(build).build); } catch { return false; } }
 
-  return { SEM_SELADO, temSelado, REF_MAX_ARMA, REF_MAX_ROUPA, SCROLL_MAX, refMax, SELADO_CONHECIDO, SELADO, SELADO_LISTA, SELADO_GRAUS, SELADO_MAX, COMBATE_CHAVES, seladoMax, sanearSelado, chiTotalNivel, ELIXIR_MAX, ELIXIR_MIN, PREMIUM_MAX, NIVEL_MAX, CHI_MIN, CHI_MAX, COMRADE_MAX, REF_ARMA_DANO, lerNumero, lerInt, sanearBuild, limparBuild, temParaLimpar, forcaItem, FORCA_TOPO, LIMPAR_SLOTS, LIMPAR_GRUPOS, TELAC_CHAVES, TELAC_MAX, sanearTelaC, fotoDe, baseComTelaC, distribuirTotal, TOTAL_MIN, TOTAL_MAX,
+  return { SEM_SELADO, temSelado, REF_MAX_ARMA, REF_MAX_ROUPA, SCROLL_MAX, refMax, SELADO_CONHECIDO, SELADO, SELADO_LISTA, SELADO_GRAUS, SELADO_MAX, COMBATE_CHAVES, seladoMax, sanearSelado, chiTotalNivel, ELIXIR_MAX, ELIXIR_MIN, PREMIUM_MAX, NIVEL_MAX, CHI_MIN, CHI_MAX, COMRADE_MAX, REF_ARMA_DANO, lerNumero, lerInt, sanearBuild, sanearLinhas, efLinhas, OPCOES, OPCOES_LISTA, RUNA_MAX, ADICAO_MAX, RUNA_CONHECIDO, ADICAO_VISTO, temRunas, temAdicao, limparBuild, temParaLimpar, forcaItem, FORCA_TOPO, LIMPAR_SLOTS, LIMPAR_GRUPOS, TELAC_CHAVES, TELAC_MAX, sanearTelaC, fotoDe, baseComTelaC, distribuirTotal, TOTAL_MIN, TOTAL_MAX,
     ATRIBUTOS, RES, LIMITES, REFINAVEIS, ORN_QTD, EFEITOS, CONV, CONV_N0, convPara, efOrn, linhasAtivas, valorTabela,
     coletar, calcular, calibrar, calibrarCatalogo, estadoRefino, normalizarBuild, equipar, slotsDoItem, escolherSlot, proximoVazio, moverSlot, definirRefino, diferenca, simularTroca, contribuicoes };
 })();

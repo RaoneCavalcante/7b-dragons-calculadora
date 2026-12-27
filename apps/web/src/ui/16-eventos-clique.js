@@ -7,11 +7,11 @@ document.addEventListener("click", e => {
   // Clique fora do cartão flutuante (e fora dos slots) fecha, mesmo fixo. Modais e o aviso não contam como "fora".
   if (pop && tg.isConnected && !tg.closest("#eqpop, .cell[data-slot], #veu, #toast")) fecharPop();
   if (!tg.closest("#modal") && cxClick(tg)) return;
-  if (!tg.closest("#modal") && slClick(tg)) return;
+  if (!tg.closest("#modal") && (slClick(tg) || lnClick(tg))) return;
   const c = tg.closest(".cell[data-slot]");
   if (c) { const s = c.dataset.slot, temItem = !!cat.item(estado.sim.slots?.[s]);
     const aberto = pop && pop.slot === s && pop.modo !== "hover" && pop.modo !== "foco";
-    if (!pop || pop.slot !== s) { slEd = null; rfEd = null; if (ornAlvo?.onde === "det") ornAlvo = null; }
+    if (!pop || pop.slot !== s) { slEd = null; lnEd = null; rfEd = null; if (ornAlvo?.onde === "det") ornAlvo = null; }
     if (temItem && aberto && sel === s) { sel = null; fecharPop(); salvar(); render(); return; }   // 2º clique no mesmo slot fecha
     sel = temItem ? s : (sel === s ? null : s);
     if (temItem) { clearTimeout(popTimer); pop = { slot:s, modo:!ptrFino.matches ? "toque" : e.detail === 0 ? "teclado" : "click" }; } else fecharPop();

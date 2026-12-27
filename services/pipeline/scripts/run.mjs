@@ -80,7 +80,7 @@ export async function concluir({ db, trabalho, raiz, agora, runId, cfg, auditori
     if (extracao?.legivel !== false) for (const x of extracao?.itens || []) {
       const m = montarItem(x, { contribuicaoId: id, catalogoSets: indice.sets, prefixo: cfg.pacote.prefixoItem });
       const baixa = (x.confianca ?? 1) < cfg.confiancaMinima || m.problemas.length;
-      const c = baixa ? { acao: "conflito", diferencas: [{ chave: "leitura", lido: `confiança ${x.confianca ?? "?"}`, catalogo: m.problemas.join("; ") || null }] } : classificar(m.item, indice, { temThumb: !!x.icone, efAlternativos: [m.efCompleto] });
+      const c = baixa ? { acao: "conflito", diferencas: [{ chave: "leitura", lido: `confiança ${x.confianca ?? "?"}`, catalogo: m.problemas.join("; ") || null }] } : classificar(m.item, indice, { temThumb: !!x.icone, efAlternativos: [["scroll", m.efScroll], m.efCompleto] });
       let thumb = null;
       if (x.icone && ["novo", "melhoria_thumb"].includes(c.acao)) {
         const img = fs.readFileSync(path.join(dir, x.imagem || contrib.imagens[0].arquivo));

@@ -686,5 +686,12 @@
  "bag.porTipo": "Type",
  "bag.porModelo": "Model",
  "bag.ordemForca": "Strongest on the left (damage the item adds)",
- "ct.analise": "Agent analysis: {data}"
+ "ct.analise": "Agent analysis: {data}",
+ "ln.addRuna": "+ Add rune line",
+ "ln.addAdicao": "+ Add [Addition] line",
+ "ln.editar": "Edit",
+ "ln.vistas": "Seen in game",
+ "ln.outras": "Other options",
+ "ln.notaRuna": "Option Switch Runes are rolled per weapon. Copy option, grade and value from your tooltip.",
+ "ln.notaAdicao": "[Addition] rolls when refining (around +10 to +13) and can be swapped with a cash item. Copy it from your tooltip."
 }

@@ -30,12 +30,12 @@ document.addEventListener("wheel", e => { const t = e.target; if (t.matches?.("i
 // Ao entrar num campo numérico, seleciona o conteúdo (digitar já substitui) — só se nada foi digitado ainda.
 document.addEventListener("focusin", e => { const t = e.target; if (!t.matches?.("[data-chi],[data-pel],[data-cxedv],[data-cxtotal],[data-nivel],[data-com],[data-slval]")) return; const v0 = t.value; setTimeout(() => { if (document.activeElement === t && t.value === v0) t.select?.(); }, 0); });
 addEventListener("resize", () => { if (ui.ativo === "eq" && colsBag() !== colsCache) renderBau(); });
-document.addEventListener("input", e => { if (e.target.dataset?.ornbusca !== undefined) { ornBusca = e.target.value; render(); return; } if (e.target.dataset?.slbusca !== undefined) { slBusca = e.target.value; render(); return; } if (e.target.id === "busca") { busca = e.target.value; const pos = e.target.selectionStart; renderBau(); const i = $("#busca"); i.focus(); i.setSelectionRange(pos, pos); } });
+document.addEventListener("input", e => { if (e.target.dataset?.ornbusca !== undefined) { ornBusca = e.target.value; render(); return; } if (e.target.dataset?.slbusca !== undefined) { slBusca = e.target.value; render(); return; } if (e.target.dataset?.lnbusca !== undefined) { lnBusca = e.target.value; render(); return; } if (e.target.id === "busca") { busca = e.target.value; const pos = e.target.selectionStart; renderBau(); const i = $("#busca"); i.focus(); i.setSelectionRange(pos, pos); } });
 document.addEventListener("change", async e => {
   const th = e.target.dataset?.thumb;
   if (th && e.target.files[0]) { const d = await reduzir(e.target.files[0]); if (!d) return toast(t("comum.imgFalhou")); const r = Catalogo.definirThumb(meuPacote(), th, d); if (!r.ok) return toast(r.msg); recarregarCatalogo(); salvar(); render(); toast(t("mn.miniSalva")); }
   const d = e.target.dataset || {};
-  if (!e.target.closest("#modal")) { adiarRender = ptrPress; let feito; try { feito = slChange(e.target) || cxChange(e.target); } finally { adiarRender = false; } if (feito) return; }
+  if (!e.target.closest("#modal")) { adiarRender = ptrPress; let feito; try { feito = slChange(e.target) || lnChange(e.target) || cxChange(e.target); } finally { adiarRender = false; } if (feito) return; }
   if (e.target.id === "arq" && e.target.files[0]) { importar(await e.target.files[0].text()); e.target.value = ""; }
 });
 document.addEventListener("keydown", e => {
@@ -50,6 +50,7 @@ document.addEventListener("keydown", e => {
   if (e.key === "Escape" && pop && !(e.target.closest?.("#eqpop") && popFixo())) { e.preventDefault(); return fecharPop(true); }
   if (!e.target.closest?.("#modal") && cxKey(e)) return;
   if (e.key === "Escape" && !$("#tip").hidden) return esconderTip(true);
+  if (e.key === "Escape" && lnEd && e.target.closest?.(".lnb")) { const { campo, slot, i } = lnEd; lnEd = null; render(); [...document.querySelectorAll(`[data-lncap="${campo}"][data-slot="${slot}"][data-i="${i}"]`)].find(x => x.offsetParent)?.focus(); return; }
   if (e.key === "Escape" && slEd && e.target.closest?.(".sl")) { const s = slEd.slot, i = slEd.i; slEd = null; render(); [...document.querySelectorAll(`[data-slcap="${s}"][data-i="${i}"]`)].find(x => x.offsetParent)?.focus(); return; }
   if (e.key === "Escape" && e.target.closest?.(".gdet")) {   // cartão do item equipado: Esc fecha a busca de ornamento / o atalho de refino
     if (ornAlvo?.onde === "det") { const k = ornAlvo; ornAlvo = null; render(); [...document.querySelectorAll(`.gdet [data-ofu="${k.slot}"][data-i="${k.i}"]`)].find(x => x.offsetParent)?.focus(); return; }

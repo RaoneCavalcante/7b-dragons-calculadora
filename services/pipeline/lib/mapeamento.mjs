@@ -21,6 +21,8 @@
 //      scroll no ef. Para não virar conflito, o dedupe compara a leitura nas DUAS formas: canônica (C2) e
 //      "completa" (C2 + opções [grau] mapeadas + SCROLL_WD[scroll_ref]). Bate com qualquer uma → duplicado.
 //      Isso não muda nenhum dado existente.
+//  C4. Desde 26/12/2026 as Option Switch Runes ficam na build de cada jogador, então a arma do pacote base guarda só
+//      C2 + WD do scroll. O dedupe também compara essa forma ("scroll").
 
 const N = "([+-]?[\\d.,]+)";
 const num = s => Number(String(s).replace(/,/g, ""));

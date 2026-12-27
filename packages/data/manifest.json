@@ -154,12 +154,14 @@
    "arquivos": [
     "packs/comunidade-2026-12/sets.json",
     "packs/comunidade-2026-12/items.json",
-    "packs/comunidade-2026-12/ornaments.json"
+    "packs/comunidade-2026-12/ornaments.json",
+    "packs/comunidade-2026-12/epithets.json"
    ],
    "contagem": {
     "itens": 43,
     "ornamentos": 4,
-    "sets": 4
+    "sets": 4,
+    "epithets": 1
    }
   }
  ]

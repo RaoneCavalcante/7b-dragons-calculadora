@@ -24,6 +24,9 @@ const G_LINHA = {
   Str:v => `Strength increases by ${gN(v)}`, Ess:v => `Essence increases by ${gN(v)}`, Wis:v => `Wisdom increases by ${gN(v)}`, Con:v => `Constitution increases by ${gN(v)}`, Dex:v => `Dexterity increases by ${gN(v)}`,
   YinRes:v => `Yin Resistance increases by ${gN(v)}`, YangRes:v => `Yang Resistance increases by ${gN(v)}`, SoulRes:v => `Soul Resistance increases by ${gN(v)}`, BodyRes:v => `Body Resistance increases by ${gN(v)}`,
   MinWD:v => `Min Weapon Damage increases by ${gN(v)}`, MaxWD:v => `Max Weapon Damage increases by ${gN(v)}`,
+  MinWDPct:v => `Min Weapon Damage increases by ${gN(v)}%`, MaxWDPct:v => `Max Weapon Damage increases by ${gN(v)}%`, PhysDmgPct:v => `Physical Damage increases by ${gN(v)}%`,
+  YinDmgPct:v => `Yin Damage increases by ${gN(v)}%`, YangDmgPct:v => `Yang Damage increases by ${gN(v)}%`, SoulDmgPct:v => `Soul Damage increases by ${gN(v)}%`, BodyDmgPct:v => `Body Damage increases by ${gN(v)}%`,
+  CKDmgPct:v => `Chi Kung Damage increases by ${gN(v)}%`, DefPct:v => `Defense increases by ${gN(v)}%`, WDflat:v => `Weapon Damage increases by ${gN(v)}`, Gold:v => `Gold Drop Rate increases by ${gN(v)}%`,
 };
 // Linhas internas da calculadora ("medido, oculto") não existem no tooltip do jogo.
 const gLinha = (k, v) => /Med$/.test(k) ? null : G_LINHA[k] ? G_LINHA[k](v) : `${efNome(k)} ${v > 0 ? "+" : ""}${fmt(v, 2)}`;
@@ -91,16 +94,19 @@ function cartaoItem(it, ctx = {}) {
   // Roupa: as linhas do refino ([Chi Kung]/[Physical], "valor × nível") ficam depois da linha do tipo, como no jogo.
   const rl = Catalogo.ORDEM_ROUPAS.includes(it.tipo) && it.refino_linhas && it.refino_linhas.por_nivel ? it.refino_linhas : null;
   const efP = rl ? Object.fromEntries(Object.entries(it.ef || {}).filter(([k]) => !(k in rl.por_nivel))) : it.ef;
-  const rotRl = rl ? (rl.tipo === "phys" ? "[Physical]" : "[Chi Kung]") : "";
+  const rotRl = rl ? ((rf?.er?.tipo || rl.tipo) === "phys" ? "[Physical]" : "[Chi Kung]") : "";
   const linRef = rl ? Object.keys(rl.por_nivel).filter(k => k in (it.ef || {})).map(k => { const v = rf && rf.er ? rl.por_nivel[k] * rf.nv : it.ef[k]; const l = v ? gLinha(k, v) : null; return l ? `<li class="gy">${rotRl} ${esc(l)}</li>` : ""; }).join("") : "";
   const proprio = `<ul class="gcl">${gLis(efP, cor)}</ul>`;
+  // [High End]: linha do +15 (amarela quando o refino chega a +15; cinza antes).
+  const heOn = rf ? (rf.er ? rf.nv : it.refino_ref ?? 0) >= 15 : false;
+  const he = it.high_end && Catalogo.ORDEM_ROUPAS.includes(it.tipo) ? Object.entries(it.high_end).map(([k, v]) => { const l = gLinha(k, v); return l ? `<li class="${heOn ? "gh" : "gi"}">[High End] ${esc(l)}</li>` : ""; }).join("") : "";
   const verde = cj.verde ? `<ul class="gcl">${cj.verde}</ul>` : "";
   const ciano = cj.ciano ? `<ul class="gcl">${cj.ciano}</ul>` : "";
   const ed = edita && rf && rf.er && rfEd === slotEq ? gRefEditor(slotEq, rf) : "";
   const corpo = (it.tipo === "Relic" || it.tipo === "Belonging")
     ? `${verde}${tipoLn}${proprio}${gSelado(it, slotEq, edita)}`
-    : it.tipo === "arma" ? `${proprio}${tipoLn}${ed}${dano}${gOrnamentos(it, slotEq, edita)}`
-    : `${proprio}${verde}${tipoLn}${ed}${linRef ? `<ul class="gcl">${linRef}</ul>` : ""}${ciano}${gOrnamentos(it, slotEq, edita)}`;
+    : it.tipo === "arma" ? `${proprio}${linhasHTML("runas", it, slotEq, edita)}${tipoLn}${ed}${dano}${gOrnamentos(it, slotEq, edita)}`
+    : `${proprio}${verde}${tipoLn}${ed}${linRef ? `<ul class="gcl">${linRef}</ul>` : ""}${linhasHTML("adicao", it, slotEq, edita)}${he ? `<ul class="gcl">${he}</ul>` : ""}${ciano}${gOrnamentos(it, slotEq, edita)}`;
   return `<div class="gc" data-gc="${esc(it.id)}"><div class="gch">${thumb(it, "ic gic")}<b class="gcn">${esc(nomeCurto(it.nome))}</b>${fechar ? `<button class="x sm gx" data-act="${fechar}" aria-label="${t("comum.fechar")}">×</button>` : ""}</div>
     ${corpo}${cj.pecas}</div>`;
 }

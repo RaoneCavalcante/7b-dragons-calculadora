@@ -150,7 +150,7 @@ ok(Catalogo.validarPacote(est6.pacotes[0]).ok && est6.pacotes[0].itens[0].tipo =
 const cat6 = Catalogo.criarCatalogo([BASEPKG, ...est6.pacotes]);
 const r6a = M.calcular(est6.atual, cat6, base).r;
 ok(cat6.epithet("abyssal").nome === "Abyssal (editado)" && Math.abs(r6a.Crit - (rRef.Crit - 199)) < 1e-9, "edições antigas do usuário continuam valendo (epithet editado)");
-ok(Math.abs(M.calcular({ ...est6.atual, chi:BASEPKG.calibracao.build.chi }, cat, base).r.CKDmg - rRef.CKDmg) < 1e-9, "build antiga sem campo refino = nível de referência (Chi ausente = 0, então informado aqui)");
+ok(Math.abs(M.calcular({ ...est6.atual, chi:BASEPKG.calibracao.build.chi, runas:BASEPKG.calibracao.build.runas, adicao:BASEPKG.calibracao.build.adicao }, cat, base).r.CKDmg - rRef.CKDmg) < 1e-9, "build antiga sem campo refino = nível de referência (Chi, runas e [Addition] ausentes, então informados aqui)");
 Catalogo.definirThumb(est6.pacotes[0], "spear", "data:image/png;base64,iVBORw0KGgo=");
 ok(Catalogo.criarCatalogo([BASEPKG, ...est6.pacotes]).item("spear").thumb.startsWith("data:image/png"), "definirThumb grava miniatura no pacote do usuário");
 ok(!Catalogo.definirThumb(est6.pacotes[0], "spear", "https://x/y.png").ok, "miniatura externa recusada");

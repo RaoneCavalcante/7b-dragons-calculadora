@@ -5,17 +5,17 @@
 // Fixo: com a busca de ornamento, o atalho de refino ou o editor da Sealed Extension abertos, só fecha ao terminar,
 // no ×, no Esc ou com clique fora.
 let pop = null, popSobre = false, popTimer = 0, popSemFoco = false, popAlvo = null, popTroca = 0;
-const popFixo = () => !!pop && ((ornAlvo?.onde === "det" && ornAlvo.slot === pop.slot) || rfEd === pop.slot || (!!slEd && slEd.slot === pop.slot));
+const popFixo = () => !!pop && ((ornAlvo?.onde === "det" && ornAlvo.slot === pop.slot) || rfEd === pop.slot || (!!slEd && slEd.slot === pop.slot) || (!!lnEd && lnEd.slot === pop.slot));
 const popCelula = s => [...document.querySelectorAll(`.cell[data-slot="${s}"]`)].find(x => x.offsetParent);
 function popHTML(slot) {
   const it = cat.item(estado.sim.slots?.[slot]); if (!it) return "";
   return `${cartaoItem(it, { slotEq:slot, edita:true, fechar:"popx" })}
     <div class="gcb"><label class="cap ghost sm file">${t("det.miniatura")}<input type="file" accept="image/*" data-thumb="${it.id}"></label><button class="cap ghost sm" data-tirar="${slot}">${t("comum.desequipar")}</button>${it._pacote === "custom" ? `<button class="cap ghost sm" data-edit="${esc(it.id)}">${t("comum.editar")}</button>` : ""}</div>`;
 }
-function abrirPop(slot, modo) { clearTimeout(popTimer); if (pop && pop.slot !== slot) { slEd = null; rfEd = null; if (ornAlvo?.onde === "det") ornAlvo = null; } pop = { slot, modo }; renderPop(true); }
+function abrirPop(slot, modo) { clearTimeout(popTimer); if (pop && pop.slot !== slot) { slEd = null; lnEd = null; rfEd = null; if (ornAlvo?.onde === "det") ornAlvo = null; } pop = { slot, modo }; renderPop(true); }
 function fecharPop(foco) {
   clearTimeout(popTimer); clearTimeout(popTroca); popAlvo = null; if (!pop) return; const s = pop.slot;
-  if (ornAlvo?.onde === "det") ornAlvo = null; if (rfEd === s) rfEd = null; if (slEd?.slot === s) slEd = null;
+  if (ornAlvo?.onde === "det") ornAlvo = null; if (rfEd === s) rfEd = null; if (slEd?.slot === s) slEd = null; if (lnEd?.slot === s) lnEd = null;
   pop = null; popSobre = false;
   const el = $("#eqpop"); if (el) { el.hidden = true; el.innerHTML = ""; }
   document.querySelectorAll(".cell.popon").forEach(c => c.classList.remove("popon"));

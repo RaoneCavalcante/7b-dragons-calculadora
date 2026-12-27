@@ -686,5 +686,12 @@
  "bag.porTipo": "Loại",
  "bag.porModelo": "Mẫu",
  "bag.ordemForca": "Mạnh nhất bên trái (sát thương vật phẩm thêm vào)",
- "ct.analise": "Tác tử phân tích: {data}"
+ "ct.analise": "Tác tử phân tích: {data}",
+ "ln.addRuna": "+ Thêm dòng rune",
+ "ln.addAdicao": "+ Thêm dòng [Addition]",
+ "ln.editar": "Sửa",
+ "ln.vistas": "Đã thấy trong game",
+ "ln.outras": "Tùy chọn khác",
+ "ln.notaRuna": "Option Switch Runes được quay ngẫu nhiên trên mỗi vũ khí. Chép tùy chọn, cấp và giá trị từ tooltip của bạn.",
+ "ln.notaAdicao": "[Addition] được quay khi tinh luyện (khoảng +10 đến +13) và có thể đổi bằng vật phẩm cash. Chép từ tooltip của bạn."
 }

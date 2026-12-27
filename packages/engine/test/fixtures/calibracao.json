@@ -794,6 +794,104 @@
    },
    "scroll": {
     "arma": 2
+   },
+   "runas": {
+    "arma": {
+     "lines": [
+      {
+       "opt": "crit_dmg",
+       "grade": "medium",
+       "val": 30
+      },
+      {
+       "opt": "drop",
+       "grade": "highest",
+       "val": 16
+      },
+      {
+       "opt": "crit_def",
+       "grade": "medium",
+       "val": 20
+      },
+      {
+       "opt": "max_wd",
+       "grade": "low",
+       "val": 25
+      },
+      {
+       "opt": "phys_pct",
+       "grade": "lowest",
+       "val": 20
+      },
+      {
+       "opt": "min_wd",
+       "grade": "lowest",
+       "val": 20
+      }
+     ]
+    }
+   },
+   "adicao": {
+    "Hat": {
+     "lines": [
+      {
+       "opt": "life_pct",
+       "val": 10
+      },
+      {
+       "opt": "res_body",
+       "val": 70
+      }
+     ]
+    },
+    "Jacket": {
+     "lines": [
+      {
+       "opt": "ar_pct",
+       "val": 10
+      },
+      {
+       "opt": "res_body",
+       "val": 70
+      }
+     ]
+    },
+    "Pants": {
+     "lines": [
+      {
+       "opt": "con",
+       "val": 20
+      },
+      {
+       "opt": "yang_dmg",
+       "val": 70
+      }
+     ]
+    },
+    "Boots": {
+     "lines": [
+      {
+       "opt": "abs_life",
+       "val": 10
+      },
+      {
+       "opt": "wd_flat",
+       "val": 160
+      }
+     ]
+    },
+    "Wristbands": {
+     "lines": [
+      {
+       "opt": "ck_rate",
+       "val": 10
+      },
+      {
+       "opt": "res_body",
+       "val": 70
+      }
+     ]
+    }
    }
   },
   "tela": {
