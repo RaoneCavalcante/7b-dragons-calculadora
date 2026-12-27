@@ -54,3 +54,4 @@ Atualizado em 27/12/2026. Confirmados por print até agora: Dragon Slayer, [Myst
 | [True] Black Dragon<br><small>Dragon Eye Ring; Heart Orb; Heartguard Pendant; Seal (Yin) — faltam Seals Yang/Body/Soul</small> | 7 | 2 peças → 3 linhas | 3 |
 | [Ultimate] Azure Dragon (Orb + Scroll) | 2 | 2 peças → 5 linhas | 5 |
 | Vajra of Enlightenment (bônus, peça única) | 1 | 1 peça → 4 linhas | 4 |
+| Heroic Azure Waves / Heroic Crimson Flame<br><small>Heroic Mantle; Heroic Ring; amuletos/talismãs de clã (faltam cadastrar)</small> | 3? | 3 peças → 16 linhas (hipótese) | 16 |

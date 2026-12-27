@@ -1327,5 +1327,41 @@
    "CritDef": 150
   },
   "nota": "8th Anniversary (fev/2024). Print do dono (27/12/2026): linhas próprias (Relic) WD 200%, P/CK Dmg 10000, Life 30000, All Res 3000, Crit Def 150%; a caixa de cima (Crit 15000/10000, Crit Dmg 250%, Crit Def 250%, WD 150%, P/CK Dmg 20000) é o conjunto Orb + Scroll. Requer Humble Master 6."
+ },
+ {
+  "id": "ek_heroic_ring_of_azure_waves",
+  "_mesclar": true,
+  "set": "cm_set_heroic_azure_waves",
+  "ef": {
+   "Vital": 20000,
+   "CritDmg": 120,
+   "CritDef": 120,
+   "Cooldown": 30,
+   "Drop": 150
+  },
+  "nota": "Corrigido pelo print do dono (27/12/2026): faltavam Maximum Vital Energy 20000 e Reduce Skill Cooldown 30%. Belonging Items (Cash), requer 12 of Heavenly Immortal, Sealed Extension 6/6."
+ },
+ {
+  "id": "ek_heroic_mantle_of_azure_waves",
+  "_mesclar": true,
+  "set": "cm_set_heroic_azure_waves"
+ },
+ {
+  "id": "ek_heroic_ring_of_crimson_flame",
+  "_mesclar": true,
+  "set": "cm_set_heroic_crimson_flame",
+  "ef": {
+   "Vital": 20000,
+   "CritDmg": 120,
+   "CritDef": 120,
+   "Cooldown": 30,
+   "Drop": 150
+  },
+  "nota": "Corrigido pelo print do dono (27/12/2026): faltavam Maximum Vital Energy 20000 e Reduce Skill Cooldown 30%. Belonging Items (Cash), requer 12 of Heavenly Immortal, Sealed Extension 6/6."
+ },
+ {
+  "id": "ek_heroic_mantle_of_crimson_flame",
+  "_mesclar": true,
+  "set": "cm_set_heroic_crimson_flame"
  }
 ]

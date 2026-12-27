@@ -672,5 +672,123 @@
   ],
   "ativacao_pendente": true,
   "nota": "Print do Scroll (27/12/2026): caixa compartilhada pelas 2 peças, linhas cinza. Antes estava somada dentro de cada peça (contava 2× com as duas). Ativação peça a peça a confirmar."
+ },
+ "cm_set_heroic_azure_waves": {
+  "nome": "Heroic Azure Waves",
+  "categoria": "belonging",
+  "ativacao": {
+   "3": 16
+  },
+  "linhas": [
+   {
+    "Attr": 300
+   },
+   {
+    "Res": 2500
+   },
+   {
+    "CKDmgFlat": 15000
+   },
+   {
+    "MoveSpd": 100
+   },
+   {
+    "CKCrit": 180
+   },
+   {
+    "PvpOffset": 50
+   },
+   {
+    "CritDef": 180
+   },
+   {
+    "CritDmg": 180
+   },
+   {
+    "AtkSpd": 100
+   },
+   {
+    "Cooldown": 50
+   },
+   {
+    "PvpDmgDown": 60
+   },
+   {
+    "AbsHP": 8
+   },
+   {
+    "AbsVE": 8
+   },
+   {
+    "WD": 150
+   },
+   {
+    "CC": 40
+   },
+   {
+    "YYSB": 3000
+   }
+  ],
+  "ativacao_pendente": true,
+  "nota": "Print do Heroic Ring of Azure Waves (27/12/2026), linhas cinza. O conjunto lista Heroic Mantle, Heroic Ring e 6 amuletos/talismãs de clã (Heavenly Demon, Sacred Flower, Brotherhood, Wu-Tang, Shaolin, Beggar) — provavelmente só 1 amuleto por personagem. Hipótese provisória: 3 peças acendem tudo; os amuletos ainda não estão cadastrados. \"Chi Kung Critical Rate 18000/10000\" ainda não entra no cálculo."
+ },
+ "cm_set_heroic_crimson_flame": {
+  "nome": "Heroic Crimson Flame",
+  "categoria": "belonging",
+  "ativacao": {
+   "3": 16
+  },
+  "linhas": [
+   {
+    "Attr": 300
+   },
+   {
+    "Res": 2500
+   },
+   {
+    "DmgFlat": 15000
+   },
+   {
+    "MoveSpd": 100
+   },
+   {
+    "Crit": 180
+   },
+   {
+    "PvpOffset": 50
+   },
+   {
+    "CritDef": 180
+   },
+   {
+    "CritDmg": 180
+   },
+   {
+    "AtkSpd": 100
+   },
+   {
+    "Cooldown": 50
+   },
+   {
+    "PvpDmgDown": 60
+   },
+   {
+    "AbsHP": 8
+   },
+   {
+    "AbsVE": 8
+   },
+   {
+    "WD": 150
+   },
+   {
+    "CC": 40
+   },
+   {
+    "YYSB": 3000
+   }
+  ],
+  "ativacao_pendente": true,
+  "nota": "Print do Heroic Ring of Crimson Flame (27/12/2026), linhas cinza. O conjunto lista Heroic Mantle, Heroic Ring e 6 amuletos/talismãs de clã (Heavenly Demon, Sacred Flower, Brotherhood, Wu-Tang, Shaolin, Beggar) — provavelmente só 1 amuleto por personagem. Hipótese provisória: 3 peças acendem tudo; os amuletos ainda não estão cadastrados."
  }
 }
