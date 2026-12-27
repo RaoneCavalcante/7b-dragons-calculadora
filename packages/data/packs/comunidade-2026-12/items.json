@@ -838,5 +838,70 @@
   "high_end": {
    "PvpDef": 1.5
   }
+ },
+ {
+  "id": "dz26_sea_bis_jacket",
+  "_mesclar": true,
+  "refino_linhas": {
+   "tipo": "ck",
+   "por_nivel": {
+    "CKDef": 50,
+    "VitalPct": 1,
+    "CKCritDodge": 1
+   },
+   "fonte": "print do jacket +15 (26/12/2026) ÷ 15"
+  },
+  "high_end": {
+   "PvpDef": 1.5
+  }
+ },
+ {
+  "id": "dz26_sea_bis_pants",
+  "_mesclar": true,
+  "refino_linhas": {
+   "tipo": "ck",
+   "por_nivel": {
+    "CKDef": 40,
+    "Life": 100,
+    "Vital": 100,
+    "CKCritDodge": 1
+   },
+   "fonte": "print do pants +15 (26/12/2026) ÷ 15"
+  },
+  "high_end": {
+   "PvpDef": 1.5
+  }
+ },
+ {
+  "id": "dz26_sea_bis_wrist",
+  "_mesclar": true,
+  "refino_linhas": {
+   "tipo": "ck",
+   "por_nivel": {
+    "CKDef": 10,
+    "Crit": 1,
+    "Wis": 1
+   },
+   "fonte": "print do wrist +15 (26/12/2026) ÷ 15"
+  },
+  "high_end": {
+   "PvpDef": 1.5
+  }
+ },
+ {
+  "id": "dz26_sea_bis_boots",
+  "_mesclar": true,
+  "refino_linhas": {
+   "tipo": "ck",
+   "por_nivel": {
+    "CKDef": 25,
+    "MoveSpd": 1,
+    "CKDodge": 100
+   },
+   "fonte": "print do boots +15 (26/12/2026) ÷ 15"
+  },
+  "high_end": {
+   "PvpDef": 1.5
+  }
  }
 ]

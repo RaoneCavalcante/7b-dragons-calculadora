@@ -87,7 +87,7 @@ const Motor3 = (() => {
   const RUNA_CONHECIDO = { "crit_dmg|medium":30, "drop|highest":16, "crit_def|medium":20, "max_wd|low":25, "min_wd|lowest":20, "phys_pct|lowest":20, "phys_pct|high":35,
     "str|lowest":22, "con|low":27, "wis|lowest":22, "abs_life|low":15, "soul_pct|lowest":20 };
   // Vistos no Dragon Slayer +15 (Hat, Jacket, Pants, Boots, Wristbands): opção → valor.
-  const ADICAO_VISTO = { all_attr:10, life_pct:10, res_body:70, ar_pct:10, ck_rate:10, con:20, yang_dmg:70, abs_life:10, wd_flat:160 };
+  const ADICAO_VISTO = { all_attr:10, str:20, life_pct:10, vital_pct:10, res_yin:70, abs_vital:10, res_body:70, ar_pct:10, ck_rate:10, con:20, yang_dmg:70, abs_life:10, wd_flat:160 };
   const LINHAS_CAMPO = { runas:{ max:RUNA_MAX, ok:temRunas, grau:true }, adicao:{ max:ADICAO_MAX, ok:temAdicao, grau:false } };
   // Efeito das linhas de um slot (‰ × 0,1 = %).
   function efLinhas(lines, max) { const ef = {}; (Array.isArray(lines) ? lines : []).slice(0, max).forEach(l => { const o = l && OPCOES[l.opt]; const v = o ? num(l.val) * o.fator : 0; if (v) ef[o.chave] = (ef[o.chave] || 0) + v; }); return ef; }
