@@ -40,6 +40,8 @@ ok(!M.equipar(b, cat, "Hat", null).build.adicao, "tirar a roupa apaga o [Additio
 ok(!M.limparBuild(b, "ref").adicao && M.limparBuild(b, "ref").runas, "vassourinha Refine apaga [Addition], não as runas");
 ok(!M.limparBuild(b, "armas").runas, "vassourinha Armas leva as runas");
 ok(!M.limparBuild(b, "tudo").runas && !M.limparBuild(b, "tudo").adicao, "vassourinha Tudo zera runas e [Addition]");
+// Listas de opções do [Addition] por linha: todas existem e incluem o que já vimos nos prints
+ok(M.ADICAO_OPCOES.flat().every(id => M.OPCOES[id]) && ["life_pct","ar_pct","ck_rate","con","abs_life","all_attr","str","vital_pct","abs_vital"].every(id => M.ADICAO_OPCOES[0].includes(id)) && ["res_body","yang_dmg","wd_flat","res_yin"].every(id => M.ADICAO_OPCOES[1].includes(id)), "[Addition]: linha 1 e linha 2 têm as opções do fórum e batem com os prints");
 // _mesclar em conjunto: muda só campos simples
 { const pk = { formato:"calc9d-pacote", versao_formato:3, id:"t-mesclar", nome:"t", versao:"1", depende:["base"], sets:{ dragon_slayer:{ _mesclar:true, ativacao_pendente:true } } };
   const c2 = Catalogo.criarCatalogo([require(P + "data3.js"), pk]); const s = c2.set("dragon_slayer");

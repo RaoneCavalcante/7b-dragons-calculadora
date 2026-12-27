@@ -693,6 +693,7 @@
  "ln.vistas": "Vistas en el juego",
  "ln.outras": "Otras opciones",
  "ln.notaRuna": "Las Option Switch Runes se sortean en cada arma. Copia opción, grado y valor de tu tooltip.",
- "ln.notaAdicao": "El [Addition] se sortea al refinar (entre +10 y +13 aprox.) y se puede cambiar con un ítem de cash. Cópialo de tu tooltip.",
- "set.pendente": "Aún no está confirmado cuántas piezas activan cada línea. Envía una captura equipando pieza por pieza."
+ "ln.notaAdicao": "El [Addition] se sortea al refinar (según jugadores: línea 1 en +7, línea 2 en +13; sin confirmar) y se cambia con un ítem de cash (Empty Soul). Cópialo de tu tooltip.",
+ "set.pendente": "Aún no está confirmado cuántas piezas activan cada línea. Envía una captura equipando pieza por pieza.",
+ "ln.daLinha": "Opciones de la línea {n} (lista del foro)"
 }

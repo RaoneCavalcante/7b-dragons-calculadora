@@ -5,7 +5,7 @@
 let lnEd = null, lnBusca = "";   // { campo:"runas"|"adicao", slot, i }
 const LN_CFG = {
   runas:{ max:() => Motor3.RUNA_MAX, grau:true, titulo:"Option Switch Runes", pad:{ opt:"crit_dmg", grade:"medium", val:30 } },
-  adicao:{ max:() => Motor3.ADICAO_MAX, grau:false, titulo:"[Addition]", pad:{ opt:"life_pct", val:10 } },
+  adicao:{ max:() => Motor3.ADICAO_MAX, grau:false, titulo:"[Addition]", pad:{ opt:"life_pct", val:10 }, pad2:{ opt:"res_body", val:70 } },
 };
 const lnLinhas = (campo, slot) => estado.sim[campo]?.[slot]?.lines || [];
 // Texto do jogo da linha: a chave de efeito no formato do tooltip (‰ vira o valor em % antes do texto).
@@ -32,10 +32,11 @@ function lnEditor(campo, slot, i, l) {
   const C = LN_CFG[campo], o = Motor3.OPCOES[l.opt], q = semAcento(lnBusca);
   const un = x => x.unid === "‰" ? " (‰)" : x.unid === "" ? " (+)" : " (%)";
   const todas = Motor3.OPCOES_LISTA.map(id => Motor3.OPCOES[id]).filter(x => !q || x.id === l.opt || semAcento(x.en + " " + efNome(x.chave)).includes(q));
-  const vistas = campo === "adicao" ? Object.keys(Motor3.ADICAO_VISTO) : [...new Set(Object.keys(Motor3.RUNA_CONHECIDO).map(k => k.split("|")[0]))];
+  // [Addition]: 1º grupo = opções que o jogo sorteia para esta linha (lista do fórum); runas: opções já vistas em prints.
+  const vistas = campo === "adicao" ? (Motor3.ADICAO_OPCOES[i] || Object.keys(Motor3.ADICAO_VISTO)) : [...new Set(Object.keys(Motor3.RUNA_CONHECIDO).map(k => k.split("|")[0]))];
   const opt = x => `<option value="${x.id}" ${x.id === l.opt ? "selected" : ""}>${esc(x.en + un(x))}</option>`;
   const g1 = todas.filter(x => vistas.includes(x.id)), g2 = todas.filter(x => !vistas.includes(x.id));
-  const grupos = `${g1.length ? `<optgroup label="${esc(t("ln.vistas"))}">${g1.map(opt).join("")}</optgroup>` : ""}${g2.length ? `<optgroup label="${esc(t("ln.outras"))}">${g2.map(opt).join("")}</optgroup>` : ""}`;
+  const grupos = `${g1.length ? `<optgroup label="${esc(t(campo === "adicao" && Motor3.ADICAO_OPCOES[i] ? "ln.daLinha" : "ln.vistas", { n:i + 1 }))}">${g1.map(opt).join("")}</optgroup>` : ""}${g2.length ? `<optgroup label="${esc(t("ln.outras"))}">${g2.map(opt).join("")}</optgroup>` : ""}`;
   const graus = C.grau ? `<div class="slg" role="group" aria-label="${t("sl.grau")}">${Motor3.SELADO_GRAUS.map(g => `<button data-lngrau="${g}" aria-pressed="${l.grade === g}" class="${l.grade === g ? "on" : ""}" style="--g:${SL_GRAU_COR[g]}">${SL_GRAU_NOME[g]}</button>`).join("")}</div>` : "";
   const nota = campo === "adicao" ? t("ln.notaAdicao") : t("ln.notaRuna");
   return `<div class="sled lned" role="group" aria-label="${esc(C.titulo + " " + (i + 1))}">
@@ -50,7 +51,7 @@ const lnSugestao = (campo, l) => campo === "runas" ? (Motor3.RUNA_CONHECIDO[l.op
 function lnClick(tg) {
   const c = tg.closest("[data-lncap]");
   if (c) { const campo = c.dataset.lncap, slot = c.dataset.slot, i = +c.dataset.i, ls = lnLinhas(campo, slot);
-    if (i >= ls.length) { if (ls.length >= LN_CFG[campo].max()) return true; lnEd = { campo, slot, i:ls.length }; lnBusca = ""; return lnMudar(campo, slot, sd => sd.lines.push({ ...LN_CFG[campo].pad })); }
+    if (i >= ls.length) { if (ls.length >= LN_CFG[campo].max()) return true; lnEd = { campo, slot, i:ls.length }; lnBusca = ""; const C = LN_CFG[campo]; return lnMudar(campo, slot, sd => sd.lines.push({ ...(ls.length === 1 && C.pad2 ? C.pad2 : C.pad) })); }
     lnEd = lnEd && lnEd.campo === campo && lnEd.slot === slot && lnEd.i === i ? null : { campo, slot, i }; lnBusca = ""; render(); return true; }
   const g = tg.closest("[data-lngrau]");
   if (g && lnEd) { const { campo, slot, i } = lnEd; return lnMudar(campo, slot, sd => { const l = sd.lines[i]; if (l) { l.grade = g.dataset.lngrau; const k = Motor3.RUNA_CONHECIDO[l.opt + "|" + l.grade]; if (k !== undefined) l.val = k; } }); }

@@ -693,6 +693,7 @@
  "ln.vistas": "Đã thấy trong game",
  "ln.outras": "Tùy chọn khác",
  "ln.notaRuna": "Option Switch Runes được quay ngẫu nhiên trên mỗi vũ khí. Chép tùy chọn, cấp và giá trị từ tooltip của bạn.",
- "ln.notaAdicao": "[Addition] được quay khi tinh luyện (khoảng +10 đến +13) và có thể đổi bằng vật phẩm cash. Chép từ tooltip của bạn.",
- "set.pendente": "Chưa xác nhận số món kích hoạt từng dòng. Hãy gửi ảnh chụp khi trang bị từng món một."
+ "ln.notaAdicao": "[Addition] được quay khi tinh luyện (theo người chơi: dòng 1 ở +7, dòng 2 ở +13; chưa xác nhận) và đổi bằng vật phẩm cash (Empty Soul). Chép từ tooltip của bạn.",
+ "set.pendente": "Chưa xác nhận số món kích hoạt từng dòng. Hãy gửi ảnh chụp khi trang bị từng món một.",
+ "ln.daLinha": "Tùy chọn dòng {n} (danh sách diễn đàn)"
 }
