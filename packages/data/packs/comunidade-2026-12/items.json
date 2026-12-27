@@ -993,5 +993,17 @@
   },
   "nota": "Print do jogo enviado pelo dono em 26/12/2026. Relic (não pode usar 2 iguais); Sealed Extension Available (1/6). No jogo aparece como \"Unidentified Item\".",
   "thumb": "thumbs/dc64102936192063.webp"
+ },
+ {
+  "id": "deco_newmoon_celestial_movement",
+  "_mesclar": true,
+  "ef": {
+   "Attr": 500,
+   "PCKDmg": 20000,
+   "WD": 150,
+   "Crit": 200,
+   "Res": 20000
+  },
+  "nota": "Corrigido pelo print do jogo (M) de 26/12/2026: Weapon Damage 150% (era 120), Critical Rate 20000/10000 (era 180 = 18000), All Resistance 20000 (era 2500). As 5 linhas verdes do bônus conferem."
  }
 ]
