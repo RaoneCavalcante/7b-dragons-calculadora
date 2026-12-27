@@ -44,6 +44,8 @@ with sync_playwright() as p:
         l0 = pg.evaluate(SIM)["adicao"]["Jacket"]["lines"][0]
         ok(l0 == {"opt": "life_pct", "val": 10}, f"{tag}: trocar a opção usa o valor visto no jogo ({l0})")
         ok(not vaza(pg), f"{tag}: editor sem vazamento {vaza(pg)}")
+        outra = pg.evaluate(SIM)["adicao"]["Jacket"]["lines"][1]["opt"]
+        ok(pg.locator(f"#eqpop [data-lnopt] option[value={outra}]").count() == 0, f"{tag}: [Addition] não oferece a opção da outra linha ({outra})")
         pg.screenshot(path=OUT + f"linhas_editor_{tag}.png")
         pg.click("#eqpop [data-lnact=remover]"); pg.wait_for_timeout(150)
         ok(len(pg.evaluate(SIM)["adicao"]["Jacket"]["lines"]) == 1, f"{tag}: Remover tira a linha")
@@ -64,9 +66,12 @@ with sync_playwright() as p:
         pg.screenshot(path=OUT + f"linhas_arma_{tag}.png")
         pg.click("#eqpop [data-lncap=runas].vz"); pg.wait_for_timeout(120)
         pg.click("#eqpop [data-lngrau=high]"); pg.wait_for_timeout(100)
+        ok(pg.locator("#eqpop [data-lnopt] option").count() == 14, "runa: só as 14 opções vistas nos prints")
         pg.select_option("#eqpop [data-lnopt]", "phys_pct"); pg.wait_for_timeout(150)
         l5 = pg.evaluate(SIM)["runas"]["arma"]["lines"][5]
-        ok(l5 == {"opt": "phys_pct", "grade": "high", "val": 35}, f"{tag}: 6ª runa High Physical Damage = 35 (visto no jogo) ({l5})")
+        ok(l5 == {"opt": "phys_pct", "grade": "high", "nivel": 0, "val": 35}, f"{tag}: 6ª runa High Physical Damage = 35 (visto no jogo) ({l5})")
+        pg.select_option("#eqpop [data-lnnivel]", "3"); pg.wait_for_timeout(150)
+        ok(pg.evaluate(SIM)["runas"]["arma"]["lines"][5]["nivel"] == 3 and "[High][3 grade]" in pg.inner_text("#eqpop"), f"{tag}: nível da runa muda o rótulo para [High][3 grade]")
         ok(not pg.is_visible("#eqpop [data-lncap=runas].vz"), f"{tag}: com 6 runas não aparece mais '+'")
         ok(not vaza(pg), f"{tag}: editor de runa sem vazamento {vaza(pg)}")
         pg.screenshot(path=OUT + f"linhas_runa_{tag}.png")

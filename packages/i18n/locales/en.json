@@ -692,8 +692,9 @@
  "ln.editar": "Edit",
  "ln.vistas": "Seen in game",
  "ln.outras": "Other options",
- "ln.notaRuna": "Option Switch Runes are rolled per weapon. Copy option, grade and value from your tooltip.",
- "ln.notaAdicao": "[Addition] rolls when refining (player reports: line 1 at +7, line 2 at +13; not confirmed) and can be swapped with a cash item (Empty Soul). Copy it from your tooltip.",
+ "ln.notaRuna": "Option Switch Runes roll per weapon. Grade and value at level 0 come from prints; the value grows with the level (cap unknown), so type it from your tooltip.",
+ "ln.notaAdicao": "[Addition] rolls when refining (player reports: line 1 at +7, line 2 at +13; not confirmed). The same option cannot appear on both lines. Swap with a cash item (Empty Soul). Copy it from your tooltip.",
  "set.pendente": "How many pieces light each line is not confirmed yet. Send a print equipping one piece at a time.",
- "ln.daLinha": "Options for line {n} (forum list)"
+ "ln.daLinha": "Options for line {n} (forum list)",
+ "ln.nivel": "Level (0–10)"
 }

@@ -97,6 +97,9 @@ const Motor3 = (() => {
     ["ar_pct", "ck_rate", "dodge", "ck_dodge", "phys_pct", "ck_pct", "life_pct", "vital_pct", "str", "ess", "wis", "con", "dex", "abs_life", "abs_vital", "move_spd", "all_attr", "drop", "crit_dmg", "phys_crit", "max_wd", "gold"],
     ["yin_dmg", "yang_dmg", "soul_dmg", "body_dmg", "res_yin", "res_yang", "res_soul", "res_body", "wd_flat"],
   ];
+  // Runas: só as opções que já apareceram nos prints (o dono pediu a lista filtrada). Nível 0..10.
+  const RUNA_OPCOES = [...new Set(Object.keys(RUNA_CONHECIDO).map(k => k.split("|")[0]))];
+  const RUNA_NIVEL_MAX = 10;
   const LINHAS_CAMPO = { runas:{ max:RUNA_MAX, ok:temRunas, grau:true }, adicao:{ max:ADICAO_MAX, ok:temAdicao, grau:false } };
   // Efeito das linhas de um slot (‰ × 0,1 = %).
   function efLinhas(lines, max) { const ef = {}; (Array.isArray(lines) ? lines : []).slice(0, max).forEach(l => { const o = l && OPCOES[l.opt]; const v = o ? num(l.val) * o.fator : 0; if (v) ef[o.chave] = (ef[o.chave] || 0) + v; }); return ef; }
@@ -483,11 +486,17 @@ const Motor3 = (() => {
         const sd = b[campo][slot]; if (!obj(sd)) continue;
         if (!C.ok(slot)) { avisos.push(`${nome} ${slot}: este slot não tem ${nome}; linhas removidas.`); continue; }
         if (cat && !b.slots?.[slot]) continue;
-        const ls = (Array.isArray(sd.lines) ? sd.lines : []).filter(l => obj(l) && OPCOES[l.opt]).map(l => {
+        const vistos = new Set();
+        const ls = (Array.isArray(sd.lines) ? sd.lines : []).filter(l => obj(l) && OPCOES[l.opt] && (campo !== "runas" || RUNA_OPCOES.includes(l.opt))).filter(l => {
+          // [Addition]: a mesma opção não pode sair nas duas linhas (regra do jogo).
+          if (campo !== "adicao") return true; if (vistos.has(l.opt)) { avisos.push(`${nome} ${slot}: ${OPCOES[l.opt].en} repetido nas duas linhas; a 2ª saiu.`); return false; } vistos.add(l.opt); return true;
+        }).map(l => {
           const op = OPCOES[l.opt]; let v = lerNumero(l.val); if (!Number.isFinite(v)) v = 0;
           const v0 = v; v = Math.max(0, Math.min(op.cap, Math.round(v * 100) / 100));
           if (v !== v0) avisos.push(`${nome} ${slot}: ${op.en} ${v0} ajustado para ${v}.`);
-          return C.grau ? { opt:op.id, grade:SELADO_GRAUS.includes(l.grade) ? l.grade : null, val:v } : { opt:op.id, val:v };
+          // Runa: grau (Lowest..Highest) e nível 0..10 ("[0 grade]" no tooltip; o valor cresce com o nível, teto ainda desconhecido).
+          const nv = Math.max(0, Math.min(RUNA_NIVEL_MAX, Math.trunc(lerNumero(l.nivel)) || 0));
+          return C.grau ? { opt:op.id, grade:SELADO_GRAUS.includes(l.grade) ? l.grade : null, nivel:nv, val:v } : { opt:op.id, val:v };
         });
         if (ls.length > C.max) avisos.push(`${nome} ${slot}: ${ls.length} linhas; o máximo é ${C.max}.`);
         if (ls.length) out[slot] = { lines:ls.slice(0, C.max) };
@@ -651,7 +660,7 @@ const Motor3 = (() => {
   // O que um grupo limparia agora (para desligar o botão quando não há nada).
   function temParaLimpar(build, grupo) { try { return JSON.stringify(limparBuild(build, grupo)) !== JSON.stringify(sanearBuild(build).build); } catch { return false; } }
 
-  return { SEM_SELADO, temSelado, REF_MAX_ARMA, REF_MAX_ROUPA, SCROLL_MAX, refMax, SELADO_CONHECIDO, SELADO, SELADO_LISTA, SELADO_GRAUS, SELADO_MAX, COMBATE_CHAVES, seladoMax, sanearSelado, chiTotalNivel, ELIXIR_MAX, ELIXIR_MIN, PREMIUM_MAX, NIVEL_MAX, CHI_MIN, CHI_MAX, COMRADE_MAX, REF_ARMA_DANO, lerNumero, lerInt, sanearBuild, sanearLinhas, efLinhas, OPCOES, OPCOES_LISTA, RUNA_MAX, ADICAO_MAX, RUNA_CONHECIDO, ADICAO_VISTO, ADICAO_OPCOES, temRunas, temAdicao, limparBuild, temParaLimpar, forcaItem, FORCA_TOPO, LIMPAR_SLOTS, LIMPAR_GRUPOS, TELAC_CHAVES, TELAC_MAX, sanearTelaC, fotoDe, baseComTelaC, distribuirTotal, TOTAL_MIN, TOTAL_MAX,
+  return { SEM_SELADO, temSelado, REF_MAX_ARMA, REF_MAX_ROUPA, SCROLL_MAX, refMax, SELADO_CONHECIDO, SELADO, SELADO_LISTA, SELADO_GRAUS, SELADO_MAX, COMBATE_CHAVES, seladoMax, sanearSelado, chiTotalNivel, ELIXIR_MAX, ELIXIR_MIN, PREMIUM_MAX, NIVEL_MAX, CHI_MIN, CHI_MAX, COMRADE_MAX, REF_ARMA_DANO, lerNumero, lerInt, sanearBuild, sanearLinhas, efLinhas, OPCOES, OPCOES_LISTA, RUNA_MAX, ADICAO_MAX, RUNA_CONHECIDO, RUNA_OPCOES, RUNA_NIVEL_MAX, ADICAO_VISTO, ADICAO_OPCOES, temRunas, temAdicao, limparBuild, temParaLimpar, forcaItem, FORCA_TOPO, LIMPAR_SLOTS, LIMPAR_GRUPOS, TELAC_CHAVES, TELAC_MAX, sanearTelaC, fotoDe, baseComTelaC, distribuirTotal, TOTAL_MIN, TOTAL_MAX,
     ATRIBUTOS, RES, LIMITES, REFINAVEIS, ORN_QTD, EFEITOS, CONV, CONV_N0, convPara, efOrn, linhasAtivas, valorTabela,
     coletar, calcular, calibrar, calibrarCatalogo, estadoRefino, normalizarBuild, equipar, slotsDoItem, escolherSlot, proximoVazio, moverSlot, definirRefino, diferenca, simularTroca, contribuicoes };
 })();

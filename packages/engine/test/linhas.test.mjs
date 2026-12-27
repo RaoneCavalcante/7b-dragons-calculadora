@@ -42,6 +42,11 @@ ok(!M.limparBuild(b, "armas").runas, "vassourinha Armas leva as runas");
 ok(!M.limparBuild(b, "tudo").runas && !M.limparBuild(b, "tudo").adicao, "vassourinha Tudo zera runas e [Addition]");
 // Listas de opções do [Addition] por linha: todas existem e incluem o que já vimos nos prints
 ok(M.ADICAO_OPCOES.flat().every(id => M.OPCOES[id]) && ["life_pct","ar_pct","ck_rate","con","abs_life","all_attr","str","vital_pct","abs_vital"].every(id => M.ADICAO_OPCOES[0].includes(id)) && ["res_body","yang_dmg","wd_flat","res_yin"].every(id => M.ADICAO_OPCOES[1].includes(id)), "[Addition]: linha 1 e linha 2 têm as opções do fórum e batem com os prints");
+// Regras do dono (27/12/2026): runas só com opções vistas; nível 0..10; [Addition] sem repetir opção
+{ const r = B({ slots:{ arma:"spear" }, runas:{ arma:{ lines:[{ opt:"crit_dmg", grade:"medium", nivel:4, val:34 }, { opt:"move_spd", grade:"low", val:6 }, { opt:"str", grade:"low", nivel:99, val:5 }] } } }).runas.arma.lines;
+  ok(r.length === 2 && r[0].nivel === 4 && r[1].nivel === 10 && !r.some(x => x.opt === "move_spd"), "runa: opção fora da lista sai; nível guardado e limitado a 10");
+  const a = B({ slots:{ Hat:"ds_hat" }, adicao:{ Hat:{ lines:[{ opt:"con", val:20 }, { opt:"con", val:20 }] } } }).adicao.Hat.lines;
+  ok(a.length === 1, "[Addition]: a mesma opção nas duas linhas não é aceita"); }
 // _mesclar em conjunto: muda só campos simples
 { const pk = { formato:"calc9d-pacote", versao_formato:3, id:"t-mesclar", nome:"t", versao:"1", depende:["base"], sets:{ dragon_slayer:{ _mesclar:true, ativacao_pendente:true } } };
   const c2 = Catalogo.criarCatalogo([require(P + "data3.js"), pk]); const s = c2.set("dragon_slayer");
