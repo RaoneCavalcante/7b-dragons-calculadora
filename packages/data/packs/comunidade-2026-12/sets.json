@@ -283,7 +283,8 @@
  },
  "set_sky_thunder_dragon": {
   "_mesclar": true,
-  "ativacao_pendente": true
+  "ativacao_pendente": true,
+  "nota": "Print oficial (Blood of Iron: Chapter 9, 15/01/2026): com as 2 peças as 6 linhas acendem. Falta ver o que acende com 1 peça."
  },
  "set_chilling_wind": {
   "_mesclar": true,
@@ -518,5 +519,13 @@
   ],
   "ativacao_pendente": true,
   "nota": "Print (27/12/2026): o conjunto lista só esta peça; as 3 linhas aparecem cinza no print. Assumido que acendem com ela equipada; falta print com a peça equipada."
+ },
+ "set_heavenly_fate_bd": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "set_ds9_white_dragon": {
+  "_mesclar": true,
+  "ativacao_pendente": true
  }
 }

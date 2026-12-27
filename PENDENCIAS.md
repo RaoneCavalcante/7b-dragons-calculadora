@@ -43,7 +43,9 @@ Atualizado em 27/12/2026. Confirmados por print até agora: Dragon Slayer, [Myst
 | Rabbit (Dark, High)<br><small>Dark Aura Rabbit Statue (Dark, High); Black Rabbit Elder Costume (M/F High)</small> | 2 | 2 peças → 6 linhas | 6 |
 | Seo Hwarang<br><small>Seo Hwarang's Hairpin; Third Princess' Hairpin</small> | 2 | 2 peças → 6 linhas | 6 |
 | Shihui Travel Bag<br><small>Shihui Travel Bag 1; Shihui Travel Bag 2</small> | 2 | 2 peças → 5 linhas | 5 |
-| Sky Thunder Dragon (Orb + Crystal)<br><small>Reverse Scale Orb of the Sky Thunder Dragon; Draconic Eye Crystal of the Sky Thunder Dragon</small> | 2 | 2 peças → 6 linhas | 6 |
+| Sky Thunder Dragon (Orb + Crystal) — 2 peças confirmadas (6 linhas), falta 1 peça<br><small>Reverse Scale Orb of the Sky Thunder Dragon; Draconic Eye Crystal of the Sky Thunder Dragon</small> | 2 | 2 peças → 6 linhas | 6 |
 | Strong Body Christmas (Costume + Bag [1] + Bag [2])<br><small>Strong Body Christmas Costume; Strong Body Christmas Bag [1]; Strong Body Christmas Bag [2]</small> | 3 | 3 peças → 3 linhas | 3 |
 | [True] Soul Calming Bead/Tablet<br><small>[True] Soul Calming Bead; [True] Soul Calming Tablet</small> | 2 | 2 peças → 3 linhas | 3 |
 | National Honor Badge (bônus)<br><small>National Honor Badge (peça única: falta print com ela equipada)</small> | 1 | 1 peça → 3 linhas | 3 |
+| Heavenly Fate Black Dragon (4 relics)<br><small>Seal; Ring; Necklace; Emblem — print oficial (Blood of Iron 9) sem marcação por peça</small> | 4 | 2 → 2, 3 → 5, 4 → 16 | 16 |
+| [Divine Star] 9th Anniversary White Dragon (5 peças) | 5 | 2 → 2, 3 → 4, 4 → 6, 5 → 8 | 8 |
