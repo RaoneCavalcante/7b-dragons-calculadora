@@ -92,3 +92,4 @@ body.arrastando #tip,body.arrastando #eqpop{display:none!important}
 .lned{margin:8px 0}
 @media (max-width:760px){.lnc,#eqpop .lnc{min-height:44px}.lnc.vz{min-height:44px}}
 .lned .sledh{grid-template-columns:minmax(0,1fr) auto}.lned .sledh small{grid-column:1/-1;grid-row:2;color:var(--mu)}
+.gcl .gpend{color:#8d8f96;font-size:11.5px;font-style:italic;line-height:1.3;margin-top:3px}

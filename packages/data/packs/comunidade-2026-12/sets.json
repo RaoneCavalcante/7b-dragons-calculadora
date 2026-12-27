@@ -76,7 +76,8 @@
     "CritDmg": 60
    }
   ],
-  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Caixa igual nas 4 peças. Nos prints as linhas estão apagadas (conjunto incompleto); quantas peças acendem cada linha ainda não foi visto — assumido o conjunto completo (4 peças). Pendente: print com 2 e 3 peças."
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Caixa igual nas 4 peças. Nos prints as linhas estão apagadas (conjunto incompleto); quantas peças acendem cada linha ainda não foi visto — assumido o conjunto completo (4 peças). Pendente: print com 2 e 3 peças.",
+  "ativacao_pendente": true
  },
  "cm_set_bountiful_autumn_hanbok": {
   "nome": "[2026] Bountiful Autumn Hanbok (bônus)",
@@ -279,5 +280,155 @@
    }
   ],
   "nota": "Prints de 26/12/2026: com 1 bolsa acende só All Attribution 200; com as 2, as 4 linhas."
+ },
+ "set_sky_thunder_dragon": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "set_chilling_wind": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "set_ice_soul_ext": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "set_forgotten_hainan_bag": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "set_golden_dragon_scale_bag": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "h15_set_bead_plates": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "h15_set_dark_ghost_blood_sorcerer": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "h15_set_four_guardians_beads": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "h15_set_heavenly_yellow_dragon": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "h15_set_demon_faced_plates": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "h15_set_flag_of_emptiness": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "h15_set_god_of_wind_rain": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "h15_set_snow_lotus_frozen": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "h15_set_strong_body_christmas": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "h15_set_blessing_christmas": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "dz26_set_void_bis": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "dz26_set_dragon_bis": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "ek_set_seo_hwarang": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "ek_set_dark_aura_rabbit_dark_high": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "ek_set_fullmoon": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "ek_set_infinite_plate": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "ek_set_sun_guardian": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "ek_set_extreme_dragon_tiger": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "ek_set_ultimate_soul_calming_bead_tablet": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "ek_set_flower_path": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "ek_set_black_dragon_travel_bag": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "ek_set_bag_of_yellow_dragons_wrath": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "ek_set_shihui_travel_bag": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "set_heavens_guard_spirit": {
+  "nome": "Heaven's Guard Spirit Clothing (5 peças)",
+  "categoria": "roupa",
+  "ativacao": {
+   "1": 1,
+   "2": 2,
+   "3": 3,
+   "4": 5,
+   "5": 8
+  },
+  "linhas": [
+   {
+    "Life": 10000
+   },
+   {
+    "Crit": 50
+   },
+   {
+    "CritDmg": 50
+   },
+   {
+    "AtkSpd": 50
+   },
+   {
+    "Cooldown": 30
+   },
+   {
+    "Res": 2000
+   },
+   {
+    "PCKDmg": 7500
+   },
+   {
+    "WD": 20
+   }
+  ],
+  "nota": "Prints peça por peça (27/12/2026): 1 peça → 1 linha, 2 → 2, 3 → 3, 4 → 5, 5 → 8. Linha Physical/Chi Kung Damage corrigida para 7500 (era 5000)."
  }
 }

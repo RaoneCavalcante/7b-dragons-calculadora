@@ -40,5 +40,11 @@ ok(!M.equipar(b, cat, "Hat", null).build.adicao, "tirar a roupa apaga o [Additio
 ok(!M.limparBuild(b, "ref").adicao && M.limparBuild(b, "ref").runas, "vassourinha Refine apaga [Addition], não as runas");
 ok(!M.limparBuild(b, "armas").runas, "vassourinha Armas leva as runas");
 ok(!M.limparBuild(b, "tudo").runas && !M.limparBuild(b, "tudo").adicao, "vassourinha Tudo zera runas e [Addition]");
+// _mesclar em conjunto: muda só campos simples
+{ const pk = { formato:"calc9d-pacote", versao_formato:3, id:"t-mesclar", nome:"t", versao:"1", depende:["base"], sets:{ dragon_slayer:{ _mesclar:true, ativacao_pendente:true } } };
+  const c2 = Catalogo.criarCatalogo([require(P + "data3.js"), pk]); const s = c2.set("dragon_slayer");
+  ok(s.ativacao_pendente === true && s.linhas.length === cat.set("dragon_slayer").linhas.length && JSON.stringify(s.ativacao) === JSON.stringify(cat.set("dragon_slayer").ativacao), "_mesclar no conjunto: marca pendência sem perder linhas e ativação");
+  const pk2 = { ...pk, id:"t-m2", sets:{ dragon_slayer:{ _mesclar:true, ativacao:{ "2":99 } } } }; const c3 = Catalogo.criarCatalogo([require(P + "data3.js"), pk2]);
+  ok(JSON.stringify(c3.set("dragon_slayer").ativacao) === JSON.stringify(cat.set("dragon_slayer").ativacao) && c3.avisos.some(a => /fora do nº de linhas/.test(a.msg)), "_mesclar com ativação impossível é ignorado e avisa"); }
 console.log(falhas ? `\n${falhas} FALHA(S) de ${n}` : `\nTODOS OS ${n} TESTES PASSARAM`);
 process.exit(falhas ? 1 : 0);

@@ -693,5 +693,6 @@
  "ln.vistas": "Vistas no jogo",
  "ln.outras": "Outras opções",
  "ln.notaRuna": "As Option Switch Runes são sorteadas em cada arma. Copie opção, grau e valor do seu tooltip.",
- "ln.notaAdicao": "O [Addition] é sorteado no refino (por volta de +10 a +13) e pode ser trocado com item de cash. Copie do seu tooltip."
+ "ln.notaAdicao": "O [Addition] é sorteado no refino (por volta de +10 a +13) e pode ser trocado com item de cash. Copie do seu tooltip.",
+ "set.pendente": "Quantas peças acendem cada linha ainda não foi confirmado. Envie um print equipando peça por peça."
 }

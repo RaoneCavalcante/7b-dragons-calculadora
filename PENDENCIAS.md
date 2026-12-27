@@ -1,0 +1,43 @@
+# Pendências: ativação dos conjuntos peça por peça
+
+O tooltip do jogo mostra as linhas verdes do conjunto, mas só acende cada linha quando a quantidade certa de peças está equipada.
+Para os conjuntos abaixo, ninguém enviou ainda um print com o conjunto incompleto. A calculadora usa a melhor hipótese
+(normalmente: tudo acende só com o conjunto completo) e mostra um aviso cinza no cartão do item.
+
+**Como ajudar:** equipe uma peça, tire print do tooltip; equipe a segunda, tire outro print; e assim por diante. Envie pelo botão
+"Enviar prints" do site. Fontes de fórum também valem, se mostrarem o tooltip com o conjunto incompleto.
+
+Atualizado em 27/12/2026. Confirmados por print até agora: Dragon Slayer, [Mystic Sea] Black Iron Scale, Autumn Celebration,
+[10th Anniversary] Jewel, Heaven's Guard Spirit, Qingdao Certified Bag, [Extreme] Hermit Sage Bag, Blooming Cloud Bag.
+
+| Conjunto | Peças | Hoje a calculadora assume | Linhas |
+|---|---|---|---|
+| [10s] (Nine-Tail Fox, Demonized Orb, Double Smasher, Black Witch Goku)<br><small>Ring of Eternal Nine-Tail Fox [10s]; Face-shaped Demonized Orb [10s]; Beads of Double Smasher [10s]; Top-hat of Black Witch Goku [10s]</small> | 4 | 4 peças → 6 linhas | 6 |
+| [Epic] Snow Lotus Icy Dungeon Frozen (set)<br><small>[Epic] Snow Lotus Icy Dungeon Frozen Hat; [Epic] Snow Lotus Icy Dungeon Frozen Jacket; [Epic] Snow Lotus Icy Dungeon Frozen Pants; [Epic] Snow Lotus Icy Dungeon Frozen Boots; [Epic] Snow Lotus Icy Dungeon Frozen Wristbands</small> | 5 | 5 peças → 7 linhas | 7 |
+| [Extreme] Dragon Tiger<br><small>[Extreme] Dragon Tiger Divine Token; [Extreme] Ring of the Dragon Tiger</small> | 2 | 2 peças → 8 linhas | 8 |
+| [Extreme] Sun Guardian<br><small>[Extreme] Ring of the Sun Guardian; [Extreme] Plate of the Sun Guardian</small> | 2 | 2 peças → 6 linhas | 6 |
+| [Full Moon] Moonlight<br><small>[Full Moon] Moonlight Bracelet; [Full Moon] Moonlight Headband; [Full Moon] Moonlight Necklace</small> | 3 | 3 peças → 8 linhas | 8 |
+| [Ice Soul] Ring + Necklace (Extreme)<br><small>[Ice Soul] Ring of Icy Frost (Extreme); [Ice Soul] Snowflake Frost Necklace (Extreme)</small> | 2 | 2 peças → 6 linhas | 6 |
+| [Mystic Dragon] Black Iron Scale (Vagabond M)<br><small>[Mystic Dragon] Black Iron Scale Helm (M); [Mystic Dragon] Black Iron Scale Armor (M); [Mystic Dragon] Black Iron Scale Pants (M); [Mystic Dragon] Black Iron Scale Gloves (M); [Mystic Dragon] Black Iron Scale Boots (M)</small> | 5 | 1 peça → 4 linhas, 2 peças → 7 linhas, 3 peças → 10 linhas, 4 peças → 13 linhas, 5 peças → 16 linhas | 16 |
+| [Mystic Void] Black Iron Scale (Vagabond M, 5 peças)<br><small>[Mystic Void] Black Iron Scale Helm (M); [Mystic Void] Black Iron Scale Armor (M); [Mystic Void] Black Iron Scale Pants (M); [Mystic Void] Black Iron Scale Gloves (M); [Mystic Void] Black Iron Scale Boots (M)</small> | 5 | 5 peças → 16 linhas | 16 |
+| [Ultimate] Soul Calming Bead/Tablet<br><small>[Ultimate] Soul Calming Bead; [Ultimate] Soul Calming Tablet</small> | 2 | 2 peças → 3 linhas | 3 |
+| Bag of Yellow Dragon's Wrath<br><small>Bag of Yellow Dragon's Wrath 1; Bag of Yellow Dragon's Wrath 2</small> | 2 | 2 peças → 1 linha | 1 |
+| Bead Plates (Death Valley / Valley of Hell / Vault of Death / Vault of Double Dragons / School of Rising Sun / Icy Palace)<br><small>Bead Plate of the School of Rising Sun; Bead Plate of Icy Palace</small> | 2 | 5 peças → 5 linhas, 6 peças → 7 linhas | 7 |
+| Beads of the Four Guardians (Pheonix/Silver Tiger/Black Tortoise/Blue Dragon/Golden Dragon)<br><small>Beads of Pheonix; Beads of Silver Tiger; Beads of Black Tortoise; Beads of Blue Dragon</small> | 4 | 5 peças → 6 linhas | 6 |
+| Black Dragon Travel Bag<br><small>Black Dragon Travel Bag 1; Black Dragon Travel Bag 2</small> | 2 | 2 peças → 3 linhas | 3 |
+| Blessing Christmas (Costume + Bag [1] + Bag [2])<br><small>Blessing Christmas Costume; Blessing Christmas Bag [1]; Blessing Christmas Bag [2]</small> | 3 | 3 peças → 3 linhas | 3 |
+| Chilling Wind Icy Radiance (Ring + Necklace)<br><small>Chilling Wind Icy Radiance Ring; Chilling Wind Icy Radiance Necklace</small> | 2 | 2 peças → 5 linhas | 5 |
+| Dark Ghost Blood Sorcerer (set)<br><small>Dark Ghost Blood Sorcerer Hat; Dark Ghost Blood Sorcerer Garment; Dark Ghost Blood Sorcerer Wristbands; Dark Ghost Blood Sorcerer Pants; Dark Ghost Blood Sorcerer Boots</small> | 5 | 1 peça → 1 linha, 2 peças → 2 linhas, 3 peças → 3 linhas, 4 peças → 4 linhas, 5 peças → 5 linhas | 5 |
+| Demon-faced Soul Plate + Demon-faced Risen Plate<br><small>Demon-faced Soul Plate; Demon-faced Risen Plate</small> | 2 | 2 peças → 8 linhas | 8 |
+| Flag of Emptiness + Four Spirits Orb<br><small>Flag of Emptiness; Four Spirits Orb</small> | 2 | 2 peças → 2 linhas | 2 |
+| Flower Path<br><small>Pendant of the Flower Path; Hairpin of the Flower Path</small> | 2 | 2 peças → 8 linhas | 8 |
+| Forgotten Hainan Bag (1+2)<br><small>Forgotten Hainan Bag (M/F, 1); Forgotten Hainan Bag (M/F, 2)</small> | 2 | 2 peças → 4 linhas | 4 |
+| God of Wind + God of Rain<br><small>God of Wind; God of Rain</small> | 2 | 2 peças → 7 linhas | 7 |
+| Golden Dragon Scale Bag (1+2)<br><small>Golden Dragon Scale Bag 1 (M/F); Golden Dragon Scale Bag 2 (M/F)</small> | 2 | 2 peças → 4 linhas | 4 |
+| Heavenly Yellow Dragon (Clothes + Bag 1 + Bag 2)<br><small>Heavenly Yellow Dragon Clothes; Heavenly Yellow Dragon Bag 1; Heavenly Yellow Dragon Bag 2</small> | 3 | 3 peças → 6 linhas | 6 |
+| Infinite Plate<br><small>Infinite Plate (High); Infinite Plate (Low)</small> | 2 | 2 peças → 3 linhas | 3 |
+| Rabbit (Dark, High)<br><small>Dark Aura Rabbit Statue (Dark, High); Black Rabbit Elder Costume (M/F High)</small> | 2 | 2 peças → 6 linhas | 6 |
+| Seo Hwarang<br><small>Seo Hwarang's Hairpin; Third Princess' Hairpin</small> | 2 | 2 peças → 6 linhas | 6 |
+| Shihui Travel Bag<br><small>Shihui Travel Bag 1; Shihui Travel Bag 2</small> | 2 | 2 peças → 5 linhas | 5 |
+| Sky Thunder Dragon (Orb + Crystal)<br><small>Reverse Scale Orb of the Sky Thunder Dragon; Draconic Eye Crystal of the Sky Thunder Dragon</small> | 2 | 2 peças → 6 linhas | 6 |
+| Strong Body Christmas (Costume + Bag [1] + Bag [2])<br><small>Strong Body Christmas Costume; Strong Body Christmas Bag [1]; Strong Body Christmas Bag [2]</small> | 3 | 3 peças → 3 linhas | 3 |

@@ -124,6 +124,7 @@ const Catalogo = (() => {
         const s = p.sets[sid], c = `sets.${sid}`;
         if (!RE_ID.test(sid)) E(c, "id de conjunto inválido.");
         if (!ehObj(s)) { E(c, "Deve ser objeto."); continue; }
+        if (s._mesclar) { if (s.linhas !== undefined) E(c + ".linhas", "_mesclar não troca as linhas; declare o conjunto inteiro."); continue; }   // só muda campos simples (ativacao, ciano, nota, ativacao_pendente)
         if (typeof s.nome !== "string" || !s.nome) E(c + ".nome", "nome obrigatório.");
         if (!Array.isArray(s.linhas)) { E(c + ".linhas", "Deve ser lista de efeitos (uma por linha verde)."); continue; }
         s.linhas.forEach((l, i) => efeito(`${c}.linhas[${i}]`, l));
@@ -197,7 +198,15 @@ const Catalogo = (() => {
           const novo = { ...ant, ...x, _pacote:ant._pacote, _alterado:p.id }; delete novo._mesclar; mapas[k].set(x.id, novo);
         } else mapas[k].set(x.id, { ...x, _pacote:p.id });
       }
-      for (const sid in (p.sets || {})) cat.sets[sid] = { ...p.sets[sid], id:sid, _pacote:p.id };
+      for (const sid in (p.sets || {})) {
+        const x = p.sets[sid], ant = cat.sets[sid];
+        if (x._mesclar) {
+          if (!ant) { cat.avisos.push({ pacote:p.id, caminho:`sets.${sid}`, msg:`_mesclar em "${sid}", que não existe; ignorado.` }); continue; }
+          const novo = { ...ant, ...x, id:sid, _pacote:ant._pacote, _alterado:p.id }; delete novo._mesclar;
+          if (novo.ativacao && Object.values(novo.ativacao).some(v => !(Number.isInteger(v) && v >= 0 && v <= novo.linhas.length))) { cat.avisos.push({ pacote:p.id, caminho:`sets.${sid}.ativacao`, msg:"ativação fora do nº de linhas; ignorado." }); continue; }
+          cat.sets[sid] = novo;
+        } else cat.sets[sid] = { ...x, id:sid, _pacote:p.id };
+      }
       for (const g in (p.refino || {})) {
         const t = p.refino[g], ant = cat.refino[g];
         cat.refino[g] = ant && (ant.modo || "acumulado") === (t.modo || "acumulado") ? { ...ant, ...t, niveis:{ ...ant.niveis, ...t.niveis } } : clone(t);

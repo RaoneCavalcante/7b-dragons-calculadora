@@ -24,6 +24,7 @@ const G_LINHA = {
   Str:v => `Strength increases by ${gN(v)}`, Ess:v => `Essence increases by ${gN(v)}`, Wis:v => `Wisdom increases by ${gN(v)}`, Con:v => `Constitution increases by ${gN(v)}`, Dex:v => `Dexterity increases by ${gN(v)}`,
   YinRes:v => `Yin Resistance increases by ${gN(v)}`, YangRes:v => `Yang Resistance increases by ${gN(v)}`, SoulRes:v => `Soul Resistance increases by ${gN(v)}`, BodyRes:v => `Body Resistance increases by ${gN(v)}`,
   MinWD:v => `Min Weapon Damage increases by ${gN(v)}`, MaxWD:v => `Max Weapon Damage increases by ${gN(v)}`,
+  PhysRefl:v => `Physical Damage reflection ${gN(v)}% increase`, CKRefl:v => `Chi Kung Damage reflection ${gN(v)}% increase`, CKReflDown:v => `Offset Physical/Chi Kung damage reflect by ${gN(v)}%`,
   MinWDPct:v => `Min Weapon Damage increases by ${gN(v)}%`, MaxWDPct:v => `Max Weapon Damage increases by ${gN(v)}%`, PhysDmgPct:v => `Physical Damage increases by ${gN(v)}%`,
   YinDmgPct:v => `Yin Damage increases by ${gN(v)}%`, YangDmgPct:v => `Yang Damage increases by ${gN(v)}%`, SoulDmgPct:v => `Soul Damage increases by ${gN(v)}%`, BodyDmgPct:v => `Body Damage increases by ${gN(v)}%`,
   CKDmgPct:v => `Chi Kung Damage increases by ${gN(v)}%`, DefPct:v => `Defense increases by ${gN(v)}%`, WDflat:v => `Weapon Damage increases by ${gN(v)}`, Gold:v => `Gold Drop Rate increases by ${gN(v)}%`,
@@ -46,10 +47,12 @@ function gConjunto(it) {
   const s = it.set && cat.set(it.set); if (!s) return { verde:"", ciano:"", pecas:"" };
   const at = calcAtual.sim.setsAtivos.find(x => x.id === s.id); const ativas = at ? at.ativas : 0, n = at ? at.pecas : 0;
   const verde = (s.linhas || []).map((ef, i) => gLis(ef, i < ativas ? "gg" : "gi")).join("");
+  // Quantas peças acendem cada linha ainda não foi visto num print: aviso discreto pedindo o print peça por peça.
+  const pend = s.ativacao_pendente && (s.linhas || []).length ? `<li class="gpend">${esc(t("set.pendente"))}</li>` : "";
   const ciano = Object.entries(s.ciano || {}).map(([k, tab]) => { const ks = Object.keys(tab).map(Number).filter(q => q <= n).sort((a, b) => b - a); const v = ks.length ? tab[ks[0]] : 0; const l = v ? gLinha(k, v) : null; return l ? `<li class="gc2">[Set] ${esc(l)}</li>` : ""; }).join("");
   const ps = cat.itens.filter(x => x.set === s.id);
   const pecas = ps.length > 1 ? `<ul class="gcp">${ps.slice(0, 10).map(x => `<li class="${ehEquipado(x.id) ? "on" : ""}">${esc(x.nome)}</li>`).join("")}</ul>` : "";
-  return { verde, ciano, pecas };
+  return { verde:verde + pend, ciano, pecas };
 }
 // Sealed Extension no texto do jogo. Só Relic e Belonging (Motor3.temSelado); em qualquer outro tipo não aparece nada.
 function gSelado(it, slotEq, edita) {

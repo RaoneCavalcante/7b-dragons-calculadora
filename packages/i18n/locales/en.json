@@ -693,5 +693,6 @@
  "ln.vistas": "Seen in game",
  "ln.outras": "Other options",
  "ln.notaRuna": "Option Switch Runes are rolled per weapon. Copy option, grade and value from your tooltip.",
- "ln.notaAdicao": "[Addition] rolls when refining (around +10 to +13) and can be swapped with a cash item. Copy it from your tooltip."
+ "ln.notaAdicao": "[Addition] rolls when refining (around +10 to +13) and can be swapped with a cash item. Copy it from your tooltip.",
+ "set.pendente": "How many pieces light each line is not confirmed yet. Send a print equipping one piece at a time."
 }

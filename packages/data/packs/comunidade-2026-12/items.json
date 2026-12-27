@@ -1005,5 +1005,25 @@
    "Res": 20000
   },
   "nota": "Corrigido pelo print do jogo (M) de 26/12/2026: Weapon Damage 150% (era 120), Critical Rate 20000/10000 (era 180 = 18000), All Resistance 20000 (era 2500). As 5 linhas verdes do bônus conferem."
+ },
+ {
+  "id": "hgs_hat",
+  "_mesclar": true,
+  "ef": {
+   "AbsHP": 3,
+   "AbsVE": 3,
+   "PhysRefl": 20,
+   "CKRefl": 20,
+   "PCKDmg": 5500,
+   "PhysDmgPct": 10,
+   "CKDmgPct": 10,
+   "Dodge": 10
+  },
+  "nota": "Kowloon Memorial (mai-jun/2025), crafting Wan Daye. Combinável (2/4). Ativação do set por nº de peças é estimativa (o tooltip mostra só as 8 linhas). Também Dodge +10 (linha base). Print (M) de 27/12/2026: + Dodge +10 (linha branca do tipo)."
+ },
+ {
+  "id": "hgs_wrist",
+  "_mesclar": true,
+  "nota": "Kowloon Memorial (mai-jun/2025), crafting Wan Daye. Combinável (2/4). Ativação do set por nº de peças é estimativa (o tooltip mostra só as 8 linhas). Também: Crash-Formation 1500/10000 e Balance increased (sem chave). Print (M) de 27/12/2026 confere; linhas sem chave no motor: Crash-Formation 1500/10000 e Balance increased."
  }
 ]
