@@ -51,3 +51,6 @@ Atualizado em 27/12/2026. Confirmados por print até agora: Dragon Slayer, [Myst
 | [Divine Star] 9th Anniversary White Dragon (5 peças) | 5 | 2 → 2, 3 → 4, 4 → 6, 5 → 8 | 8 |
 | Ultimate Hwagog (Badge + Ring) | 2 | 2 peças → 7 linhas | 7 |
 | Soaring Dark Dragon (F)<br><small>só a Armor (F) cadastrada; faltam Hat, Pants, Wristbands, Boot</small> | 5 | 5 peças → 11 linhas | 11 |
+| [True] Black Dragon<br><small>Dragon Eye Ring; Heart Orb; Heartguard Pendant; Seal (Yin) — faltam Seals Yang/Body/Soul</small> | 7 | 2 peças → 3 linhas | 3 |
+| [Ultimate] Azure Dragon (Orb + Scroll) | 2 | 2 peças → 5 linhas | 5 |
+| Vajra of Enlightenment (bônus, peça única) | 1 | 1 peça → 4 linhas | 4 |

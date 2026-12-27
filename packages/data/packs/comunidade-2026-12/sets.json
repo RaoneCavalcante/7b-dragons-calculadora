@@ -603,5 +603,74 @@
   ],
   "ativacao_pendente": true,
   "nota": "Prints (27/12/2026) com as linhas cinza. Ativação peça a peça a confirmar."
+ },
+ "cm_set_true_black_dragon": {
+  "nome": "[True] Black Dragon",
+  "categoria": "relic",
+  "ativacao": {
+   "2": 3
+  },
+  "linhas": [
+   {
+    "Life": 30000
+   },
+   {
+    "Drop": 200
+   },
+   {
+    "Exp": 200
+   }
+  ],
+  "ativacao_pendente": true,
+  "nota": "Prints (27/12/2026), linhas cinza. Conjunto lista 7 peças: Dragon Eye Ring, Heart Orb, Heartguard Pendant e Seal (Yin/Yang/Body/Soul). Quantas peças acendem as 3 linhas: a confirmar."
+ },
+ "cm_set_vajra_of_enlightenment": {
+  "nome": "Vajra of Enlightenment (bônus)",
+  "categoria": "relic",
+  "ativacao": {
+   "1": 4
+  },
+  "linhas": [
+   {
+    "Life": 20000
+   },
+   {
+    "PCKDmg": 15000
+   },
+   {
+    "WD": 100
+   },
+   {
+    "Attr": 400
+   }
+  ],
+  "nota": "Print (27/12/2026): o conjunto lista só esta peça e as 4 linhas aparecem cinza (peça fora do corpo). Assumido que acendem com ela equipada.",
+  "ativacao_pendente": true
+ },
+ "cm_set_ult_azure": {
+  "nome": "[Ultimate] Azure Dragon (Orb + Scroll)",
+  "categoria": "relic",
+  "ativacao": {
+   "2": 5
+  },
+  "linhas": [
+   {
+    "Crit": 150
+   },
+   {
+    "CritDmg": 250
+   },
+   {
+    "CritDef": 250
+   },
+   {
+    "WD": 150
+   },
+   {
+    "PCKDmg": 20000
+   }
+  ],
+  "ativacao_pendente": true,
+  "nota": "Print do Scroll (27/12/2026): caixa compartilhada pelas 2 peças, linhas cinza. Antes estava somada dentro de cada peça (contava 2× com as duas). Ativação peça a peça a confirmar."
  }
 }

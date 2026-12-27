@@ -80,6 +80,26 @@
   "thumb": "thumbs/c966242b2ac903df.webp"
  },
  {
+  "id": "cm_dark_soul_sword",
+  "nome": "Dark Soul Sword",
+  "tipo": "arma",
+  "subtipo": "Sword",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_min": 9907,
+  "dano_max": 14352,
+  "ef": {
+   "WD": 180,
+   "Life": 15000,
+   "Vital": 15000,
+   "Crit": 150,
+   "CritDmg": 180,
+   "AR": -28
+  },
+  "nota": "Print do jogo enviado pelo dono em 27/12/2026. (+15). Linhas fixas: Weapon Dmg 180%, Max Life 15000, Max Vital 15000, Crit Rate 14000/10000 (+1000/10000 da base = 150), Crit Dmg 180%. Base: Damage 9907~14352 (+44882 do refino +15), Attack Rate -28, Balance 20, [Warrior] Atk Success Rate +4480; requer 2 of Heavenly Immortal, Str/Dex 340. Sem Option Switch Runes (Option Exchange 0/30). Skill: Heavenly Sun Thunder Sword.",
+  "thumb": "thumbs/074eec990efad1e1.webp"
+ },
+ {
   "id": "cm_qingdao_certified_bag_3",
   "nome": "Qingdao Certified Bag 3 (M)",
   "tipo": "Bag",
@@ -1206,5 +1226,106 @@
   },
   "nota": "Print do jogo enviado pelo dono em 27/12/2026. Belonging Items (Cash); Sealed Extension Available (1/6).",
   "thumb": "thumbs/f7c3ca254ac81275.webp"
+ },
+ {
+  "id": "cm_true_dragon_eye_ring",
+  "nome": "[True] Dragon Eye Ring",
+  "tipo": "Relic",
+  "set": "cm_set_true_black_dragon",
+  "ef": {
+   "Attr": 250,
+   "Life": 30000,
+   "PCKDmg": 15000,
+   "CritDmg": 250,
+   "WD": 200
+  },
+  "nota": "Print do jogo enviado pelo dono em 27/12/2026. Aparece como \"Unidentified Item\"; Sealed Extension Available (1/6).",
+  "thumb": "thumbs/b1a2639b3bcb3bb3.webp"
+ },
+ {
+  "id": "cm_true_black_dragon_heart_orb",
+  "nome": "[True] Black Dragon Heart Orb",
+  "tipo": "Relic",
+  "set": "cm_set_true_black_dragon",
+  "ef": {
+   "Attr": 250,
+   "Life": 30000,
+   "PCKDmg": 15000,
+   "CritDef": 250,
+   "DmgTakenDown": 10
+  },
+  "nota": "Print do jogo enviado pelo dono em 27/12/2026. Aparece como \"Unidentified Item\"; Sealed Extension Available (1/6). Reduce Physical/Chi Kung Damage by 10% = dano recebido −10%.",
+  "thumb": "thumbs/81b16852a521bbbc.webp"
+ },
+ {
+  "id": "cm_true_black_dragon_heartguard_pendant",
+  "nome": "[True] Black Dragon Heartguard Pendant",
+  "tipo": "Relic",
+  "set": "cm_set_true_black_dragon",
+  "ef": {
+   "Attr": 250,
+   "Life": 30000,
+   "PCKDmg": 15000,
+   "Res": 10000,
+   "ResPct": 10
+  },
+  "nota": "Print do jogo enviado pelo dono em 27/12/2026. Aparece como \"Unidentified Item\"; Sealed Extension Available (1/6).",
+  "thumb": "thumbs/ee1c73bea7c03ea9.webp"
+ },
+ {
+  "id": "cm_true_black_dragon_seal_yin",
+  "nome": "[True] Black Dragon Seal (Yin)",
+  "tipo": "Relic",
+  "set": "cm_set_true_black_dragon",
+  "ef": {
+   "Attr": 250,
+   "Life": 30000,
+   "PCKDmg": 15000,
+   "YinDmg": 20000,
+   "YinDmgPct": 20
+  },
+  "nota": "Print do jogo enviado pelo dono em 27/12/2026. Aparece como \"Unidentified Item\"; Sealed Extension Available (1/6). Os Seals (Yang), (Body) e (Soul) existem; falta print deles.",
+  "thumb": "thumbs/810c8f2065b9ad62.webp"
+ },
+ {
+  "id": "cm_vajra_of_enlightenment",
+  "nome": "Vajra of Enlightenment",
+  "tipo": "Relic",
+  "set": "cm_set_vajra_of_enlightenment",
+  "sealed_max": 6,
+  "ef": {
+   "Life": 30000,
+   "CritDmg": 350,
+   "Crit": 250,
+   "YYSB": 2000,
+   "Res": 5000
+  },
+  "nota": "Print do jogo enviado pelo dono em 27/12/2026. Relic (não pode usar 2 iguais); Sealed Extension 6/6.",
+  "thumb": "thumbs/94ba4d00f0e686c8.webp"
+ },
+ {
+  "id": "ult_azure_orb",
+  "_mesclar": true,
+  "set": "cm_set_ult_azure",
+  "ef": {
+   "Crit": 150,
+   "CritDmg": 180,
+   "AbsHP": 7,
+   "AbsVE": 7,
+   "Attr": 500
+  }
+ },
+ {
+  "id": "ult_azure_scroll",
+  "_mesclar": true,
+  "set": "cm_set_ult_azure",
+  "ef": {
+   "WD": 200,
+   "PCKDmg": 10000,
+   "Life": 30000,
+   "Res": 3000,
+   "CritDef": 150
+  },
+  "nota": "8th Anniversary (fev/2024). Print do dono (27/12/2026): linhas próprias (Relic) WD 200%, P/CK Dmg 10000, Life 30000, All Res 3000, Crit Def 150%; a caixa de cima (Crit 15000/10000, Crit Dmg 250%, Crit Def 250%, WD 150%, P/CK Dmg 20000) é o conjunto Orb + Scroll. Requer Humble Master 6."
  }
 ]
