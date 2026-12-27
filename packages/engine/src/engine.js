@@ -78,7 +78,7 @@ const Motor3 = (() => {
   // [Addition]: 2 linhas sorteadas na roupa ao refinar (entre +10 e +13); também trocam com item de cash.
   // Usam a mesma lista de opções do Sealed, mais as que só apareceram nelas. Valores vistos nos prints do jogo; o resto o jogador digita.
   const OPC_EXTRA = [["crit_def", "Critical Defense", "%", "CritDef", "c", 500, 20], ["wd_flat", "Weapon Damage", "", "WDflat", "c", 5000, 160], ["yang_dmg", "Yang Damage", "", "YangDmg", "c", 100000, 70],
-    ["yin_dmg", "Yin Damage", "", "YinDmg", "c", 100000, 70], ["soul_dmg", "Soul Damage", "", "SoulDmg", "c", 100000, 70], ["body_dmg", "Body Damage", "", "BodyDmg", "c", 100000, 70],
+    ["life_flat", "Maximum Life", "", "Life", "c", 100000, 3000], ["yin_dmg", "Yin Damage", "", "YinDmg", "c", 100000, 70], ["soul_dmg", "Soul Damage", "", "SoulDmg", "c", 100000, 70], ["body_dmg", "Body Damage", "", "BodyDmg", "c", 100000, 70],
     ["dodge", "Dodge", "", "Dodge", "c", 100000, 100], ["ck_dodge", "Chi Kung Dodge", "", "CKDodge", "c", 100000, 100]];
   const OPCOES = { ...SELADO, ...Object.fromEntries(OPC_EXTRA.map(([id, en, unid, chave, cat, cap, pad, fator]) => [id, { id, en, unid, chave, cat, cap, pad, fator:fator || 1 }])) };
   const OPCOES_LISTA = [...SELADO_LISTA.map(x => x[0]), ...OPC_EXTRA.map(x => x[0])];
@@ -86,7 +86,7 @@ const Motor3 = (() => {
   const temRunas = slot => slot === "arma";
   const temAdicao = slot => ["Hat", "Jacket", "Pants", "Boots", "Wristbands"].includes(slot);
   // Vistos: Dark Soul Spear (+18) e Dark Soul Dagger.
-  const RUNA_CONHECIDO = { "crit_dmg|medium":30, "crit_dmg|high":35, "min_wd|low":25, "yin_pct|lowest":20, "phys_pct|low":25, "drop|highest":16, "crit_def|medium":20, "max_wd|low":25, "min_wd|lowest":20, "phys_pct|lowest":20, "phys_pct|high":35,
+  const RUNA_CONHECIDO = { "crit_dmg|medium":30, "crit_dmg|high":35, "min_wd|low":25, "yin_pct|lowest":20, "phys_pct|low":25, "abs_life|medium":20, "life_flat|low":3000, "crit_dmg|highest":40, "dex|low":27, "drop|highest":16, "crit_def|medium":20, "max_wd|low":25, "min_wd|lowest":20, "phys_pct|lowest":20, "phys_pct|high":35,
     "str|lowest":22, "con|low":27, "wis|lowest":22, "abs_life|low":15, "soul_pct|lowest":20 };
   // Vistos no Dragon Slayer +15 (Hat, Jacket, Pants, Boots, Wristbands): opção → valor.
   const ADICAO_VISTO = { all_attr:10, str:20, life_pct:10, vital_pct:10, res_yin:70, abs_vital:10, res_body:70, ar_pct:10, ck_rate:10, con:20, yang_dmg:70, abs_life:10, wd_flat:160 };

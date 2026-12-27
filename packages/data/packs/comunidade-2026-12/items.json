@@ -55,9 +55,29 @@
    "AR": -28
   },
   "nota": "Print do jogo enviado pelo dono em 27/12/2026 (+15). Linhas fixas: Weapon Dmg 180%, Max Life 15000, Max Vital 15000, Crit Rate 14000/10000 (+1000/10000 da base = 150), Crit Dmg 180%. Base: Damage 9255~14386 (+44987 do refino +15), Attack Rate -28, Balance 20, requer 2 of Heavenly Immortal, Str/Dex 295. Option Switch Runes do print (ficam na build de cada jogador): High Crit Dmg 35%, Low Min WD 25%, Lowest Yin Damage 20%, Low Physical Damage 25%, Low Max WD 25%, Highest Drop 16%. Skill: Purple Soul Shattering Fist (18500~29200 por golpe).",
-  "thumb": "thumbs/c1b2a822f203f4f3.webp",
+  "thumb": "thumbs/a3bd93537bdec0d3.webp",
   "dano_min": 9255,
   "dano_max": 14386
+ },
+ {
+  "id": "cm_dark_soul_bracer",
+  "nome": "Dark Soul Bracer",
+  "tipo": "arma",
+  "subtipo": "Bracer",
+  "orn": "arma",
+  "refino_ref": 0,
+  "dano_tipo": "ck",
+  "dano_min": 11575,
+  "dano_max": 14928,
+  "ef": {
+   "WD": 180,
+   "Life": 15000,
+   "Vital": 15000,
+   "Crit": 150,
+   "CritDmg": 180
+  },
+  "nota": "Print do jogo enviado pelo dono em 27/12/2026 (+15). Linhas fixas: Weapon Dmg 180%, Max Life 15000, Max Vital 15000, Crit Rate 14000/10000 (+1000/10000 da base = 150), Crit Dmg 180%. Base: CK Damage 11575~14928 (+46650 do refino +15), [Chi Kung] Increases CK Success Rate +4660, requer 2 of Heavenly Immortal, Wis/Dex 295. Option Switch Runes do print (ficam na build de cada jogador): Medium Absorb Life 20/1000, Low Max Life 3000, Highest Crit Dmg 40%, Low Dex 27. Skill: Heavenly Flameburst Bomb.",
+  "thumb": "thumbs/c966242b2ac903df.webp"
  },
  {
   "id": "cm_qingdao_certified_bag_3",
