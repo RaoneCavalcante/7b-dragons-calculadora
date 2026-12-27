@@ -49,3 +49,5 @@ Atualizado em 27/12/2026. Confirmados por print até agora: Dragon Slayer, [Myst
 | National Honor Badge (bônus)<br><small>National Honor Badge (peça única: falta print com ela equipada)</small> | 1 | 1 peça → 3 linhas | 3 |
 | Heavenly Fate Black Dragon (4 relics)<br><small>Seal; Ring; Necklace; Emblem — print oficial (Blood of Iron 9) sem marcação por peça</small> | 4 | 2 → 2, 3 → 5, 4 → 16 | 16 |
 | [Divine Star] 9th Anniversary White Dragon (5 peças) | 5 | 2 → 2, 3 → 4, 4 → 6, 5 → 8 | 8 |
+| Ultimate Hwagog (Badge + Ring) | 2 | 2 peças → 7 linhas | 7 |
+| Soaring Dark Dragon (F)<br><small>só a Armor (F) cadastrada; faltam Hat, Pants, Wristbands, Boot</small> | 5 | 5 peças → 11 linhas | 11 |

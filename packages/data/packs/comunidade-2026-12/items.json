@@ -1156,5 +1156,55 @@
   },
   "nota": "Print do jogo enviado pelo dono em 27/12/2026. Relic (não pode usar 2 iguais). Requires 6 of Humble Master.",
   "thumb": "thumbs/2c520804ce2df538.webp"
+ },
+ {
+  "id": "cm_soaring_dark_dragon_armor_f",
+  "nome": "Soaring Dark Dragon Armor (F)",
+  "tipo": "Jacket",
+  "set": "cm_set_soaring_dark_dragon",
+  "classes": [
+   "vagabond"
+  ],
+  "refino_ref": 0,
+  "orn": "roupa",
+  "ef": {
+   "CritDef": 250,
+   "CritDmg": 80,
+   "PCKDef": 12000,
+   "Res": 4000,
+   "CC": 20
+  },
+  "nota": "Print do jogo enviado pelo dono em 27/12/2026 (+0). Vagabond Shirt Female, 4 Pocket(s), requer 12 of Heavenly Immortal, combinável (2/4). Faltam as outras 4 peças (Hat, Pants, Wristbands, Boot) e a versão (M).",
+  "thumb": "thumbs/47f9aff7e820b2ef.webp"
+ },
+ {
+  "id": "cm_ultimate_hwagog_badge",
+  "nome": "Ultimate Hwagog Badge",
+  "tipo": "Belonging",
+  "set": "cm_set_ultimate_hwagog",
+  "ef": {
+   "Life": 30000,
+   "CritDmg": 100,
+   "Res": 5000,
+   "PCKDmg": 8000,
+   "CC": 20
+  },
+  "nota": "Print do jogo enviado pelo dono em 27/12/2026. Belonging Items (Cash); Sealed Extension Available (1/6).",
+  "thumb": "thumbs/6caa6a848a6a3c5a.webp"
+ },
+ {
+  "id": "cm_ultimate_hwagog_ring",
+  "nome": "Ultimate Hwagog Ring",
+  "tipo": "Belonging",
+  "set": "cm_set_ultimate_hwagog",
+  "ef": {
+   "Life": 30000,
+   "Crit": 100,
+   "CritDef": 100,
+   "WD": 120,
+   "AbsHP": 8
+  },
+  "nota": "Print do jogo enviado pelo dono em 27/12/2026. Belonging Items (Cash); Sealed Extension Available (1/6).",
+  "thumb": "thumbs/f7c3ca254ac81275.webp"
  }
 ]

@@ -23,5 +23,8 @@
  },
  "epithets": {
   "$arquivo": "epithets.json"
+ },
+ "pets": {
+  "$arquivo": "pets.json"
  }
 }

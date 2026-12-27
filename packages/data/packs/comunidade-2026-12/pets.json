@@ -1,0 +1,18 @@
+[
+ {
+  "id": "fallingmoon",
+  "nome": "Falling Moon Spirit",
+  "rank": 5,
+  "propria": {
+   "nome": "Falling Moon Spirit (180)",
+   "ef": {
+    "YYSB": 5000,
+    "Res": 10000,
+    "Life": 30000,
+    "DmgVsHeretic": 5,
+    "DmgTakenDown": 5
+   }
+  },
+  "nota": "Print do jogo enviado pelo dono em 27/12/2026: por 30 min, Damage against Heretical Forces 5%, YYSB 5000, reduz Physical/Chi Kung Damage recebido em 5%, All Resistance 10000, Max Life 30000. Soul Energy 180."
+ }
+]

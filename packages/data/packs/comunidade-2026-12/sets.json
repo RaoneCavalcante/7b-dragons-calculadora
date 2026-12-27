@@ -527,5 +527,81 @@
  "set_ds9_white_dragon": {
   "_mesclar": true,
   "ativacao_pendente": true
+ },
+ "cm_set_soaring_dark_dragon": {
+  "nome": "Soaring Dark Dragon (F)",
+  "categoria": "roupa",
+  "ativacao": {
+   "5": 11
+  },
+  "linhas": [
+   {
+    "AtkSpd": 100
+   },
+   {
+    "Cooldown": 50
+   },
+   {
+    "Res": 4000
+   },
+   {
+    "Crit": 200
+   },
+   {
+    "CritDmg": 70
+   },
+   {
+    "ResPct": 5
+   },
+   {
+    "PCKDmg": 20000
+   },
+   {
+    "Res": 5000
+   },
+   {
+    "CritDmg": 120
+   },
+   {
+    "WD": 100
+   },
+   {
+    "ResPct": 10
+   }
+  ],
+  "ativacao_pendente": true,
+  "nota": "Linhas do print da Armor (F), 27/12/2026, todas cinza. Ativação peça a peça desconhecida; só a Armor está cadastrada."
+ },
+ "cm_set_ultimate_hwagog": {
+  "nome": "Ultimate Hwagog (Badge + Ring)",
+  "categoria": "belonging",
+  "ativacao": {
+   "2": 7
+  },
+  "linhas": [
+   {
+    "Attr": 800
+   },
+   {
+    "PCKDmg": 12000
+   },
+   {
+    "CritDmg": 100
+   },
+   {
+    "YYSB": 7500
+   },
+   {
+    "Res": 10000
+   },
+   {
+    "WD": 120
+   },
+   {
+    "Drop": 100
+   }
+  ],
+  "ativacao_pendente": true,
+  "nota": "Prints (27/12/2026) com as linhas cinza. Ativação peça a peça a confirmar."
  }
 }

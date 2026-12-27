@@ -155,13 +155,15 @@
     "packs/comunidade-2026-12/sets.json",
     "packs/comunidade-2026-12/items.json",
     "packs/comunidade-2026-12/ornaments.json",
-    "packs/comunidade-2026-12/epithets.json"
+    "packs/comunidade-2026-12/epithets.json",
+    "packs/comunidade-2026-12/pets.json"
    ],
    "contagem": {
-    "itens": 58,
+    "itens": 61,
     "ornamentos": 4,
-    "sets": 13,
-    "epithets": 1
+    "sets": 15,
+    "epithets": 1,
+    "pets": 1
    }
   }
  ]
