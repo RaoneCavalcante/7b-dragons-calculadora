@@ -40,6 +40,26 @@
   "dano_max": 15122
  },
  {
+  "id": "cm_dark_soul_glove",
+  "nome": "Dark Soul Glove",
+  "tipo": "arma",
+  "subtipo": "Gloves",
+  "orn": "arma",
+  "refino_ref": 0,
+  "ef": {
+   "WD": 180,
+   "Life": 15000,
+   "Vital": 15000,
+   "Crit": 150,
+   "CritDmg": 180,
+   "AR": -28
+  },
+  "nota": "Print do jogo enviado pelo dono em 27/12/2026 (+15). Linhas fixas: Weapon Dmg 180%, Max Life 15000, Max Vital 15000, Crit Rate 14000/10000 (+1000/10000 da base = 150), Crit Dmg 180%. Base: Damage 9255~14386 (+44987 do refino +15), Attack Rate -28, Balance 20, requer 2 of Heavenly Immortal, Str/Dex 295. Option Switch Runes do print (ficam na build de cada jogador): High Crit Dmg 35%, Low Min WD 25%, Lowest Yin Damage 20%, Low Physical Damage 25%, Low Max WD 25%, Highest Drop 16%. Skill: Purple Soul Shattering Fist (18500~29200 por golpe).",
+  "thumb": "thumbs/c1b2a822f203f4f3.webp",
+  "dano_min": 9255,
+  "dano_max": 14386
+ },
+ {
   "id": "cm_qingdao_certified_bag_3",
   "nome": "Qingdao Certified Bag 3 (M)",
   "tipo": "Bag",
