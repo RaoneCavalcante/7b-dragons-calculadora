@@ -8,6 +8,9 @@
  "depende": [
   "base"
  ],
+ "tipos_arma": [
+  "Gloves"
+ ],
  "descricao": "Itens lidos de prints do jogo (dono do projeto e comunidade). Só o que o print mostra; o que não tem chave no motor fica na nota.",
  "sets": {
   "$arquivo": "sets.json"

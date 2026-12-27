@@ -807,5 +807,36 @@
   },
   "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas da peça (rosa); as da caixa ficam no bônus da Deco, como na Scorching Flame Demon. Combina (0/4).",
   "thumb": "thumbs/9860d24bc6458eff.webp"
+ },
+ {
+  "id": "cm_2024_white_christmas_costume_m",
+  "nome": "[2024] White Christmas Costume (M)",
+  "tipo": "Deco",
+  "set": "cm_set_2024_white_christmas_costume",
+  "orn": "deco",
+  "ef": {
+   "Attr": 300,
+   "Life": 32000,
+   "WD": 250,
+   "CritDef": 250,
+   "Drop": 40
+  },
+  "nota": "Print do jogo (26/12/2026). Linhas verdes (bônus da própria peça, acesas com ela equipada): Physical/Chi Kung Damage 15000, YYSB Damage 5000, All Resistance 7500. \"Possible to combine an item (3/4)\"."
+ },
+ {
+  "id": "dz26_sea_bis_hat",
+  "_mesclar": true,
+  "refino_linhas": {
+   "tipo": "ck",
+   "por_nivel": {
+    "CKDef": 15,
+    "CKAR": 50,
+    "CKDmgPct2": 1
+   },
+   "fonte": "print do Helm +15 (26/12/2026): Chi Kung Defense 225, Chi Kung Attack Rating 750, Chi Kung Damage 15% ÷ 15"
+  },
+  "high_end": {
+   "PvpDef": 1.5
+  }
  }
 ]

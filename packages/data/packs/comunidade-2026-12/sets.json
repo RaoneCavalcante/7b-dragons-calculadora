@@ -104,5 +104,23 @@
    }
   ],
   "nota": "Print do jogo enviado pelo dono em 26/12/2026. Caixa da Deco (vale com a peça vestida)."
+ },
+ "cm_set_2024_white_christmas_costume": {
+  "nome": "[2024] White Christmas Costume (M)",
+  "categoria": "deco",
+  "ativacao": {
+   "1": 3
+  },
+  "linhas": [
+   {
+    "PCKDmg": 15000
+   },
+   {
+    "YYSB": 5000
+   },
+   {
+    "Res": 7500
+   }
+  ]
  }
 }
