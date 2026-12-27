@@ -4,8 +4,9 @@ O tooltip do jogo mostra as linhas verdes do conjunto, mas só acende cada linha
 Para os conjuntos abaixo, ninguém enviou ainda um print com o conjunto incompleto. A calculadora usa a melhor hipótese
 (normalmente: tudo acende só com o conjunto completo) e mostra um aviso cinza no cartão do item.
 
-Regra observada nas relics: em conjuntos de 2 relics a 1ª peça não acende nada e tudo acende com a 2ª; em alguns
-conjuntos de 3 relics as linhas só começam a acender a partir da 2ª peça (outros, como Failed Frozen, já acendem com 1).
+Não existe regra fixa: cada relic (e cada versão ou evento da mesma relic) pode acender de um jeito. Há conjuntos de 2 relics
+em que a 1ª peça não acende nada, conjuntos de 3 que só começam na 2ª peça e outros (como Failed Frozen) que já acendem com 1.
+Por isso cada conjunto só sai desta lista com print.
 
 **Como ajudar:** equipe uma peça, tire print do tooltip; equipe a segunda, tire outro print; e assim por diante. Envie pelo botão
 "Enviar prints" do site. Fontes de fórum também valem, se mostrarem o tooltip com o conjunto incompleto.
