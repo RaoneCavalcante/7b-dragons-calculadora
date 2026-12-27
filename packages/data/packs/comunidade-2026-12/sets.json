@@ -3,6 +3,7 @@
   "nome": "Qingdao Certified Bag",
   "categoria": "bag",
   "ativacao": {
+   "1": 2,
    "2": 4
   },
   "linhas": [
@@ -19,7 +20,7 @@
     "Crit": 43
    }
   ],
-  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas do conjunto (Bag 3 + Bag 4). 'Maximum Martial Art Damage +18%' não tem chave no motor (fica só aqui)."
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Linhas do conjunto (Bag 3 + Bag 4). 'Maximum Martial Art Damage +18%' não tem chave no motor (fica só aqui). Prints de 26/12/2026: com 1 bolsa acendem 2 linhas (Crit Dmg 70%, All Resistance 850); com as 2, todas (+ Maximum Martial Art Damage 18%, sem chave no motor)."
  },
  "cm_set_radiant_talisman": {
   "nome": "Radiant Talisman (par)",
@@ -199,5 +200,84 @@
     "5": 5
    }
   }
+ },
+ "cm_set_autumn_celebration": {
+  "nome": "Autumn Celebration",
+  "categoria": "relic",
+  "ativacao": {
+   "2": 3,
+   "3": 6,
+   "4": 8
+  },
+  "linhas": [
+   {
+    "Attr": 250
+   },
+   {
+    "Life": 30000
+   },
+   {
+    "CritDef": 25
+   },
+   {
+    "PCKDmg": 32500
+   },
+   {
+    "CritDmg": 75
+   },
+   {
+    "Crit": 50
+   },
+   {
+    "Exp": 65
+   },
+   {
+    "Drop": 45
+   }
+  ],
+  "nota": "Prints equipando peça por peça (26/12/2026): 1 peça = nada; 2 = 3 linhas; 3 = 6; 4 = 8."
+ },
+ "cm_set_10th_anniv_jewel": {
+  "nome": "[10th Anniversary] Jewel",
+  "categoria": "relic",
+  "ativacao": {
+   "2": 4
+  },
+  "linhas": [
+   {},
+   {
+    "ResPct": 20
+   },
+   {
+    "Exp": 100
+   },
+   {
+    "Drop": 100
+   }
+  ],
+  "nota": "Prints (26/12/2026): 1 peça = nada; 2 = as 4 linhas. 1ª linha \"Increase YYSB Damage by 20%\" (YYSB em %) ainda sem chave no motor."
+ },
+ "set_hermit_sage_bag": {
+  "nome": "[Extreme] Hermit Sage Bag (3+4)",
+  "categoria": "bag",
+  "ativacao": {
+   "1": 1,
+   "2": 4
+  },
+  "linhas": [
+   {
+    "Attr": 200
+   },
+   {
+    "Res": 2500
+   },
+   {
+    "WD": 50
+   },
+   {
+    "Crit": 75
+   }
+  ],
+  "nota": "Prints de 26/12/2026: com 1 bolsa acende só All Attribution 200; com as 2, as 4 linhas."
  }
 }

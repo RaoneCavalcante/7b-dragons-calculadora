@@ -903,5 +903,95 @@
   "high_end": {
    "PvpDef": 1.5
   }
+ },
+ {
+  "id": "cm_autumn_celebration_ring",
+  "nome": "Autumn Celebration Ring",
+  "tipo": "Relic",
+  "set": "cm_set_autumn_celebration",
+  "ef": {
+   "CritDmg": 65,
+   "Life": 20000,
+   "PCKDmg": 32500,
+   "AtkSpd": 80,
+   "Exp": 35
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Relic (não pode usar 2 iguais); Sealed Extension Available (1/6).",
+  "thumb": "thumbs/2d9e02c4da75d52b.webp"
+ },
+ {
+  "id": "cm_autumn_celebration_necklace",
+  "nome": "Autumn Celebration Necklace",
+  "tipo": "Relic",
+  "set": "cm_set_autumn_celebration",
+  "ef": {
+   "WD": 80,
+   "AbsHP": 3,
+   "Crit": 40,
+   "Cooldown": 40,
+   "Drop": 25
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Relic (não pode usar 2 iguais); Sealed Extension Available (1/6).",
+  "thumb": "thumbs/2c636c5513adc5a2.webp"
+ },
+ {
+  "id": "cm_autumn_celebration_bracelet",
+  "nome": "Autumn Celebration Bracelet",
+  "tipo": "Relic",
+  "set": "cm_set_autumn_celebration",
+  "ef": {
+   "PCKDmg": 10000,
+   "PCKDef": 10000,
+   "CritDmg": 60,
+   "CritDef": 75,
+   "MoveSpd": 30
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Relic (não pode usar 2 iguais); Sealed Extension Available (1/6).",
+  "thumb": "thumbs/ebfb990be81c04e2.webp"
+ },
+ {
+  "id": "cm_autumn_celebration_medal",
+  "nome": "Autumn Celebration Medal",
+  "tipo": "Relic",
+  "set": "cm_set_autumn_celebration",
+  "ef": {
+   "Crit": 40,
+   "Attr": 150,
+   "WD": 90,
+   "Res": 5000,
+   "MoveSpd": 50
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Relic (não pode usar 2 iguais); Sealed Extension Available (1/6).",
+  "thumb": "thumbs/24c507e49e9c8c6f.webp"
+ },
+ {
+  "id": "cm_10th_anniv_sacred_moonlight_jewel",
+  "nome": "[10th Anniversary] Sacred Moonlight Jewel",
+  "tipo": "Relic",
+  "set": "cm_set_10th_anniv_jewel",
+  "ef": {
+   "CritDmg": 250,
+   "WD": 200,
+   "Crit": 200,
+   "AbsHP": 2,
+   "CC": 20
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Relic (não pode usar 2 iguais); Sealed Extension Available (1/6). No jogo aparece como \"Unidentified Item\".",
+  "thumb": "thumbs/35b49e39872e4d4c.webp"
+ },
+ {
+  "id": "cm_10th_anniv_radiant_sunlight_jewel",
+  "nome": "[10th Anniversary] Radiant Sunlight Jewel",
+  "tipo": "Relic",
+  "set": "cm_set_10th_anniv_jewel",
+  "ef": {
+   "Attr": 500,
+   "PCKDmg": 20000,
+   "Res": 5000,
+   "YYSB": 5000,
+   "AbsVE": 2
+  },
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Relic (não pode usar 2 iguais); Sealed Extension Available (1/6). No jogo aparece como \"Unidentified Item\".",
+  "thumb": "thumbs/dc64102936192063.webp"
  }
 ]
