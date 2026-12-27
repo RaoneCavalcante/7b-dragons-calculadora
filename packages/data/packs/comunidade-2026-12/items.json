@@ -1025,5 +1025,96 @@
   "id": "hgs_wrist",
   "_mesclar": true,
   "nota": "Kowloon Memorial (mai-jun/2025), crafting Wan Daye. Combinável (2/4). Ativação do set por nº de peças é estimativa (o tooltip mostra só as 8 linhas). Também: Crash-Formation 1500/10000 e Balance increased (sem chave). Print (M) de 27/12/2026 confere; linhas sem chave no motor: Crash-Formation 1500/10000 e Balance increased."
+ },
+ {
+  "id": "cm_national_honor_badge",
+  "nome": "National Honor Badge",
+  "tipo": "Relic",
+  "set": "cm_set_national_honor_badge",
+  "ef": {
+   "Res": 1500,
+   "CritDmg": 180,
+   "WD": 180,
+   "CritDef": 120,
+   "Crit": 120
+  },
+  "nota": "Print do jogo enviado pelo dono em 27/12/2026. Relic (não pode usar 2 iguais). Sealed Extension Available (1/6).",
+  "thumb": "thumbs/ae81d69ca03f0721.webp"
+ },
+ {
+  "id": "cm_true_soul_calming_bead",
+  "nome": "[True] Soul Calming Bead",
+  "tipo": "Relic",
+  "set": "cm_set_true_soul_calming",
+  "ef": {
+   "Life": 30000,
+   "CritDmg": 180,
+   "PCKDmg": 10000,
+   "YYSB": 3000,
+   "CC": 10
+  },
+  "sealed_max": 6,
+  "nota": "Print do jogo enviado pelo dono em 27/12/2026. Relic (não pode usar 2 iguais). No jogo aparece como \"Unidentified Item\". Sealed Extension 6/6.",
+  "thumb": "thumbs/a3358ffef58e20e3.webp"
+ },
+ {
+  "id": "cm_true_soul_calming_tablet",
+  "nome": "[True] Soul Calming Tablet",
+  "tipo": "Relic",
+  "set": "cm_set_true_soul_calming",
+  "ef": {
+   "Crit": 100,
+   "CritDef": 150,
+   "Res": 3000,
+   "WD": 100,
+   "Attr": 200
+  },
+  "sealed_max": 6,
+  "nota": "Print do jogo enviado pelo dono em 27/12/2026. Relic (não pode usar 2 iguais). No jogo aparece como \"Unidentified Item\". Sealed Extension 6/6.",
+  "thumb": "thumbs/129ea110537e053a.webp"
+ },
+ {
+  "id": "cm_failed_frozen_carp_statue",
+  "nome": "Failed Frozen Carp Statue",
+  "tipo": "Relic",
+  "set": "cm_set_failed_frozen",
+  "ef": {
+   "Life": 18000,
+   "Vital": 18000,
+   "Attr": 360,
+   "CritDef": 132,
+   "Crit": 100
+  },
+  "nota": "Print do jogo enviado pelo dono em 27/12/2026. Relic (não pode usar 2 iguais). Requires 6 of Humble Master.",
+  "thumb": "thumbs/dade819def86283b.webp"
+ },
+ {
+  "id": "cm_failed_frozen_turtle_statue",
+  "nome": "Failed Frozen Turtle Statue",
+  "tipo": "Relic",
+  "set": "cm_set_failed_frozen",
+  "ef": {
+   "DmgFlat": 15000,
+   "CKDmgFlat": 15000,
+   "CritDmg": 150,
+   "MoveSpd": 50
+  },
+  "nota": "Print do jogo enviado pelo dono em 27/12/2026. Relic (não pode usar 2 iguais). Requires 6 of Humble Master. Maximum Martial Art Damage 60% sem chave no motor (só nota).",
+  "thumb": "thumbs/1b23ee31da167fef.webp"
+ },
+ {
+  "id": "cm_failed_frozen_snake_statue",
+  "nome": "Failed Frozen Snake Statue",
+  "tipo": "Relic",
+  "set": "cm_set_failed_frozen",
+  "ef": {
+   "AbsHP": 1.2,
+   "Res": 460,
+   "PCKDef": 15000,
+   "WD": 150,
+   "Crash": 36
+  },
+  "nota": "Print do jogo enviado pelo dono em 27/12/2026. Relic (não pode usar 2 iguais). Requires 6 of Humble Master.",
+  "thumb": "thumbs/2c520804ce2df538.webp"
  }
 ]

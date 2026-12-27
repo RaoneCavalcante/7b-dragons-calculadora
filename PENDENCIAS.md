@@ -4,11 +4,14 @@ O tooltip do jogo mostra as linhas verdes do conjunto, mas só acende cada linha
 Para os conjuntos abaixo, ninguém enviou ainda um print com o conjunto incompleto. A calculadora usa a melhor hipótese
 (normalmente: tudo acende só com o conjunto completo) e mostra um aviso cinza no cartão do item.
 
+Regra observada nas relics: em conjuntos de 2 relics a 1ª peça não acende nada e tudo acende com a 2ª; em alguns
+conjuntos de 3 relics as linhas só começam a acender a partir da 2ª peça (outros, como Failed Frozen, já acendem com 1).
+
 **Como ajudar:** equipe uma peça, tire print do tooltip; equipe a segunda, tire outro print; e assim por diante. Envie pelo botão
 "Enviar prints" do site. Fontes de fórum também valem, se mostrarem o tooltip com o conjunto incompleto.
 
 Atualizado em 27/12/2026. Confirmados por print até agora: Dragon Slayer, [Mystic Sea] Black Iron Scale, Autumn Celebration,
-[10th Anniversary] Jewel, Heaven's Guard Spirit, Qingdao Certified Bag, [Extreme] Hermit Sage Bag, Blooming Cloud Bag.
+[10th Anniversary] Jewel, Heaven's Guard Spirit, Failed Frozen Statues, Dark Dragon (trio), Qingdao Certified Bag, [Extreme] Hermit Sage Bag, Blooming Cloud Bag.
 
 | Conjunto | Peças | Hoje a calculadora assume | Linhas |
 |---|---|---|---|
@@ -41,3 +44,5 @@ Atualizado em 27/12/2026. Confirmados por print até agora: Dragon Slayer, [Myst
 | Shihui Travel Bag<br><small>Shihui Travel Bag 1; Shihui Travel Bag 2</small> | 2 | 2 peças → 5 linhas | 5 |
 | Sky Thunder Dragon (Orb + Crystal)<br><small>Reverse Scale Orb of the Sky Thunder Dragon; Draconic Eye Crystal of the Sky Thunder Dragon</small> | 2 | 2 peças → 6 linhas | 6 |
 | Strong Body Christmas (Costume + Bag [1] + Bag [2])<br><small>Strong Body Christmas Costume; Strong Body Christmas Bag [1]; Strong Body Christmas Bag [2]</small> | 3 | 3 peças → 3 linhas | 3 |
+| [True] Soul Calming Bead/Tablet<br><small>[True] Soul Calming Bead; [True] Soul Calming Tablet</small> | 2 | 2 peças → 3 linhas | 3 |
+| National Honor Badge (bônus)<br><small>National Honor Badge (peça única: falta print com ela equipada)</small> | 1 | 1 peça → 3 linhas | 3 |

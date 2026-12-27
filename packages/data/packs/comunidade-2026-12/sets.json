@@ -430,5 +430,93 @@
    }
   ],
   "nota": "Prints peça por peça (27/12/2026): 1 peça → 1 linha, 2 → 2, 3 → 3, 4 → 5, 5 → 8. Linha Physical/Chi Kung Damage corrigida para 7500 (era 5000)."
+ },
+ "cm_set_failed_frozen": {
+  "nome": "Failed Frozen Statues (trio)",
+  "categoria": "relic",
+  "ativacao": {
+   "1": 3,
+   "2": 6,
+   "3": 12
+  },
+  "linhas": [
+   {
+    "PhysRefl": 30
+   },
+   {
+    "CKRefl": 30
+   },
+   {
+    "YinDmg": 7200
+   },
+   {
+    "CritDmg": 168
+   },
+   {
+    "MinArtPct": 100
+   },
+   {
+    "PvpOffset": 30
+   },
+   {
+    "Crit": 115
+   },
+   {
+    "Crash": 40
+   },
+   {
+    "YYSB": 12000
+   },
+   {
+    "WD": 120
+   },
+   {
+    "MinWD": 4700
+   },
+   {
+    "MaxWD": 7500
+   }
+  ],
+  "nota": "Prints peça por peça (27/12/2026): 1 peça → 3 linhas, 2 → 6, 3 → 12. Versão menor do Frozen Statues."
+ },
+ "cm_set_true_soul_calming": {
+  "nome": "[True] Soul Calming Bead/Tablet",
+  "categoria": "relic",
+  "ativacao": {
+   "2": 3
+  },
+  "linhas": [
+   {
+    "PCKDmg": 10000
+   },
+   {
+    "Exp": 100
+   },
+   {
+    "Drop": 100
+   }
+  ],
+  "ativacao_pendente": true,
+  "nota": "Print (27/12/2026) com as linhas cinza. Pela regra que o dono observou nas relics de 2 peças (a 1ª não acende nada, tudo acende com a 2ª), assumido 2 peças → 3 linhas."
+ },
+ "cm_set_national_honor_badge": {
+  "nome": "National Honor Badge (bônus)",
+  "categoria": "relic",
+  "ativacao": {
+   "1": 3
+  },
+  "linhas": [
+   {
+    "Life": 25000
+   },
+   {
+    "PCKDmg": 12000
+   },
+   {
+    "CC": 10
+   }
+  ],
+  "ativacao_pendente": true,
+  "nota": "Print (27/12/2026): o conjunto lista só esta peça; as 3 linhas aparecem cinza no print. Assumido que acendem com ela equipada; falta print com a peça equipada."
  }
 }
