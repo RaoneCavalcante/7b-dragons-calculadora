@@ -26,6 +26,7 @@
   "nome": "Radiant Talisman (par)",
   "categoria": "belonging",
   "ativacao": {
+   "1": 3,
    "2": 6
   },
   "linhas": [
@@ -48,7 +49,7 @@
     "Crit": 120
    }
   ],
-  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Caixa do conjunto igual nas duas peças (Pearl + Sapphire)."
+  "nota": "Print do jogo enviado pelo dono em 26/12/2026. Caixa do conjunto igual nas duas peças (Pearl + Sapphire). Prints de 29/12/2026: só o Sapphire equipado acende as 3 primeiras linhas (Life, Damage, Chi Kung Damage); com as 2 peças acendem as 6."
  },
  "cm_set_10s": {
   "nome": "[10s] (Nine-Tail Fox, Demonized Orb, Double Smasher, Black Witch Goku)",
@@ -677,7 +678,7 @@
   "nome": "Heroic Azure Waves",
   "categoria": "belonging",
   "ativacao": {
-   "3": 16
+   "2": 1
   },
   "linhas": [
    {
@@ -730,13 +731,13 @@
    }
   ],
   "ativacao_pendente": true,
-  "nota": "Print do Heroic Ring of Azure Waves (27/12/2026), linhas cinza. O conjunto lista Heroic Mantle, Heroic Ring e 6 amuletos/talismãs de clã (Heavenly Demon, Sacred Flower, Brotherhood, Wu-Tang, Shaolin, Beggar) — provavelmente só 1 amuleto por personagem. Hipótese provisória: 3 peças acendem tudo; os amuletos ainda não estão cadastrados. \"Chi Kung Critical Rate 18000/10000\" ainda não entra no cálculo."
+  "nota": "Print do Heroic Ring of Azure Waves (27/12/2026), linhas cinza. O conjunto lista Heroic Mantle, Heroic Ring e 6 amuletos/talismãs de clã (Heavenly Demon, Sacred Flower, Brotherhood, Wu-Tang, Shaolin, Beggar) — provavelmente só 1 amuleto por personagem. Hipótese provisória: 3 peças acendem tudo; os amuletos ainda não estão cadastrados. \"Chi Kung Critical Rate 18000/10000\" ainda não entra no cálculo. Prints de 29/12/2026: só o Mantle equipado não acende nada; Mantle + Ring acendem só a 1ª linha (All Attribution 300). Com os amuletos de clã: a confirmar por print."
  },
  "cm_set_heroic_crimson_flame": {
   "nome": "Heroic Crimson Flame",
   "categoria": "belonging",
   "ativacao": {
-   "3": 16
+   "2": 1
   },
   "linhas": [
    {
@@ -789,6 +790,25 @@
    }
   ],
   "ativacao_pendente": true,
-  "nota": "Print do Heroic Ring of Crimson Flame (27/12/2026), linhas cinza. O conjunto lista Heroic Mantle, Heroic Ring e 6 amuletos/talismãs de clã (Heavenly Demon, Sacred Flower, Brotherhood, Wu-Tang, Shaolin, Beggar) — provavelmente só 1 amuleto por personagem. Hipótese provisória: 3 peças acendem tudo; os amuletos ainda não estão cadastrados."
+  "nota": "Print do Heroic Ring of Crimson Flame (27/12/2026), linhas cinza. O conjunto lista Heroic Mantle, Heroic Ring e 6 amuletos/talismãs de clã (Heavenly Demon, Sacred Flower, Brotherhood, Wu-Tang, Shaolin, Beggar) — provavelmente só 1 amuleto por personagem. Hipótese provisória: 3 peças acendem tudo; os amuletos ainda não estão cadastrados. Prints de 29/12/2026: só o Mantle equipado não acende nada; Mantle + Ring acendem só a 1ª linha (All Attribution 300). Com os amuletos de clã: a confirmar por print."
+ },
+ "cm_set_xmas_bag_2026": {
+  "nome": "[2026] Christmas Bag",
+  "categoria": "bag",
+  "ativacao": {
+   "2": 3
+  },
+  "linhas": [
+   {
+    "Drop": 20
+   },
+   {
+    "Res": 1000
+   },
+   {
+    "CritDef": 50
+   }
+  ],
+  "nota": "Prints do dono (29/12/2026): com só a (M, 2) as linhas ficam brancas; com (M, 1) + (M, 2) as 3 acendem. O conjunto lista também (F, 1) e (F, 2), ainda sem print."
  }
 }

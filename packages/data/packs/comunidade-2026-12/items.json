@@ -1344,7 +1344,15 @@
  {
   "id": "ek_heroic_mantle_of_azure_waves",
   "_mesclar": true,
-  "set": "cm_set_heroic_azure_waves"
+  "set": "cm_set_heroic_azure_waves",
+  "ef": {
+   "Exp": 150,
+   "Life": 30000,
+   "WD": 100,
+   "CKCrit": 120,
+   "AtkSpd": 60
+  },
+  "nota": "Corrigido pelo print do dono (29/12/2026): a linha é Chi Kung Critical Rate 12000/10000 (não a física). Belonging Items (Cash), requer 12 of Heavenly Immortal, Sealed Extension 6/6."
  },
  {
   "id": "ek_heroic_ring_of_crimson_flame",
@@ -1362,12 +1370,43 @@
  {
   "id": "ek_heroic_mantle_of_crimson_flame",
   "_mesclar": true,
-  "set": "cm_set_heroic_crimson_flame"
+  "set": "cm_set_heroic_crimson_flame",
+  "nota": "Conferido pelo print do dono (29/12/2026): Life 30000, Physical Critical Rate 12000/10000, WD 100%, Atk Speed 60%, Exp 150%. Requer 12 of Heavenly Immortal, Sealed Extension 6/6."
  },
  {
   "id": "deco_bloodline_red_immortal",
   "_mesclar": true,
   "orn": "deco",
   "nota": "Altar of the Forgotten God (set/2024), [Bloodline] Red Immortal Exchange Ticket. Print do jogo (29/12/2026, versão M): linhas da peça e da caixa iguais ao cadastro; Vagabond Deco; Not combinable. 4 slots de ornamento (no print, 4× Common Ornament: YYSB 500 / All Resistance 700)."
+ },
+ {
+  "id": "cm_xmas_bag_2026_m1",
+  "nome": "[2026] Christmas Bag (M, 1)",
+  "tipo": "Bag",
+  "set": "cm_set_xmas_bag_2026",
+  "par": "12",
+  "ef": {
+   "CritDmg": 35,
+   "Crit": 30,
+   "WD": 25,
+   "Life": 2500
+  },
+  "nota": "Print do dono (29/12/2026). Vagabond Bag Male. Linhas próprias: Crit Dmg 35%, Crit Rate 3000/10000, Weapon Damage 25%, Max Life 2500.",
+  "thumb": "thumbs/f2e3c069d95cff47.webp"
+ },
+ {
+  "id": "cm_xmas_bag_2026_m2",
+  "nome": "[2026] Christmas Bag (M, 2)",
+  "tipo": "Bag",
+  "set": "cm_set_xmas_bag_2026",
+  "par": "12",
+  "ef": {
+   "CritDmg": 35,
+   "Crit": 30,
+   "WD": 25,
+   "Life": 2500
+  },
+  "nota": "Print do dono (29/12/2026). Vagabond Bag Male. Linhas próprias: Crit Dmg 35%, Crit Rate 3000/10000, Weapon Damage 25%, Max Life 2500.",
+  "thumb": "thumbs/f2e3c069d95cff47.webp"
  }
 ]
