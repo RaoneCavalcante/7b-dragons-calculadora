@@ -286,6 +286,7 @@
  "dados.pecas": "{n|# piece|# pieces}",
  "tip.semMudanca": "No change in the window's attributes.",
  "tip.seEquipar": "If equipped in {slot}",
+ "tip.seTrocar": "If it replaces {nome} in {slot}",
  "tip.setInfo": "{n|# piece|# pieces} · {a}/{t} lines",
  "tip.equipadoEm": "✓ Equipped in {slot}",
  "tip.duplo": "Double-tap also equips.",

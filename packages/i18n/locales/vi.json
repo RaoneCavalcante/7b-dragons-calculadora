@@ -286,6 +286,7 @@
  "dados.pecas": "{n} món",
  "tip.semMudanca": "Không thay đổi chỉ số trong bảng.",
  "tip.seEquipar": "Nếu trang bị vào {slot}",
+ "tip.seTrocar": "Nếu thay {nome} ở {slot}",
  "tip.setInfo": "{n} món · {a}/{t} dòng",
  "tip.equipadoEm": "✓ Đang trang bị ở {slot}",
  "tip.duplo": "Chạm hai lần cũng trang bị.",

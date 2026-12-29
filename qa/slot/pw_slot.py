@@ -39,7 +39,7 @@ with sync_playwright() as p:
     antes = dict(s); dbl(pg, rel[16]); s = sim(pg)
     ok(s == antes and "ocupados" in toast(pg), "17ª relic com tudo cheio → aviso, nada sobrescrito")
     vis(pg, f'#bau [data-sq="{rel[16]}"]').click(); pg.wait_for_timeout(150)
-    ok(pg.is_visible("#tip") and "ocupados" in pg.inner_text("#tip") and pg.locator("#tip [data-eq]").count() == 0, "tooltip da 17ª mostra 'slots ocupados' e não oferece Equipar")
+    ok(pg.is_visible("#tip") and pg.locator("#tip .tcmp").count() == 2 and pg.locator("#tip [data-eq][data-slot]").count() == 2 and "substituir" in pg.inner_text("#tip").lower(), "tooltip da 17ª mostra a prévia de trocar com as 2 mais fracas, cada uma com 'Equipar em'")
     vis(pg, "#janela .cell[data-slot=R5]").click(); pg.wait_for_timeout(200)
     pg.mouse.move(5, 5); pg.wait_for_timeout(300)
     dbl(pg, rel[16]); s = sim(pg)

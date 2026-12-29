@@ -15,9 +15,21 @@ function tipItem(it) {
   let dif = "";
   const cheio = !slot && !eq && Motor3.escolherSlot(estado.sim, cat, it.id, sel).motivo === "cheio";
   if (slot && !(eq && eq[0] === slot)) { const tr = Motor3.simularTroca(estado.sim, cat, baseAtual(), slot, it.id); if (tr.ok) dif = `<div class="tcmp"><h5>${t("tip.seEquipar", { slot:esc(NOME_SLOT[slot]) })}</h5>${difTip(tr.r)}</div>`; }
+  // Todos os slots ocupados: prévia de trocar pelo(s) mais fraco(s) já equipado(s), com botão para equipar no lugar dele.
+  let trocas = "";
+  if (cheio) {
+    const sl = estado.sim.slots || {};
+    const alvos = Motor3.slotsDoItem(cat, it.id).filter(s => sl[s] && cat.item(sl[s]))
+      .sort((x, y) => Motor3.forcaItem(cat.item(sl[x]), cat) - Motor3.forcaItem(cat.item(sl[y]), cat)).slice(0, 2);
+    for (const s of alvos) {
+      const tr = Motor3.simularTroca(estado.sim, cat, baseAtual(), s, it.id); if (!tr.ok) continue;
+      dif += `<div class="tcmp"><h5>${t("tip.seTrocar", { nome:esc(cat.item(sl[s]).nome), slot:esc(NOME_SLOT[s]) })}</h5>${difTip(tr.r)}</div>`;
+      trocas += `<button class="cap sm" data-eq="${esc(it.id)}" data-slot="${s}">${t("comum.equiparEm", { slot:esc(NOME_SLOT[s]) })}</button>`;
+    }
+  }
   // Cartão igual ao do jogo (só leitura) + comparação e botões da calculadora fora do cartão.
   return `${cartaoItem(it, { slotEq:eq ? eq[0] : null, fechar:"tipx" })}${dif}
-    <div class="tb">${slot && !(eq && eq[0] === slot) ? `<button class="cap sm" data-eq="${esc(it.id)}" data-slot="${slot}">${eq ? t("comum.equiparEm", { slot:esc(NOME_SLOT[slot]) }) : t("comum.equipar")}</button>` : ""}${cheio ? `<p class="tno">${t("tip.slotsCheios", { tipo:esc(it.tipo) })}</p>` : ""}${eq ? `<button class="cap ghost sm" data-tirar="${eq[0]}">${t("comum.desequipar")}</button>` : ""}${it._pacote === "custom" ? `<button class="cap ghost sm" data-edit="${esc(it.id)}">${t("comum.editar")}</button>` : ""}</div>`;
+    <div class="tb">${slot && !(eq && eq[0] === slot) ? `<button class="cap sm" data-eq="${esc(it.id)}" data-slot="${slot}">${eq ? t("comum.equiparEm", { slot:esc(NOME_SLOT[slot]) }) : t("comum.equipar")}</button>` : ""}${trocas || (cheio ? `<p class="tno">${t("tip.slotsCheios", { tipo:esc(it.tipo) })}</p>` : "")}${eq ? `<button class="cap ghost sm" data-tirar="${eq[0]}">${t("comum.desequipar")}</button>` : ""}${it._pacote === "custom" ? `<button class="cap ghost sm" data-edit="${esc(it.id)}">${t("comum.editar")}</button>` : ""}</div>`;
 }
 function tipOrn(o) {
   const ps = pecasOrn(); const peca = ps.includes(ornPeca) ? ornPeca : ps[0];

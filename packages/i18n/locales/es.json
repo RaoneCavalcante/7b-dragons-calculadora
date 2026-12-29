@@ -286,6 +286,7 @@
  "dados.pecas": "{n|# pieza|# piezas}",
  "tip.semMudanca": "Sin cambios en los atributos de la ventana.",
  "tip.seEquipar": "Si se equipa en {slot}",
+ "tip.seTrocar": "Si reemplaza a {nome} en {slot}",
  "tip.setInfo": "{n|# pieza|# piezas} · {a}/{t} líneas",
  "tip.equipadoEm": "✓ Equipado en {slot}",
  "tip.duplo": "Doble toque también equipa.",
