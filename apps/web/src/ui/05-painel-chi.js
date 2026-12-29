@@ -175,10 +175,10 @@ function cxClick(alvo) {
   }
   if (d.cxcola === "tc") {
     const n = numerosColados($("#colapel")?.value);
-    if (n.length !== 9) { toast(t("cx.t.achei9", { n:n.length })); return true; }
+    if (n.length !== 9 && n.length !== PELADO.length) { toast(t("cx.t.achei9", { n:n.length })); return true; }   // 9 (Life…CK Dodge) ou os 11 (+ Crit Rate e Crit Damage)
     if (n.some(x => x < 0)) { toast(t("cx.t.tcNeg")); return true; }
     if (n.some(x => x > Motor3.TELAC_MAX)) { toast(t("cx.t.tcAlto", { max:fmt(Motor3.TELAC_MAX) })); return true; }
-    const tc = telaC() || { valores:{}, foto:null }; PELADO.forEach(([k], i) => tc.valores[k] = n[i]); tc.foto = null; gravarTelaC(tc, true); render(); toast(t("cx.t.tcAplicada")); return true;   // colar os 9 = cópia nova da tela: a foto passa a ser a de agora (QA final)
+    const tc = telaC() || { valores:{}, foto:null }; PELADO.slice(0, n.length).forEach(([k], i) => tc.valores[k] = n[i]); tc.foto = null; gravarTelaC(tc, true); render(); toast(t("cx.t.tcAplicada")); return true;   // colar os 9 = cópia nova da tela: a foto passa a ser a de agora (QA final)
   }
   if (d.cxtcfoto) { const tc = telaC(); if (tc) { tc.foto = Motor3.fotoDe(estado.sim); tc.quando = hoje(); gravarTelaC(tc); render(); toast(t("cx.t.tcAgora")); } return true; }
   if (d.cxtclimpa) { if (cxZerar !== "tc") { cxZerar = "tc"; render(); return true; } cxZerar = null; LS.set("telac", null); render(); toast(t("cx.t.tcLimpa")); return true; }

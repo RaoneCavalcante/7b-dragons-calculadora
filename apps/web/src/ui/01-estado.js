@@ -41,7 +41,7 @@ estado.atual = sanear(estado.atual); estado.sim = sanear(estado.sim);
 // medidas dão exatamente Life 160, Vital 120, Atk Rate 120, Def 48, Dodge 80, CK Dmg 24, CK Def 48. Crit e Absorb: 0.
 const BASE_PADRAO = { attr:{ Str:0, Ess:0, Wis:0, Con:0, Dex:0 }, Life:0, Vital:-12, CKDmg:0, Def:0, CKDef:0, AR:0, CKAR:0, Dodge:0, CKDodge:0, Crit:0, CritDmg:0, CritDef:0, WD:0, AbsHP:0, AbsVE:0, PvpDef:0, BlockC:0, CKReflDown:0 };
 // Valores opcionais da tela C sem nada equipado: acertam o que o jogo dá fora dos pontos (nível, Mastery, títulos…).
-const PELADO = [["Life","Life"],["Vital","Vital"],["AR","Attack Rate"],["Def","Defense"],["Dodge","Dodge"],["CKDmg","CK Dmg"],["CKAR","CK Atk Rate"],["CKDef","CK Defense"],["CKDodge","CK Dodge"]];
+const PELADO = [["Life","Life"],["Vital","Vital"],["AR","Attack Rate"],["Def","Defense"],["Dodge","Dodge"],["CKDmg","CK Dmg"],["CKAR","CK Atk Rate"],["CKDef","CK Defense"],["CKDodge","CK Dodge"],["Crit","Crit Rate"],["CritDmg","Crit Damage"]];
 // Tela C = { valores, foto:{ nivel, chi, elixir, elixirP, band, guardian, comrade }, quando }. A base é calculada contra a foto
 // (pontos do momento em que a tela foi copiada) e vale igual para a build atual e a simulação (Motor3.baseComTelaC).
 const telaC = () => Motor3.sanearTelaC(LS.get("telac", null));

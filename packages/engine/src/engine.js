@@ -569,7 +569,7 @@ const Motor3 = (() => {
   // telaC = { valores:{ Life, Vital, AR, Def, Dodge, CKDmg, CKAR, CKDef, CKDodge }, foto:{ nivel, chi, elixir, elixirP, band, guardian, comrade } }.
   // A base é calculada UMA vez contra a foto (os pontos do momento em que a tela foi copiada) e vale igual para a build atual
   // e a simulação. Assim, mudar Chi, elixir ou nível depois muda o resultado (antes a base anulava a mudança).
-  const TELAC_CHAVES = ["Life", "Vital", "AR", "Def", "Dodge", "CKDmg", "CKAR", "CKDef", "CKDodge"];
+  const TELAC_CHAVES = ["Life", "Vital", "AR", "Def", "Dodge", "CKDmg", "CKAR", "CKDef", "CKDodge", "Crit", "CritDmg"];   // Crit/Crit Dmg: o personagem pelado já tem um pouco (print 29/12: +5% e +10% sem itens)
   const TELAC_MAX = 99999999;                     // teto sensato para um valor da Tela C (sem itens): evita 1e30 importado/digitado
   function sanearTelaC(t) {
     if (!t || typeof t !== "object") return null;
