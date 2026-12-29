@@ -59,7 +59,7 @@
  "win.refino": "Refino",
  "win.criacao": "Criação",
  "win.bonusRes": "Bônus de resistência",
- "win.nota": "“—” = o motor ainda não calcula (Wounds, Clan Cont, Karma, Phys Refl Down, PVP Def (C), Block Rate). Damage com “≈” é estimativa; com “*” falta a parte da arma (passe o mouse para ver o motivo).",
+ "win.nota": "“—” = o motor ainda não calcula (Wounds, Clan Cont, Karma, Phys Refl Down, Block Rate). Damage com “≈” é estimativa; com “*” falta a parte da arma (passe o mouse para ver o motivo).",
  "win.atrBase": "Atributos base",
  "win.resist": "Resistências",
  "win.ornamentos": "Ornamentos",

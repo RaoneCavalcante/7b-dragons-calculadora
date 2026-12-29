@@ -8,7 +8,7 @@ const LINHAS_JOGO = [
   ["AbsHP","Absorb HP","%"],["AbsVE","Absorb VE","%"],["AtkSpd","Atk Speed","%"], "|",
   ["CastTime","Cast Time","%"],["Cooldown","Cooldown","%"],["PhysRefl","Phys Refl Dmg","%"],["CKRefl","CK Refl Dmg","%"],
   [null,"Phys Refl Down","%"],["CKReflDown","CK Refl Down","%"],["CC","CC Resistance","%"],["MoveSpd","Move Speed","%"],
-  ["PvpDef","PVP Def","%"],[null,"PVP Def (C)","%"],[null,"Block Rate"],["BlockC","Block Rate (C)"],
+  ["PvpDef","PVP Def","%"],["PvpDefC","PVP Def (C)","%"],[null,"Block Rate"],["BlockC","Block Rate (C)"],
 ];
 // Percentuais como no jogo (3690%, 43%), sem separador de milhar.
 const dC = (a, b, pct) => { const d = (b || 0) - (a || 0); if (Math.abs(d) < 0.005) return "<i></i>"; return `<span class="d ${d > 0 ? "up" : "dn"}" title="${t("win.dif")}">${d > 0 ? "▲" : "▼"}${pct ? fmtP(Math.abs(d)) : fmt(Math.abs(d))}</span>`; };

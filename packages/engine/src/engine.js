@@ -294,6 +294,8 @@ const Motor3 = (() => {
     r.CKDodge = base.CKDodge + CONV.CKDodgeDex * tot.Dex + g("CKDodge");
     for (const k of PCT_DIRETOS) { let v = (base[k] || 0) + g(k); if (LIMITES[k] !== undefined) v = Math.min(v, LIMITES[k]); if (PISO_ZERO.includes(k)) v = Math.max(0, v); r[k] = v; }
     r.WDflat = g("WDflat");
+    // PVP Def (C) da tela C = "Offset Total Damage Reduce Amount (PvP)" dos itens (print 29/12: Wristbands 4000/10000 → 40%).
+    r.PvpDefC = g("PvpOffset");
     // Damage físico (estimativa). Sem arma: base + Str + Physical/CK Dmg + 4×YYSB + Yin/Yang/Soul/Body Dmg.
     //  Nível 0: 3×Str (THEOO/AzsellL). Nível 252: 213 + 3,54×Str, medido nos prints do personagem de referência só com bags e com roupas+deco.
     // Com arma: soma dano da arma × (1 + Weapon Dmg % + fator do refino) + 4.800 — bate com a lança (+20) a menos de 1%;

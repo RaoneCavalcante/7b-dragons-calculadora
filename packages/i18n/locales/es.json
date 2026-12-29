@@ -59,7 +59,7 @@
  "win.refino": "Refine",
  "win.criacao": "Crafting",
  "win.bonusRes": "Bono de resistencia",
- "win.nota": "“—” = aún no se calcula (Wounds, Clan Cont, Karma, Phys Refl Down, PVP Def (C), Block Rate). Damage con “≈” es estimación; con “*” falta la parte del arma (pasa el mouse para ver el motivo).",
+ "win.nota": "“—” = aún no se calcula (Wounds, Clan Cont, Karma, Phys Refl Down, Block Rate). Damage con “≈” es estimación; con “*” falta la parte del arma (pasa el mouse para ver el motivo).",
  "win.atrBase": "Atributos base",
  "win.resist": "Resistencias",
  "win.ornamentos": "Ornaments",

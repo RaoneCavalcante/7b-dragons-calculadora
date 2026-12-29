@@ -59,7 +59,8 @@ console.log("\n[5] Motor portado (ES module) × motor original da v4 (src/v3/cat
   // [High End], runas e [Addition] (26/12/2026) só existem no site: compara sem a linha [High End] dos itens.
   const semHE = g => { const p = JSON.parse(JSON.stringify(N[g])); (p.itens || []).forEach(i => delete i.high_end); return p; };
   const catSemHE = Catalogo.criarCatalogo(globs.map(semHE), opc);
-  ok(JSON.stringify(MotO.calcular(bO, catO, base)) === JSON.stringify(Motor3.calcular(bN, catSemHE, base)), "Motor3.calcular original = portado (fora [High End], runas e [Addition], que o legado não tem)");
+  const semNovos = x => { const c = JSON.parse(JSON.stringify(x)); delete c.r.PvpDefC; return c; };   // PVP Def (C) (29/12/2026) só existe no site
+  ok(JSON.stringify(MotO.calcular(bO, catO, base)) === JSON.stringify(semNovos(Motor3.calcular(bN, catSemHE, base))), "Motor3.calcular original = portado (fora [High End], runas e [Addition], que o legado não tem)");
   // O site pode ganhar funções novas (ex.: limparBuild); nada da API da v4 pode sumir.
   const NOVAS_SITE = ["limparBuild", "temParaLimpar", "LIMPAR_SLOTS", "LIMPAR_GRUPOS", "forcaItem", "FORCA_TOPO",
     "sanearLinhas", "efLinhas", "OPCOES", "OPCOES_LISTA", "RUNA_MAX", "ADICAO_MAX", "RUNA_CONHECIDO", "RUNA_OPCOES", "RUNA_NIVEL_MAX", "ADICAO_VISTO", "ADICAO_OPCOES", "temRunas", "temAdicao"];
