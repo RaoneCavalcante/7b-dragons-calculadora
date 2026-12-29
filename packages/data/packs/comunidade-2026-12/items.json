@@ -1408,5 +1408,20 @@
   },
   "nota": "Print do dono (29/12/2026). Vagabond Bag Male. Linhas próprias: Crit Dmg 35%, Crit Rate 3000/10000, Weapon Damage 25%, Max Life 2500.",
   "thumb": "thumbs/f2e3c069d95cff47.webp"
+ },
+ {
+  "id": "ds_wrist",
+  "_mesclar": true,
+  "ef": {
+   "PvpOffset": 40,
+   "BlockC": 3000,
+   "CKReflDown": 55,
+   "WD": 70,
+   "CKBalance": 30,
+   "CKDef": 150,
+   "Crit": 15,
+   "Wis": 15
+  },
+  "nota": "Conferido pelo print do dono (29/12/2026): Chi Kung Balance increases by 30% (antes 50%). Demais linhas iguais."
  }
 ]
