@@ -26,7 +26,8 @@ function renderJanela(A, B) {
     const v = B.r[k], max = LIMITES[k] !== undefined && v >= LIMITES[k];
     const val = suf ? fmtP(v) + "%" : fmt(v);
     const fl = k === "WD" && B.r.WDflat ? ` <small>(+${fmt(B.r.WDflat)})</small>` : "";
-    return `<div class="sr ${max ? "cap1" : ""}"><span>${nm}${max ? `<span class="mx">${t("win.max")}</span>` : ""}</span>${dC(A.r[k], v, !!suf)}<b>${val}${fl}</b></div>`;
+    const exc = B.r.Excesso?.[k];
+    return `<div class="sr ${max ? "cap1" : ""}"${exc ? ` title="${esc(t("win.excesso", { v:fmtP(exc) + "%" }))}"` : ""}><span>${nm}${max ? `<span class="mx">${t("win.max")}</span>` : ""}${exc ? `<span class="exc">+${fmtP(exc)}%</span>` : ""}</span>${dC(A.r[k], v, !!suf)}<b>${val}${fl}</b></div>`;
   };
   const nRel = RELICS.filter(r => estado.sim.slots?.[r]).length;
   $("#janela").innerHTML = `<div class="jan">

@@ -43,3 +43,5 @@ textarea{width:100%;font:12.5px/1.4 ui-monospace,monospace}
 .tt b.marca{display:block;white-space:nowrap}.tt b.marca span{display:inline}.tt b.marca .sep{white-space:pre}
 @media (max-width:420px){.tt small{display:none}.tt b.marca{white-space:normal;font-size:14px;line-height:1.15}.tt b.marca span{display:block}.tt b.marca .sep{display:none}}
 @media (max-width:760px){.bagf .cap{flex:1 1 100%}.bar .cap{flex:1 1 auto}}
+/* celular estreito: a marca nunca fica sob o selo de estado (palavras inteiras; selo e espaços menores) */
+@media (max-width:420px){.top{gap:6px;padding:10px 10px}.tt{min-width:min-content}#estado{font-size:11px;padding:6px 9px}}

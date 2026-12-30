@@ -709,5 +709,11 @@
  "lk.falhou": "Couldn't create the link in this browser.",
  "lk.aberto": "Build from the link opened in the simulation. Your build stays as it was: Undo goes back.",
  "lk.abertoAjustes": "Build from the link opened ({n} items adjusted to this catalog). Undo goes back to your build.",
- "lk.invalido": "This build link is incomplete or damaged."
+ "lk.invalido": "This build link is incomplete or damaged.",
+ "bag.ordem": "Sort",
+ "bag.ordForca": "Strongest",
+ "bag.ordGanho": "My build gain",
+ "bag.ganhoDica": "The % on each item is how much Damage + CK Dmg of your simulation changes if it goes in (empty slot, or in place of the weakest piece of that type).",
+ "win.excesso": "{v} above the game cap: this part does nothing",
+ "bag.ganhoSemArma": "Equip a weapon to see the % each item adds: without one, the comparison has nothing to measure against."
 }

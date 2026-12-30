@@ -30,6 +30,7 @@ document.addEventListener("wheel", e => { const t = e.target; if (t.matches?.("i
 // Ao entrar num campo numérico, seleciona o conteúdo (digitar já substitui) — só se nada foi digitado ainda.
 document.addEventListener("focusin", e => { const t = e.target; if (!t.matches?.("[data-chi],[data-pel],[data-cxedv],[data-cxtotal],[data-nivel],[data-com],[data-slval]")) return; const v0 = t.value; setTimeout(() => { if (document.activeElement === t && t.value === v0) t.select?.(); }, 0); });
 addEventListener("resize", () => { if (ui.ativo === "eq" && colsBag() !== colsCache) renderBau(); });
+document.addEventListener("change", e => { if (e.target.dataset?.ordem !== undefined) { ui.ordem = e.target.value; LS.set("ui3", ui); renderBau(); } });
 document.addEventListener("input", e => { if (e.target.dataset?.ornbusca !== undefined) { ornBusca = e.target.value; render(); return; } if (e.target.dataset?.slbusca !== undefined) { slBusca = e.target.value; render(); return; } if (e.target.dataset?.lnbusca !== undefined) { lnBusca = e.target.value; render(); return; } if (e.target.id === "busca") { busca = e.target.value; const pos = e.target.selectionStart; renderBau(); const i = $("#busca"); i.focus(); i.setSelectionRange(pos, pos); } });
 document.addEventListener("change", async e => {
   const th = e.target.dataset?.thumb;

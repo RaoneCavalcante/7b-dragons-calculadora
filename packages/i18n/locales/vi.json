@@ -709,5 +709,11 @@
  "lk.falhou": "Không tạo được liên kết trên trình duyệt này.",
  "lk.aberto": "Đã mở build từ liên kết trong mô phỏng. Build của bạn vẫn giữ nguyên: Hoàn tác để quay lại.",
  "lk.abertoAjustes": "Đã mở build từ liên kết ({n} vật phẩm được điều chỉnh). Hoàn tác để quay lại build của bạn.",
- "lk.invalido": "Liên kết build này không đầy đủ hoặc bị hỏng."
+ "lk.invalido": "Liên kết build này không đầy đủ hoặc bị hỏng.",
+ "bag.ordem": "Sắp xếp",
+ "bag.ordForca": "Mạnh nhất",
+ "bag.ordGanho": "Lợi cho build",
+ "bag.ganhoDica": "% trên mỗi vật phẩm là mức Damage + CK Dmg của mô phỏng thay đổi nếu trang bị nó (vào ô trống, hoặc thay món yếu nhất cùng loại).",
+ "win.excesso": "{v} vượt giới hạn của game: phần này không có tác dụng",
+ "bag.ganhoSemArma": "Hãy trang bị vũ khí để xem % mỗi vật phẩm thêm vào: không có vũ khí thì không có gì để so sánh."
 }

@@ -709,5 +709,11 @@
  "lk.falhou": "No se pudo crear el enlace en este navegador.",
  "lk.aberto": "Build del enlace abierta en la simulación. Tu build sigue igual: Deshacer vuelve.",
  "lk.abertoAjustes": "Build del enlace abierta ({n} objetos ajustados a este catálogo). Deshacer vuelve a tu build.",
- "lk.invalido": "Este enlace de build está incompleto o dañado."
+ "lk.invalido": "Este enlace de build está incompleto o dañado.",
+ "bag.ordem": "Orden",
+ "bag.ordForca": "Más fuerte",
+ "bag.ordGanho": "Mejora en mi build",
+ "bag.ganhoDica": "El % de cada objeto es cuánto cambia el Damage + CK Dmg de tu simulación si entra (en el slot vacío, o en lugar de la pieza más débil del mismo tipo).",
+ "win.excesso": "{v} por encima del tope del juego: esa parte no hace nada",
+ "bag.ganhoSemArma": "Equipa un arma para ver el % que suma cada objeto: sin ella, la comparación no tiene con qué medir."
 }

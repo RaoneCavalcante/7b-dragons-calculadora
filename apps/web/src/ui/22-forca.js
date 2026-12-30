@@ -73,3 +73,28 @@ document.addEventListener("click", e => {
   const b = e.target.closest("[data-modo-armas]"); if (!b) return;
   e.stopPropagation(); ui.modoArmas = b.dataset.modoArmas; ui.filtro = "todas"; salvar(); renderBau();
 }, true);
+
+// ---------- "Melhor para a minha build": quanto o dano (Damage + CK Dmg) da simulação muda se o item entrar ----------
+// Entra no slot vazio que o "Equipar" usaria; com tudo cheio, no lugar da peça mais fraca do mesmo tipo. Já equipado = 0.
+let ganhoMemo = new Map(), ganhoChave = "";
+function ganhoNaBuild(it) {
+  const ch = JSON.stringify(estado.sim) + "|" + JSON.stringify(baseAtual());
+  if (ch !== ganhoChave || forcaDoCat !== cat) { ganhoMemo = new Map(); ganhoChave = ch; }
+  if (ganhoMemo.has(it.id)) return ganhoMemo.get(it.id);
+  let v = 0;
+  try {
+    if (!ehEquipado(it.id)) {
+      const e = Motor3.escolherSlot(estado.sim, cat, it.id, null); let slot = e.ok ? e.slot : null;
+      if (!slot && e.motivo === "cheio") { const sl = estado.sim.slots || {}; slot = Motor3.slotsDoItem(cat, it.id).filter(x => sl[x] && cat.item(sl[x])).sort((x, y) => forcaItem(cat.item(sl[x])) - forcaItem(cat.item(sl[y])))[0] || null; }
+      if (slot) { const tr = Motor3.simularTroca(estado.sim, cat, baseAtual(), slot, it.id); if (tr.ok) { const a = forcaDano(calcAtual.sim.r); v = a > 0 ? (forcaDano(tr.r) - a) / a * 100 : forcaDano(tr.r) - a; } }
+    }
+  } catch { v = 0; }
+  ganhoMemo.set(it.id, v); return v;
+}
+const ordemGanho = () => ui.ordem === "ganho";
+// Reordena os grupos de uma bag pelo ganho na build (grupo com o melhor item em cima).
+function ordenarPorGanho(gs) {
+  const porG = (a, b) => ganhoNaBuild(b) - ganhoNaBuild(a) || forcaItem(b) - forcaItem(a);
+  return gs.map(g => g.orn ? g : { ...g, itens:g.itens.slice().sort(porG) })
+    .sort((a, b) => (b.orn || !b.itens.length ? -1e9 : ganhoNaBuild(b.itens[0])) - (a.orn || !a.itens.length ? -1e9 : ganhoNaBuild(a.itens[0])));
+}

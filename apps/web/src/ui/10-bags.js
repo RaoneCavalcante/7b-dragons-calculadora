@@ -16,7 +16,8 @@ let pin = null, ornPeca = null, ornFuro = null, colsCache = 5;
 const ehEquipado = id => Object.entries(estado.sim.slots || {}).find(([s, v]) => v === id && s !== "arma2");
 const casaBusca = it => !busca || semAcento(it.nome + " " + (cat.set(it.set)?.nome || "") + " " + (it.subtipo || it.tipo || "") + " " + descEf(it.ef || it.ef_arma) + " " + descEf(it.ef_roupa)).includes(semAcento(busca));
 // Grupos de cada bag: [{k, nome, itens, set?}]
-function gruposDaBag(id) {
+function gruposDaBag(id) { const gs = gruposDaBagBase(id); return ordemGanho() && id !== "orn" ? ordenarPorGanho(gs) : gs; }
+function gruposDaBagBase(id) {
   const porSet = gs => gs.map(g => ({ k:g.set ? g.set.id : "_", nome:g.set ? nomeD(g.set.nome) : t("bag.semConjunto"), itens:g.itens, set:g.set }));
   if (id === "roupa") return Catalogo.ORDEM_ROUPAS.map(t => ({ k:t, nome:t, itens:ordenarForca(cat.porTipo(t)) }));
   if (id === "arma") return gruposArmas();
@@ -34,7 +35,7 @@ function quadrado(it) {
   const novo = it._pacote && !["base", "custom", PACOTE_PESQUISA.id, PACOTE_MINIATURAS.id].includes(it._pacote);
   return `<button class="sq ${eq ? "eqp" : ""} ${pin === it.id ? "pin" : ""} ${casaBusca(it) ? (busca ? "hit" : "") : "dim"}" data-sq="${esc(it.id)}" aria-label="${esc(it.nome + (eq ? t("bag.equipadoEm", { slot:NOME_SLOT[eq[0]] }) : ""))}" style="--c:${corItem(it)}">
     ${it.thumb ? `<img src="${esc(it.thumb)}" alt="" loading="lazy">` : `<span class="mono">${esc(SIGLA(it))}</span>`}
-    ${rf && !it.thumb ? `<span class="rq">+${rf}</span>` : ""}${eq ? `<span class="ck" aria-hidden="true">✓</span>` : ""}${novo ? `<span class="nw" aria-hidden="true"></span>` : ""}</button>`;
+    ${rf && !it.thumb ? `<span class="rq">+${rf}</span>` : ""}${ordemGanho() && !eq && estado.sim.slots?.arma ? (g => g >= 0.05 ? `<span class="gn up">+${g >= 999 ? "999" : g >= 10 ? Math.round(g) : g.toFixed(1)}%</span>` : g <= -0.05 ? `<span class="gn dn">${g <= -99 ? "-99" : g <= -10 ? Math.round(g) : g.toFixed(1)}%</span>` : "")(ganhoNaBuild(it)) : ""}${eq ? `<span class="ck" aria-hidden="true">✓</span>` : ""}${novo ? `<span class="nw" aria-hidden="true"></span>` : ""}</button>`;
 }
 function quadradoOrn(o) {
   const tx = o.thumb ? `<img src="${esc(o.thumb)}" alt="" loading="lazy">` : `<span class="mono">${esc(SIGLA(o))}</span>`;
@@ -85,7 +86,7 @@ function renderBau() {
       <div class="bagt"><span class="orl" aria-hidden="true"></span><h2>${esc(aba.nome)}</h2><span class="orr" aria-hidden="true"></span>
         ${LP_ABA[aba.id] ? vassBtn(LP_ABA[aba.id], "bb") : ""}<button class="bb" data-act="baghelp" aria-label="${t("comum.ajuda")}">?</button><button class="bb" data-act="bagx" aria-label="${t("bag.fecharFiltro")}">×</button></div>
       <div class="bagb">
-        <label class="busca bs"><span aria-hidden="true">⌕</span><input id="busca" type="search" placeholder="${t("bag.buscar")}" value="${esc(busca)}" aria-label="${t("bag.buscarAria")}"></label>
+        <div class="bord"><label class="busca bs"><span aria-hidden="true">⌕</span><input id="busca" type="search" placeholder="${t("bag.buscar")}" value="${esc(busca)}" aria-label="${t("bag.buscarAria")}"></label>${aba.id !== "orn" ? `<label class="ordsel"><span>${t("bag.ordem")}</span><select data-ordem aria-label="${t("bag.ordem")}"><option value="forca" ${ordemGanho() ? "" : "selected"}>${t("bag.ordForca")}</option><option value="ganho" ${ordemGanho() ? "selected" : ""}>${t("bag.ordGanho")}</option></select></label>` : ""}</div>${ordemGanho() && aba.id !== "orn" ? `<p class="hint gnh">${t(estado.sim.slots?.arma ? "bag.ganhoDica" : "bag.ganhoSemArma")}</p>` : ""}
         ${sel || filtro ? `<p class="para">${[sel ? (abaDoSlot(sel) === aba.id || aba.id === "orn" ? t("bag.escolhendo", { slot:esc(NOME_SLOT[sel]) }) : t("bag.naoVao", { slot:esc(NOME_SLOT[sel]), bag:esc(aba.nome) })) : "", filtro ? t("bag.mostrandoSo", { nome:esc(gs[0]?.nome || filtro) }) : ""].filter(Boolean).join(" · ")} <button class="lnk" data-act="limpasel">${t("bag.verTudo")}</button></p>` : ""}
         ${aba.id === "arma" ? seletorModoArmas() : ""}${aba.id === "orn" ? topoOrn() : ""}${corpo}
       </div>

@@ -292,7 +292,8 @@ const Motor3 = (() => {
     r.CKAR = ckarPts * (1 + g("CKARPct") / 100) + g("CKAR");
     r.Dodge = base.Dodge + CONV.DodgeDex * tot.Dex + g("Dodge");
     r.CKDodge = base.CKDodge + CONV.CKDodgeDex * tot.Dex + g("CKDodge");
-    for (const k of PCT_DIRETOS) { let v = (base[k] || 0) + g(k); if (LIMITES[k] !== undefined) v = Math.min(v, LIMITES[k]); if (PISO_ZERO.includes(k)) v = Math.max(0, v); r[k] = v; }
+    r.Excesso = {};
+    for (const k of PCT_DIRETOS) { let v = (base[k] || 0) + g(k); if (LIMITES[k] !== undefined) { if (v > LIMITES[k] + 1e-9) r.Excesso[k] = v - LIMITES[k]; v = Math.min(v, LIMITES[k]); } if (PISO_ZERO.includes(k)) v = Math.max(0, v); r[k] = v; }
     r.WDflat = g("WDflat");
     // PVP Def (C) da tela C = "Offset Total Damage Reduce Amount (PvP)" dos itens (print 29/12: Wristbands 4000/10000 → 40%).
     r.PvpDefC = g("PvpOffset");

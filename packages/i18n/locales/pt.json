@@ -709,5 +709,11 @@
  "lk.falhou": "Não deu para criar o link neste navegador.",
  "lk.aberto": "Build do link aberta na simulação. A sua build continua como estava: Desfazer volta.",
  "lk.abertoAjustes": "Build do link aberta ({n} itens ajustados a este catálogo). Desfazer volta para a sua build.",
- "lk.invalido": "Este link de build está incompleto ou danificado."
+ "lk.invalido": "Este link de build está incompleto ou danificado.",
+ "bag.ordem": "Ordem",
+ "bag.ordForca": "Mais forte",
+ "bag.ordGanho": "Ganho na build",
+ "bag.ganhoDica": "O % em cada item é quanto o Damage + CK Dmg da sua simulação muda se ele entrar (no slot vazio, ou no lugar da peça mais fraca do mesmo tipo).",
+ "win.excesso": "{v} acima do teto do jogo: essa parte não faz nada",
+ "bag.ganhoSemArma": "Equipe uma arma para ver o % que cada item soma: sem ela, a comparação não tem com o que medir."
 }
