@@ -55,3 +55,11 @@ Atualizado em 27/12/2026. Confirmados por print até agora: Dragon Slayer, [Myst
 | [Ultimate] Azure Dragon (Orb + Scroll) | 2 | 2 peças → 5 linhas | 5 |
 | Vajra of Enlightenment (bônus, peça única) | 1 | 1 peça → 4 linhas | 4 |
 | Heroic Azure Waves / Heroic Crimson Flame<br><small>Heroic Mantle; Heroic Ring; amuletos/talismãs de clã (faltam cadastrar)</small> | 2 | Mantle sozinho: nada; Mantle + Ring: 1 linha (All Attribution 300). Falta print com os amuletos | 16 |
+
+## Decos com bônus de 1 peça sem print vestido (30/12/2026)
+
+As imagens oficiais mostram a caixa cinza (item não vestido). Falta print com a deco equipada para confirmar que a caixa acende com 1 peça:
+
+- [2026] Blessed Christmas Costume
+- [Majestic] Imperial Dragon Robe Costume
+- Scorching Flame Demon

@@ -14,5 +14,51 @@
    }
   },
   "nota": "Print do jogo enviado pelo dono em 27/12/2026: por 30 min, Damage against Heretical Forces 5%, YYSB 5000, reduz Physical/Chi Kung Damage recebido em 5%, All Resistance 10000, Max Life 30000. Soul Energy 180."
+ },
+ {
+  "id": "queen10k",
+  "nome": "[Rank 6] Queen of Ten Thousand Souls",
+  "rank": 6,
+  "propria": {
+   "nome": "Queen of Ten Thousand Souls (180)",
+   "ef": {
+    "PveDmgPct": 10,
+    "SoulDmg": 10000,
+    "SoulDmgPct": 10,
+    "YYSBResPct": 5,
+    "Life": 30000
+   }
+  },
+  "nota": "Anúncio oficial 'Haunting of Bamboo Village' (20/10/2026, forums.playredfox.com thread 60658), tooltip na imagem. Hon Attack = Soul Damage. Por 30 min quando invocado."
+ },
+ {
+  "id": "whiteclad",
+  "nome": "[Rank 5] White Clad Vengeful Spirit",
+  "rank": 5,
+  "propria": {
+   "nome": "White Clad Vengeful Spirit (180)",
+   "ef": {
+    "PveDmgPct": 5,
+    "CritDmg": 150,
+    "SoulDmg": 30000,
+    "YYSBRes": 15000,
+    "Life": 30000
+   }
+  },
+  "nota": "Anúncio oficial 'Haunting of Bamboo Village' (20/10/2026, forums.playredfox.com thread 60658), tooltip na imagem. Hon Attack = Soul Damage. Por 30 min quando invocado."
+ },
+ {
+  "id": "jiangshi",
+  "nome": "[Rank 4] Jiangshi",
+  "rank": 4,
+  "propria": {
+   "nome": "Jiangshi (90)",
+   "ef": {
+    "Drop": 250,
+    "Exp": 250,
+    "KFExp": 250
+   }
+  },
+  "nota": "Anúncio oficial 'Haunting of Bamboo Village' (20/10/2026, forums.playredfox.com thread 60658), tooltip na imagem. Hon Attack = Soul Damage. Por 30 min quando invocado. Skill Exp = EXP de Kung Fu."
  }
 ]

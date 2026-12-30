@@ -810,5 +810,70 @@
    }
   ],
   "nota": "Prints do dono (29/12/2026): com só a (M, 2) as linhas ficam brancas; com (M, 1) + (M, 2) as 3 acendem. O conjunto lista também (F, 1) e (F, 2), ainda sem print."
+ },
+ "cm_set_bloodsea_white_dragon": {
+  "nome": "Bloodsea White Dragon Costume (bônus)",
+  "categoria": "deco",
+  "ativacao": {
+   "1": 5
+  },
+  "linhas": [
+   {
+    "AtkSpd": 35
+   },
+   {
+    "Cooldown": 20
+   },
+   {
+    "AbsHP": 3
+   },
+   {
+    "AbsVE": 1.5
+   },
+   {
+    "Res": 150
+   }
+  ],
+  "nota": "Caixa verde acesa com a deco vestida (print do fórum, 2019); a tela C confirma +3%/+1,5% de absorção e +150 Res."
+ },
+ "cm_set_heavenly_yellow_kunlun": {
+  "nome": "Heavenly Yellow Dragon Clothes — Kunlun (bônus)",
+  "categoria": "deco",
+  "ativacao": {
+   "1": 6
+  },
+  "linhas": [
+   {
+    "Res": 400
+   },
+   {
+    "Life": 10000
+   },
+   {
+    "CKReflDown": 30
+   },
+   {
+    "CritDmg": 70
+   },
+   {
+    "AtkSpd": 30
+   },
+   {
+    "Cooldown": 20
+   }
+  ],
+  "nota": "Segundo o autor do post, todas as linhas acendem só com a deco. A linha \"Offset Physical/Chi Kung damage reflect 30%\" entra como CK Refl Down."
+ },
+ "xmas_deco": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "set_majestic_imperial_dragon": {
+  "_mesclar": true,
+  "ativacao_pendente": true
+ },
+ "set_scorching_flame_demon": {
+  "_mesclar": true,
+  "ativacao_pendente": true
  }
 }

@@ -28,7 +28,7 @@ const Motor3 = (() => {
     AttrPct:"Todos os atributos % (sobre Chi + elixir)", YinDmgPct:"Yin Damage %", YangDmgPct:"Yang Damage %", SoulDmgPct:"Soul Damage %", BodyDmgPct:"Body Damage %",
     CKCritDodge:"CK Crit Dodge %", CritDodge:"Crit Dodge % (físico)", PhysDmgPct:"Physical Damage % (não calculado)", CKBalance:"CK Balance %", PvpOffset:"PVP: ignora redução %", PvpDmgDown:"PVP: dano recebido −%", PvpCancel:"PVP: cancela redução %",
     MinArtPct:"Min Martial Art Dmg %", Crash:"Crash-Formation %", MinWD:"Min Weapon Damage", MaxWD:"Max Weapon Damage",
-    AtkSuccess:"Attack Success", Evade:"Evade", PvpDuel:"PVP duelo −%", OffsetShield:"Offset-Shield %", DmgVsHeretic:"Dano vs Heretical %", DmgTakenDown:"Dano recebido −%",
+    AtkSuccess:"Attack Success", Evade:"Evade", PvpDuel:"PVP duelo −%", OffsetShield:"Offset-Shield %", DmgVsHeretic:"Dano vs Heretical %", DmgTakenDown:"Dano recebido −%", PveDmgPct:"Dano em PvE % (não entra na janela C)", YYSBRes:"YYSB Resistance (não calculado)", YYSBResPct:"YYSB Resistance % (não calculado)",
     // Chaves novas da Sealed Extension (só exibidas; nenhuma entra nos números da janela C):
     WillPct:"Max Will % (não calculado)", DefPct:"Defense % (não calculado)", CKCrit:"CK Crit Rate % (não calculado)", Balance:"Physical Balance % (não calculado)",
     DmgVsHuman:"Dano vs Human (Deviant Clan) %", DmgVsBeast:"Dano vs Beast (Deviant Clan) %", ExpDay:"EXP de dia %", ExpNight:"EXP de noite %", MinWDPct:"Min Weapon Damage %", MaxWDPct:"Max Weapon Damage %",

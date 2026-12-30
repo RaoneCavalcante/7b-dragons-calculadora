@@ -1423,5 +1423,37 @@
    "Wis": 15
   },
   "nota": "Conferido pelo print do dono (29/12/2026): Chi Kung Balance increases by 30% (antes 50%). Demais linhas iguais."
+ },
+ {
+  "id": "cm_bloodsea_white_dragon_f",
+  "nome": "Bloodsea White Dragon Costume (White) (F)",
+  "tipo": "Deco",
+  "set": "cm_set_bloodsea_white_dragon",
+  "orn": "deco",
+  "ef": {
+   "Attr": 50,
+   "Crit": 50,
+   "CritDmg": 50,
+   "Life": 20000,
+   "MoveSpd": 100
+  },
+  "nota": "Tooltip em post do fórum Redfox (2019) com duas telas C (com e sem a deco): as diferenças batem linha por linha. Vagabond Deco Female. Item de evento de 2019; confirmar com print atual se ainda existe.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/deco-bloodsea-dragon-is-bugged.46885/"
+ },
+ {
+  "id": "cm_heavenly_yellow_dragon_kunlun_m",
+  "nome": "Heavenly Yellow Dragon Clothes (M) — Kunlun",
+  "tipo": "Deco",
+  "set": "cm_set_heavenly_yellow_kunlun",
+  "orn": "deco",
+  "ef": {
+   "Attr": 150,
+   "DmgFlat": 8000,
+   "CKDmgFlat": 8000,
+   "CritDmg": 110,
+   "Crit": 75
+  },
+  "nota": "Versão permanente craftada em Kunlun (Four Guardians → Blood Sorcerer → Wraths). Tooltip em post do fórum Redfox (2019). Vagabond Deco Male, Not combinable. Diferente da versão de 30 dias do Item Mall (2019), que já está no catálogo.",
+  "fonte": "https://forums.playredfox.com/index.php?threads/heavenly-yellow-dragon-costume.48369/"
  }
 ]
