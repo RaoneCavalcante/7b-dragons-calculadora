@@ -17,7 +17,7 @@ function renderJanela(A, B) {
   const linha = l => {
     if (l === "|") return `<div class="sdiv"></div>`;
     const [k, nm, suf = ""] = l;
-    if (!k) return `<div class="sr"><span>${nm}</span><i></i><b class="na" title="${t("win.naoCalc")}">—</b></div>`;
+    if (!k) return ui.naoCalc ? `<div class="sr nc"><span>${nm}</span><i></i><b class="na" title="${t("win.naoCalc")}">—</b></div>` : "";
     if (k === "Dmg") { const mn = B.r.Dmg, mx = B.r.DmgMax, txt = Math.round(mn) === Math.round(mx) ? fmt(mn) : `${fmt(mn)}~${fmt(mx)}`;
       const comArma = estado.sim.slots?.arma && !B.r.DmgArmaSemDados && !B.r.DmgArmaCK;
       const marca = B.r.DmgArmaSemDados || B.r.DmgArmaCK;
@@ -32,11 +32,11 @@ function renderJanela(A, B) {
   const nRel = RELICS.filter(r => estado.sim.slots?.[r]).length;
   $("#janela").innerHTML = `<div class="jan">
     <div class="jtit"><i class="dia"></i><b>${t("win.pers")}</b><span>${esc(nomeBuild())} · ${nivelOk() ? `Level ${fmt(+(estado.sim.nivel ?? 0))}${nivelEstimado(estado.sim.nivel ?? 0) ? ` <button class="est" data-act="nivel" title="${t("win.estTitle")}">${t("win.estimado")}</button>` : ""}` : `<button class="nivw" data-act="nivel">${t("win.informeNivel")}</button>`}</span><kbd>C</kbd></div>
-    <div class="epbar"><button class="epban" data-act="epithet" aria-label="${t("win.trocarEp")}"><small>Epithet</small><b>${esc(ep ? ep.nome : t("comum.nenhum"))}</b><i>▾</i></button><button class="cap epbtn" data-act="epithet">Epithet</button></div>
+    <div class="epbar"><button class="epban" data-act="epithet" aria-label="${t("win.trocarEp")}"><small>Epithet</small><b>${esc(ep ? ep.nome : t("comum.nenhum"))}</b><i>▾</i></button></div>
     <div class="jbody">
-      <div class="lcol"><div class="stats pane" aria-label="${t("win.atributos")}">${LINHAS_JOGO.map(linha).join("")}</div>
+      <div class="lcol"><div class="stats pane" aria-label="${t("win.atributos")}">${LINHAS_JOGO.map(linha).join("")}<button class="lnk ncb" data-act="naocalc" aria-expanded="${!!ui.naoCalc}">${t(ui.naoCalc ? "win.ocultarNC" : "win.mostrarNC", { n:LINHAS_JOGO.filter(l => l !== "|" && !l[0]).length })}</button></div>
       <div class="util pane">${[["Drop","Item Drop"],["Exp","EXP"],["Gold","Gold Drop"],["Refine",t("win.refino")],["Create",t("win.criacao")]].map(([k, n]) => `<span>${n} <b>${fmtP(B.r.util[k])}%</b></span>`).join("")}<span>${t("win.bonusRes")} <b>${fmtP(B.r.ResPct)}%</b></span>
-        <p>${t("win.nota")}</p></div>${blocoCombate(A, B)}</div>
+        ${estado.sim.slots?.arma ? `<p>${t("win.notaDmg")}</p>` : ""}</div>${blocoCombate(A, B)}</div>
       <div class="eq">
         <div class="eqg pane"><div class="grade">${GRADE.map(celula).join("")}</div>
           <div class="sep"><span>Relics</span><span class="sepd">${nRel}/16${vassBtn("relics", "mini")}</span></div><div class="grade">${RELICS.map(celula).join("")}</div></div>

@@ -59,7 +59,6 @@
  "win.refino": "Refine",
  "win.criacao": "Crafting",
  "win.bonusRes": "Bono de resistencia",
- "win.nota": "“—” = aún no se calcula (Wounds, Clan Cont, Karma, Phys Refl Down, Block Rate). Damage con “≈” es estimación; con “*” falta la parte del arma (pasa el mouse para ver el motivo).",
  "win.atrBase": "Atributos base",
  "win.resist": "Resistencias",
  "win.ornamentos": "Ornaments",
@@ -448,8 +447,6 @@
  "mn.fixar": "Usar simulación como actual",
  "mn.fixarTxt": "La build simulada pasa a ser la referencia de las diferencias.",
  "mn.extrasTxt": "Chi, elixirs y Comrade están en la barra de paneles.",
- "mn.elxTxt": "Nivel, Chi, elixirs y Pantalla C.",
- "mn.yyTxt": "Puntos de resistencia del Comrade.",
  "mn.pacotesTxt": "Agregar ítems de eventos.",
  "mn.zerar": "Empezar de cero",
  "mn.zerarTxt": "Borra ítems, nivel, Chi, elixirs, Comrade y la Pantalla C. Los paquetes y los ítems agregados se conservan.",
@@ -715,5 +712,8 @@
  "bag.ordGanho": "Mejora en mi build",
  "bag.ganhoDica": "El % de cada objeto es cuánto cambia el Damage + CK Dmg de tu simulación si entra (en el slot vacío, o en lugar de la pieza más débil del mismo tipo).",
  "win.excesso": "{v} por encima del tope del juego: esa parte no hace nada",
- "bag.ganhoSemArma": "Equipa un arma para ver el % que suma cada objeto: sin ella, la comparación no tiene con qué medir."
+ "bag.ganhoSemArma": "Equipa un arma para ver el % que suma cada objeto: sin ella, la comparación no tiene con qué medir.",
+ "win.mostrarNC": "Mostrar {n} líneas que el motor aún no calcula",
+ "win.ocultarNC": "Ocultar las {n} líneas que el motor no calcula",
+ "win.notaDmg": "Damage con “≈” es una estimación; con “*” falta la parte del arma (toca o pasa el ratón por el valor para ver el motivo)."
 }

@@ -59,7 +59,6 @@
  "win.refino": "Refine",
  "win.criacao": "Crafting",
  "win.bonusRes": "Thưởng kháng",
- "win.nota": "“—” = chưa tính (Wounds, Clan Cont, Karma, Phys Refl Down, Block Rate). Damage có “≈” là ước tính; có “*” là thiếu phần vũ khí (rê chuột để xem lý do).",
  "win.atrBase": "Chỉ số cơ bản",
  "win.resist": "Kháng",
  "win.ornamentos": "Ornaments",
@@ -448,8 +447,6 @@
  "mn.fixar": "Dùng mô phỏng làm build hiện tại",
  "mn.fixarTxt": "Build mô phỏng sẽ thành mốc để so sánh chênh lệch.",
  "mn.extrasTxt": "Chi, elixir và Comrade nằm ở thanh bảng.",
- "mn.elxTxt": "Cấp, Chi, elixir và Bảng C.",
- "mn.yyTxt": "Điểm kháng của Comrade.",
  "mn.pacotesTxt": "Thêm vật phẩm sự kiện.",
  "mn.zerar": "Bắt đầu lại từ đầu",
  "mn.zerarTxt": "Xóa vật phẩm, cấp, Chi, elixir, Comrade và Bảng C. Giữ lại gói và vật phẩm đã thêm.",
@@ -715,5 +712,8 @@
  "bag.ordGanho": "Lợi cho build",
  "bag.ganhoDica": "% trên mỗi vật phẩm là mức Damage + CK Dmg của mô phỏng thay đổi nếu trang bị nó (vào ô trống, hoặc thay món yếu nhất cùng loại).",
  "win.excesso": "{v} vượt giới hạn của game: phần này không có tác dụng",
- "bag.ganhoSemArma": "Hãy trang bị vũ khí để xem % mỗi vật phẩm thêm vào: không có vũ khí thì không có gì để so sánh."
+ "bag.ganhoSemArma": "Hãy trang bị vũ khí để xem % mỗi vật phẩm thêm vào: không có vũ khí thì không có gì để so sánh.",
+ "win.mostrarNC": "Hiện {n} dòng mà công cụ chưa tính",
+ "win.ocultarNC": "Ẩn {n} dòng mà công cụ chưa tính",
+ "win.notaDmg": "Damage có “≈” là ước tính; có “*” là thiếu phần vũ khí (chạm hoặc rê chuột vào giá trị để xem lý do)."
 }

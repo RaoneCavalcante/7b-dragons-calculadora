@@ -55,6 +55,8 @@ document.addEventListener("click", e => {
   if (act === "popx") { sel = null; ui.filtro = "todas"; fecharPop(true); render(); return; }
   if (act === "limpasel") { sel = null; slEd = null; ui.filtro = "todas"; render(); return; }
   if (act === "tipx") { esconderTip(true); return; }
+  const vt = tg.closest(".stats .sr b[title], .stats .sr[title]"); if (vt && matchMedia("(hover:none)").matches) { toast(vt.getAttribute("title"), 6000); return; }
+  if (act === "naocalc") { ui.naoCalc = !ui.naoCalc; salvar(); render(); return; }
   if (act === "bagx") { sel = null; ui.filtro = "todas"; busca = ""; esconderTip(true); if (ehCelular()) ui.view = "pers"; salvar(); render(); return; }
   if (act === "baghelp") return toast(t("bag.ajuda"));
   if (act === "cbinfo") return toast(t("cb.infoTxt"), 9000);

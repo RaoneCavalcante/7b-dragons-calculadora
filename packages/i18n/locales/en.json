@@ -59,7 +59,6 @@
  "win.refino": "Refine",
  "win.criacao": "Crafting",
  "win.bonusRes": "Resistance bonus",
- "win.nota": "“—” = not calculated yet (Wounds, Clan Cont, Karma, Phys Refl Down, Block Rate). Damage with “≈” is an estimate; with “*” the weapon part is missing (hover to see why).",
  "win.atrBase": "Base attributes",
  "win.resist": "Resistances",
  "win.ornamentos": "Ornaments",
@@ -448,8 +447,6 @@
  "mn.fixar": "Use simulation as current",
  "mn.fixarTxt": "The simulated build becomes the reference for the differences.",
  "mn.extrasTxt": "Chi, elixirs and Comrade are in the panel bar.",
- "mn.elxTxt": "Level, Chi, elixirs and Screen C.",
- "mn.yyTxt": "Comrade resistance points.",
  "mn.pacotesTxt": "Add event items.",
  "mn.zerar": "Start from scratch",
  "mn.zerarTxt": "Clears items, level, Chi, elixirs, Comrade and Screen C. Packs and added items stay.",
@@ -715,5 +712,8 @@
  "bag.ordGanho": "My build gain",
  "bag.ganhoDica": "The % on each item is how much Damage + CK Dmg of your simulation changes if it goes in (empty slot, or in place of the weakest piece of that type).",
  "win.excesso": "{v} above the game cap: this part does nothing",
- "bag.ganhoSemArma": "Equip a weapon to see the % each item adds: without one, the comparison has nothing to measure against."
+ "bag.ganhoSemArma": "Equip a weapon to see the % each item adds: without one, the comparison has nothing to measure against.",
+ "win.mostrarNC": "Show {n} lines the engine doesn't calculate yet",
+ "win.ocultarNC": "Hide the {n} lines the engine doesn't calculate",
+ "win.notaDmg": "Damage with “≈” is an estimate; with “*” the weapon part is missing (tap or hover the value for the reason)."
 }
