@@ -700,5 +700,6 @@
  "ln.notaAdicao": "El [Addition] se sortea al refinar (según jugadores: línea 1 en +7, línea 2 en +13; sin confirmar). La misma opción no sale en las dos líneas. Se cambia con ítem de cash (Empty Soul). Cópialo de tu tooltip.",
  "set.pendente": "Aún no está confirmado cuántas piezas activan cada línea. Envía una captura equipando pieza por pieza.",
  "ln.daLinha": "Opciones de la línea {n} (lista del foro)",
- "ln.nivel": "Nivel (0–10)"
+ "ln.nivel": "Nivel (0–10)",
+ "a11y.pular": "Saltar a los objetos"
 }

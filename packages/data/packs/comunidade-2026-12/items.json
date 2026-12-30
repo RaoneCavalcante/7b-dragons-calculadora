@@ -1455,5 +1455,20 @@
   },
   "nota": "Versão permanente craftada em Kunlun (Four Guardians → Blood Sorcerer → Wraths). Tooltip em post do fórum Redfox (2019). Vagabond Deco Male, Not combinable. Diferente da versão de 30 dias do Item Mall (2019), que já está no catálogo.",
   "fonte": "https://forums.playredfox.com/index.php?threads/heavenly-yellow-dragon-costume.48369/"
+ },
+ {
+  "id": "ds9_pants",
+  "_mesclar": true,
+  "nome": "[Divine Star] 9th Anniversary White Dragon Boots (F)"
+ },
+ {
+  "id": "ds9_boots",
+  "_mesclar": true,
+  "nome": "[Divine Star] 9th Anniversary White Dragon Pants (F)"
+ },
+ {
+  "id": "ds9_wrist",
+  "_mesclar": true,
+  "nome": "[Divine Star] 9th Anniversary White Dragon Belt (M/F)"
  }
 ]

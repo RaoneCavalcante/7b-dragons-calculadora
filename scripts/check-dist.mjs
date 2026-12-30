@@ -18,7 +18,13 @@ for (const e of man.pacotes) { const dir = path.join(DIST, "data", path.dirname(
   rede.push(await montarPacote(JSON.parse(fs.readFileSync(path.join(DIST, "data", e.meta), "utf8")), r => JSON.parse(fs.readFileSync(path.join(dir, r), "utf8")))); }
 const J = o => JSON.stringify(o);
 ok(J(rede) === J(fonte), `data/packs (${rede.length} pacotes, minificados) = packages/data`);
-ok(J(snap.pacotes.map(x => x.pacote)) === J(fonte), "snapshot.js = packages/data");
+const FORA = new Set(["nota", "fonte", "icone_url", "tooltip_url"]);
+const enxuto = o => Array.isArray(o) ? o.map(enxuto) : o && typeof o === "object" ? Object.fromEntries(Object.entries(o).filter(([k]) => !FORA.has(k)).map(([k, v]) => [k, enxuto(v)])) : o;
+ok(J(snap.pacotes.map(x => x.pacote)) === J(fonte.map(enxuto)), "snapshot.js = packages/data (sem nota/fonte/links)");
+const bun = JSON.parse(fs.readFileSync(path.join(DIST, "data/bundle.json"), "utf8"));
+ok(!!man.bundle && J(bun.pacotes.map(x => x.pacote)) === J(fonte.map(enxuto)), "data/bundle.json = packages/data (sem nota/fonte/links)");
+{ const cB = C.criarCatalogo(JSON.parse(J(bun.pacotes.map(x => x.pacote))), { efeitos: M.EFEITOS }), cE = Catalogo.criarCatalogo(fonte.map(enxuto), { efeitos: Motor3.EFEITOS });
+  ok(cB.erros.length === 0 && cB.itens.length === cE.itens.length, `catálogo do bundle carrega sem erros (${cB.itens.length} itens)`); }
 const thumbs = fonte.flatMap(p => ["itens", "ornamentos", "epithets", "pets"].flatMap(k => (p[k] || []).map(x => x.thumb).filter(Boolean)));
 ok(thumbs.every(t => fs.existsSync(path.join(DIST, "data", t))), `todas as ${thumbs.length} miniaturas existem em dist/data`);
 const S = c => J({ i: c.itens, s: c.sets, o: c.ornamentos, e: c.epithets, p: c.pets, b: c.band, r: c.refino, er: c.erros });

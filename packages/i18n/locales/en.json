@@ -700,5 +700,6 @@
  "ln.notaAdicao": "[Addition] rolls when refining (player reports: line 1 at +7, line 2 at +13; not confirmed). The same option cannot appear on both lines. Swap with a cash item (Empty Soul). Copy it from your tooltip.",
  "set.pendente": "How many pieces light each line is not confirmed yet. Send a print equipping one piece at a time.",
  "ln.daLinha": "Options for line {n} (forum list)",
- "ln.nivel": "Level (0–10)"
+ "ln.nivel": "Level (0–10)",
+ "a11y.pular": "Skip to items"
 }

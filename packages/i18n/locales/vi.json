@@ -700,5 +700,6 @@
  "ln.notaAdicao": "[Addition] được quay khi tinh luyện (theo người chơi: dòng 1 ở +7, dòng 2 ở +13; chưa xác nhận). Hai dòng không thể trùng tùy chọn. Đổi bằng vật phẩm cash (Empty Soul). Chép từ tooltip của bạn.",
  "set.pendente": "Chưa xác nhận số món kích hoạt từng dòng. Hãy gửi ảnh chụp khi trang bị từng món một.",
  "ln.daLinha": "Tùy chọn dòng {n} (danh sách diễn đàn)",
- "ln.nivel": "Cấp (0–10)"
+ "ln.nivel": "Cấp (0–10)",
+ "a11y.pular": "Bỏ qua đến vật phẩm"
 }

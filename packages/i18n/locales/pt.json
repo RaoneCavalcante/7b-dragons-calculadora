@@ -700,5 +700,6 @@
  "ln.notaAdicao": "O [Addition] é sorteado no refino (relatos: 1ª linha no +7, 2ª no +13; a confirmar). A mesma opção não sai nas duas linhas. Troca com item de cash (Empty Soul). Copie do seu tooltip.",
  "set.pendente": "Quantas peças acendem cada linha ainda não foi confirmado. Envie um print equipando peça por peça.",
  "ln.daLinha": "Opções da linha {n} (lista do fórum)",
- "ln.nivel": "Nível (0–10)"
+ "ln.nivel": "Nível (0–10)",
+ "a11y.pular": "Pular para os itens"
 }

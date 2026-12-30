@@ -23,7 +23,7 @@ button.gof{cursor:pointer}button.gof:hover{border-color:var(--gold)}.gof.chei{bo
 .greh{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px;align-items:center}.greh b{color:#ffd54a}.greh small{font-size:11.5px}
 .rfcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:4px}
 .rfc{min-height:36px;min-width:42px;border-radius:10px;border:1px solid #3a3326;background:#0b0b0d;color:var(--tx);font-weight:700;font-size:12.5px;cursor:pointer;padding:0 6px}
-.rfc:hover{border-color:var(--gold)}.rfc.on{background:var(--ac);border-color:var(--ac);color:#fff}
+.rfc:hover{border-color:var(--gold)}.rfc.on{background:var(--ac);border-color:var(--ac);color:#140700}
 .rfsc{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.rfsc>span{color:var(--mu);font-size:12.5px;margin-right:2px}.rfsc .rfc{min-width:52px}
 .gre .seg{align-self:flex-start;margin:0}
 .gdet{background:linear-gradient(180deg,#161411,#09090a);border:1px solid #6b5326;border-radius:18px;padding:12px 14px 10px;margin-bottom:12px;box-shadow:inset 0 0 0 1px #000}

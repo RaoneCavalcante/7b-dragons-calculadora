@@ -6,7 +6,6 @@ const ehCelular = () => matchMedia("(max-width:760px)").matches;
 let painelAnterior;
 let ornAlvo = null, ornBusca = "";
 const efOrnP = (o, slot) => (Motor3.efOrn ? Motor3.efOrn(o, slot) : (slot === "arma" ? o.ef_arma : o.ef_roupa)) || {};
-const somaEf = lst => { const t = {}; lst.forEach(ef => Object.entries(ef || {}).forEach(([k, v]) => t[k] = (t[k] || 0) + v)); return t; };
 const icoOrn = o => o.thumb ? `<img src="${esc(o.thumb)}" alt="">` : `<span class="mono">${esc(SIGLA(o))}</span>`;
 
 function painelRef() {

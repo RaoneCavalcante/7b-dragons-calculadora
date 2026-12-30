@@ -3,8 +3,6 @@
 const SL_GRAU_COR = { lowest:"#9a9ea8", low:"#3ddc84", medium:"#4ea8ff", high:"#c38bff", highest:"#ff9d3c" };
 const SL_GRAU_NOME = { lowest:"Lowest", low:"Low", medium:"Medium", high:"High", highest:"Highest" };
 let slEd = null, slBusca = "", slUltima = { opt:"yin_pct", grade:"highest", val:7 };
-const slCurto = o => ({ "Damage in Critical Hit":"Crit Dmg", "Day Time: EXP":"EXP day", "Night Time: EXP":"EXP night", "Movement Speed":"Move Spd", "Absorb Vital Energy":"Abs VE", "Absorb Life":"Abs Life", "All Attributes":"All Attr", "All Resistance":"All Res", "Item Drop Rate":"Drop", "Gold Drop Rate":"Gold" })[o.en]
-  || o.en.replace(/^Maximum /, "Max ").replace(/^Minimum /, "Min ").replace(/Chi Kung/g, "CK").replace(/ Damage$/, " Dmg").replace(/ Resistance$/, " Res").replace(/^Damage: (\w+).*/, "vs $1").replace(/ Rate$/, "").replace(/^Physical /, "Phys ").replace(/ Critical$/, " Crit").replace(/ Vital Energy/, " VE");
 const slVal = (o, v) => `${o.unid === "" ? "+" : ""}${fmt(v, 2)}${o.unid}`;
 const slLinhaTxt = l => { const o = Motor3.SELADO[l.opt]; return `${l.grade ? `[${SL_GRAU_NOME[l.grade]}] ` : ""}${o.en} ${slVal(o, l.val)}`; };
 const slInfo = slot => { const it = cat.item(estado.sim.slots?.[slot]); if (!it || slot === "arma2") return null; const mx = Motor3.seladoMax(estado.sim, cat, slot);

@@ -17,6 +17,8 @@ async function json(url, op) {
 }
 async function daRede() {
   const man = await json(DADOS + "manifest.json", { cache: "no-cache" });
+  // Um arquivo só com todos os pacotes (sem campos que a tela não usa): uma ida à rede em vez de ~45.
+  if (man.bundle) { const b = await json(DADOS + man.bundle); return { manifesto: man, pacotes: b.pacotes, origem: "rede" }; }
   const pacotes = await Promise.all(man.pacotes.map(async e => {
     const dir = DADOS + e.meta.replace(/[^/]+$/, ""), v = e.hash ? "?v=" + e.hash : "";
     const meta = await json(DADOS + e.meta + v);

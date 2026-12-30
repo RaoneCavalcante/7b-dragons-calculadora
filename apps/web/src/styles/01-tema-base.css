@@ -1,4 +1,4 @@
-:root{color-scheme:dark;--bg:#000;--s1:#121316;--s2:#1c1d21;--s3:#26282d;--ln:#2c2f35;--tx:#f4f4f6;--mu:#a4a8b1;--ac:#ff5a1f;--ac2:#ff7a47;--on:#fff;--up:#3ddc84;--dn:#ff6b6b;--gd:#f2c14e;--set:#7bd88f}
+:root{color-scheme:dark;--bg:#000;--s1:#121316;--s2:#1c1d21;--s3:#26282d;--ln:#2c2f35;--tx:#f4f4f6;--mu:#a4a8b1;--ac:#ff5a1f;--ac2:#ff7a47;--on:#140700;--up:#3ddc84;--dn:#ff6b6b;--gd:#f2c14e;--set:#7bd88f}
 *{box-sizing:border-box;min-width:0}
 html{overflow-x:clip}
 body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 Manrope,"SamsungOne",system-ui,sans-serif;font-variant-numeric:tabular-nums;overflow-x:clip}

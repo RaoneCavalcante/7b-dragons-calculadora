@@ -39,3 +39,6 @@
 #toast.acao{pointer-events:auto;display:flex;align-items:center;gap:12px}
 #toast.acao .lpundo{min-height:34px;padding:0 14px;flex:none}
 @media (max-width:760px){#vass{min-width:48px;padding:0 12px}#vass b{display:none}#vassm{position:fixed;left:12px;right:12px;width:auto;top:calc(64px + env(safe-area-inset-top,0px));max-height:calc(100vh - 90px)}.stgh .vass.sm{width:44px;height:44px}#toast.acao .lpundo{min-height:44px}}
+
+.h1m{margin:0;font:inherit}
+.pular{position:absolute;left:12px;top:-60px;z-index:1000;padding:10px 16px;border-radius:999px;background:#FF5A1F;color:#111;font-weight:700;text-decoration:none}.pular:focus{top:10px}

@@ -13,6 +13,7 @@ const DEV = process.argv.includes("--dev");
 const rd = f => fs.readFileSync(f, "utf8");
 const wr = (rel, s) => { const f = path.join(DIST, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, s); return f; };
 const sha = s => crypto.createHash("sha256").update(s).digest("hex");
+const CAMPOS_FORA = new Set(["nota", "fonte", "icone_url", "tooltip_url"]);
 
 fs.rmSync(DIST, { recursive: true, force: true }); fs.mkdirSync(DIST, { recursive: true });
 
@@ -27,7 +28,9 @@ const supa = (await esbuild.build({ entryPoints: [path.join(WEB, "src/contrib/su
 // 2) Interface: script clássico, partes concatenadas na ordem dentro do bloco { } (igual ao app4.js; sem minificar,
 //    porque ela depende de semântica de script clássico — funções do bloco visíveis no escopo global).
 const ord = JSON.parse(rd(path.join(WEB, "src/ui/ORDEM.json")));
-const app = ord.cabecalho + "\n{\n" + ord.partes.map(p => rd(path.join(WEB, "src/ui", p))).join("") + "}\n";
+const appSrc = ord.cabecalho + "\n{\n" + ord.partes.map(p => rd(path.join(WEB, "src/ui", p))).join("") + "}\n";
+// Só espaços e comentários (sem renomear nada): o escopo global do script clássico continua igual.
+const app = DEV ? appSrc : (await esbuild.transform(appSrc, { loader: "js", minifyWhitespace: true, charset: "utf8", legalComments: "none" })).code;
 
 // 3) CSS na ordem original
 const cssSrc = JSON.parse(rd(path.join(WEB, "src/styles/ORDEM.json"))).map(f => rd(path.join(WEB, "src/styles", f))).join("\n");
@@ -47,10 +50,18 @@ for (const e of man.pacotes) {
   retrato.push({ id: e.id, global: e.global, pacote: await montarPacote(meta, rel => JSON.parse(arquivos[rel])) });
 }
 fs.cpSync(path.join(DADOS, "thumbs"), path.join(DIST, "data/thumbs"), { recursive: true });
+// Dados que a página carrega: um arquivo só (bundle.json), sem os campos que nenhuma tela usa (nota, fonte, links).
+// Os data/packs/* completos continuam publicados para o pipeline, o modo de pacotes locais e auditoria.
+const enxuto = o => Array.isArray(o) ? o.map(enxuto) : o && typeof o === "object"
+  ? Object.fromEntries(Object.entries(o).filter(([k]) => !CAMPOS_FORA.has(k)).map(([k, v]) => [k, enxuto(v)])) : o;
+const pacotesEnxutos = retrato.map(x => ({ ...x, pacote: enxuto(x.pacote) }));
+const bundleTxt = JSON.stringify({ pacotes: pacotesEnxutos });
+man.bundle = "bundle.json?v=" + sha(bundleTxt).slice(0, 12);
+wr("data/bundle.json", bundleTxt);
 const manTxt = JSON.stringify(man);
 const BUILD = sha(core + boot + app + css + manTxt).slice(0, 10);
 wr("data/manifest.json", manTxt);
-wr("data/snapshot.js", "window.__CALC9D_SNAPSHOT=" + JSON.stringify({ manifesto: man, pacotes: retrato }) + ";\n");
+wr("data/snapshot.js", "window.__CALC9D_SNAPSHOT=" + JSON.stringify({ manifesto: man, pacotes: pacotesEnxutos }) + ";\n");
 
 wr("assets/core.js", core); wr("assets/boot.js", boot); wr("assets/supabase.js", supa); wr("assets/app.js", app); wr("assets/app.css", css);
 
@@ -74,7 +85,7 @@ wr("index.html", html);
 
 // 6) Relatório de tamanhos
 const tam = f => fs.statSync(path.join(DIST, f)).size, gz = f => zlib.gzipSync(fs.readFileSync(path.join(DIST, f)), { level: 9 }).length;
-const inicial = ["index.html", "config.js", "assets/app.css", "assets/core.js", "assets/boot.js", "assets/app.js", "data/manifest.json", ...man.pacotes.flatMap(e => [e.meta, ...e.arquivos].map(a => "data/" + a))];
+const inicial = ["index.html", "config.js", "assets/app.css", "assets/core.js", "assets/boot.js", "assets/app.js", "data/manifest.json", "data/bundle.json"];
 const soma = (fn, l) => l.reduce((a, f) => a + fn(f), 0);
 const thumbs = fs.readdirSync(path.join(DIST, "data/thumbs"));
 const rel = { build: BUILD, versao_dados: man.versao_dados, inicial: { arquivos: inicial.length, bytes: soma(tam, inicial), gzip: soma(gz, inicial) },

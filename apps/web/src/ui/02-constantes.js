@@ -42,5 +42,4 @@ function abrirMenuIdioma() { const m = $("#langm"); m.hidden = false; $("#lang")
 function fecharMenuIdioma(foco) { const m = $("#langm"); if (!m || m.hidden) return; m.hidden = true; $("#lang").setAttribute("aria-expanded", "false"); if (foco) $("#lang").focus(); }
 const thumb = (it, cls = "ic") => it.thumb ? `<span class="${cls} img" style="--c:${corItem(it)}"><img src="${esc(it.thumb)}" alt=""></span>` : `<span class="${cls}" style="--c:${corItem(it)}">${esc(SIGLA(it))}</span>`;
 const descEf = ef => Object.entries(ef || {}).map(([k, v]) => `${efNome(k)} ${v > 0 ? "+" : ""}${fmt(v, 2)}`).join(" · ");
-const delta = (a, b, suf = "") => { const d = (b || 0) - (a || 0); if (Math.abs(d) < 0.005) return ""; return `<span class="dl ${d > 0 ? "up" : "dn"}">${d > 0 ? "▲" : "▼"} ${fmt(Math.abs(d), suf ? 2 : 0)}${suf}</span>`; };
 
