@@ -701,5 +701,13 @@
  "set.pendente": "Chưa xác nhận số món kích hoạt từng dòng. Hãy gửi ảnh chụp khi trang bị từng món một.",
  "ln.daLinha": "Tùy chọn dòng {n} (danh sách diễn đàn)",
  "ln.nivel": "Cấp (0–10)",
- "a11y.pular": "Bỏ qua đến vật phẩm"
+ "a11y.pular": "Bỏ qua đến vật phẩm",
+ "mn.link": "Sao chép liên kết build",
+ "mn.linkTxt": "Toàn bộ mô phỏng trong một liên kết: ai mở cũng thấy cùng build. Không cần tài khoản.",
+ "mn.stats": "Sao chép chỉ số dạng chữ",
+ "mn.statsTxt": "Chỉ số cửa sổ nhân vật và trang bị, sẵn để dán vào chat hoặc diễn đàn.",
+ "lk.falhou": "Không tạo được liên kết trên trình duyệt này.",
+ "lk.aberto": "Đã mở build từ liên kết trong mô phỏng. Build của bạn vẫn giữ nguyên: Hoàn tác để quay lại.",
+ "lk.abertoAjustes": "Đã mở build từ liên kết ({n} vật phẩm được điều chỉnh). Hoàn tác để quay lại build của bạn.",
+ "lk.invalido": "Liên kết build này không đầy đủ hoặc bị hỏng."
 }

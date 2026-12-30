@@ -114,6 +114,8 @@ function importar(texto) {
 
 function menuMais() {
   const m = abrir(`${cab(t("mn.titulo"))}<div class="menu">
+    <button data-m="link"><b>${t("mn.link")}</b><small>${t("mn.linkTxt")}</small></button>
+    <button data-m="stats"><b>${t("mn.stats")}</b><small>${t("mn.statsTxt")}</small></button>
     <button data-m="fixar"><b>${t("mn.fixar")}</b><small>${t("mn.fixarTxt")}</small></button>
     <button data-m="extras"><b>${t("bg.titulo")}</b><small>${t("mn.extrasTxt")}</small></button><button data-m="elx"><b>Chi &amp; Elixirs</b><small>${t("mn.elxTxt")}</small></button><button data-m="yy"><b>YYSB Comrade</b><small>${t("mn.yyTxt")}</small></button>
     <button data-m="pacotes"><b>${t("pk.titulo")}</b><small>${t("mn.pacotesTxt")}</small></button>
@@ -127,6 +129,8 @@ function menuMais() {
     if (e.target.closest("[data-fechar]")) return fechar();
     const b = e.target.closest("[data-m]")?.dataset.m; if (!b) return;
     if (b === "fixar") { const c = e.target.closest("[data-m]"); if (!c.dataset.ok) { c.dataset.ok = 1; c.querySelector("small").textContent = t("comum.confirmar"); c.classList.add("warn"); return; } estado.sim = sanear(estado.sim); estado.atual = clone(estado.sim); salvar(); fechar(); render(); toast(t("mn.fixado")); }
+    if (b === "link") { fechar(); return copiarLinkBuild(); }
+    if (b === "stats") { fechar(); return copiar(statsEmTexto()); }
     if (b === "elx" || b === "yy") { fechar(); return abrirPainel(b); }
     if (b === "yin6") { const n = aplicarYin6(e.target.closest("[data-m]").dataset.opt || "yin_pct"); fechar(); toast(n ? t("mn.yin6Feito", { n }) : t("mn.yin6Nada"), 5000); return; }
     if (b === "envio") return modalEnvio();

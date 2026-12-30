@@ -701,5 +701,13 @@
  "set.pendente": "How many pieces light each line is not confirmed yet. Send a print equipping one piece at a time.",
  "ln.daLinha": "Options for line {n} (forum list)",
  "ln.nivel": "Level (0–10)",
- "a11y.pular": "Skip to items"
+ "a11y.pular": "Skip to items",
+ "mn.link": "Copy build link",
+ "mn.linkTxt": "The whole simulation in one link: anyone who opens it sees the same build. No account needed.",
+ "mn.stats": "Copy stats as text",
+ "mn.statsTxt": "Character window stats and equipped items, ready to paste in chat or on the forum.",
+ "lk.falhou": "Couldn't create the link in this browser.",
+ "lk.aberto": "Build from the link opened in the simulation. Your build stays as it was: Undo goes back.",
+ "lk.abertoAjustes": "Build from the link opened ({n} items adjusted to this catalog). Undo goes back to your build.",
+ "lk.invalido": "This build link is incomplete or damaged."
 }

@@ -701,5 +701,13 @@
  "set.pendente": "Aún no está confirmado cuántas piezas activan cada línea. Envía una captura equipando pieza por pieza.",
  "ln.daLinha": "Opciones de la línea {n} (lista del foro)",
  "ln.nivel": "Nivel (0–10)",
- "a11y.pular": "Saltar a los objetos"
+ "a11y.pular": "Saltar a los objetos",
+ "mn.link": "Copiar enlace de la build",
+ "mn.linkTxt": "Toda la simulación en un enlace: quien lo abra ve la misma build. Sin cuenta.",
+ "mn.stats": "Copiar atributos como texto",
+ "mn.statsTxt": "Atributos de la ventana del personaje y objetos equipados, listos para pegar en el chat o el foro.",
+ "lk.falhou": "No se pudo crear el enlace en este navegador.",
+ "lk.aberto": "Build del enlace abierta en la simulación. Tu build sigue igual: Deshacer vuelve.",
+ "lk.abertoAjustes": "Build del enlace abierta ({n} objetos ajustados a este catálogo). Deshacer vuelve a tu build.",
+ "lk.invalido": "Este enlace de build está incompleto o dañado."
 }

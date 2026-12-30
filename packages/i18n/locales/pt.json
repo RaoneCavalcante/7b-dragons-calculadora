@@ -701,5 +701,13 @@
  "set.pendente": "Quantas peças acendem cada linha ainda não foi confirmado. Envie um print equipando peça por peça.",
  "ln.daLinha": "Opções da linha {n} (lista do fórum)",
  "ln.nivel": "Nível (0–10)",
- "a11y.pular": "Pular para os itens"
+ "a11y.pular": "Pular para os itens",
+ "mn.link": "Copiar link da build",
+ "mn.linkTxt": "A simulação inteira num link: quem abrir vê a mesma build. Sem conta.",
+ "mn.stats": "Copiar atributos em texto",
+ "mn.statsTxt": "Atributos da janela do personagem e itens equipados, prontos para colar no chat ou no fórum.",
+ "lk.falhou": "Não deu para criar o link neste navegador.",
+ "lk.aberto": "Build do link aberta na simulação. A sua build continua como estava: Desfazer volta.",
+ "lk.abertoAjustes": "Build do link aberta ({n} itens ajustados a este catálogo). Desfazer volta para a sua build.",
+ "lk.invalido": "Este link de build está incompleto ou danificado."
 }
