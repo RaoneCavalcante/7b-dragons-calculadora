@@ -50,5 +50,16 @@
   },
   "nota": "Print do jogo enviado pelo dono em 26/12/2026 (4 na Blue Flower Golden Embroidery, uma Deco). O print não mostra o nome do ornamento.",
   "thumb": "thumbs/f5bbb43964b43077.webp"
+ },
+ {
+  "id": "cm_true_masters_lotus_bell",
+  "nome": "True Master's Lotus Bell",
+  "alvo": "roupa",
+  "ef_roupa": {
+   "YYSB": 1000,
+   "Res": 2000
+  },
+  "nota": "Print do jogo enviado pelo dono em 01/01/2027: Wardrobe Ornament, Increases YYSB Damage by 1000, All Resistance increases by 2000.",
+  "thumb": "thumbs/2c42fd0eb7ffb846.webp"
  }
 ]
