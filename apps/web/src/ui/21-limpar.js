@@ -57,3 +57,16 @@ document.addEventListener("keydown", e => {
     const i = bs.indexOf(document.activeElement); bs[(i + (e.key === "ArrowDown" ? 1 : -1) + bs.length) % bs.length].focus();
   }
 });
+
+// Aviso único depois da limpeza geral de jan/2027: oferece trazer de volta a build que estava no navegador.
+function avisoPaginaLimpa() {
+  let c; try { if (!localStorage.getItem("calc9d_aviso_limpo")) return; localStorage.removeItem("calc9d_aviso_limpo"); c = JSON.parse(localStorage.getItem("calc9d_copia_2027") || "null"); } catch { return; }
+  if (!c) return;
+  const el = $("#toast"); el.innerHTML = `<span>${esc(t("lp.limpo"))}</span><button class="cap sm lpundo" data-lpundo>${esc(t("lp.recuperar"))}</button>`;
+  el.classList.add("acao"); el.hidden = false; clearTimeout(el._t);
+  el._fn = () => { try {
+    for (const k of ["atual", "sim", "telac"]) if (c[k]) localStorage.setItem("calc9d_" + k, c[k]);
+    localStorage.removeItem("calc9d_copia_2027");
+  } catch {} location.reload(); };
+  el._t = setTimeout(() => { el.hidden = true; el.classList.remove("acao"); el._fn = null; }, 15000);
+}

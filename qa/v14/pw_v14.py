@@ -194,7 +194,7 @@ with sync_playwright() as p:
     print("[11] Migração sem apagar dados do usuário")
     pac = json.dumps([{"formato":"calc9d-pacote","versao_formato":3,"id":"custom","nome":"Meus itens","versao":"1","depende":["base"],"itens":[{"id":"c_x","nome":"Minha relic","tipo":"Relic","ef":{"Crit":5}}]}])
     br, pg, err = abrir(p, ls={"calc9d_versao_dados":"8","calc9d_pacotes":pac,"calc9d_elixmax3":json.dumps([0,3,4,5,6,6,6,6,7,10]),"calc9d_pelado":json.dumps({"Life":5000})})
-    ok("c_x" in (ls(pg, "pacotes") or "") and ls(pg, "elixmax3") is None and ls(pg, "versao_dados") == "9", "versão 8 → 9: itens do usuário mantidos, elixmax3 apagada")
+    ok("c_x" in (ls(pg, "pacotes") or "") and ls(pg, "elixmax3") is None and ls(pg, "versao_dados") == "10", "versão 8 → 10: itens do usuário mantidos, elixmax3 apagada")
     t = json.loads(ls(pg, "telac") or "null")
     ok(t and t["valores"]["Life"] == 5000 and t["foto"]["nivel"] == 0 and num(stat(pg, "Life")) == 5000, "Tela C antiga vira formato com foto")
     todos_erros += err; br.close()

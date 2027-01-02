@@ -45,3 +45,6 @@ textarea{width:100%;font:12.5px/1.4 ui-monospace,monospace}
 @media (max-width:760px){.bagf .cap{flex:1 1 100%}.bar .cap{flex:1 1 auto}}
 /* celular estreito: a marca nunca fica sob o selo de estado (palavras inteiras; selo e espaços menores) */
 @media (max-width:420px){.top{gap:6px;padding:10px 10px}.tt{min-width:min-content}#estado{font-size:11px;padding:6px 9px}}
+/* aviso sempre acima do topo fixo; no celular usa a largura toda (antes o left:50% espremia o texto) */
+#toast{z-index:30}
+@media (max-width:760px){#toast{left:12px;right:12px;transform:none;width:fit-content;margin:0 auto}#toast.acao{text-align:left}}

@@ -69,6 +69,7 @@ document.addEventListener("keydown", e => {
 aplicarIdiomaFixo();
 render();
 abrirLinkBuild();
+avisoPaginaLimpa();
 addEventListener("hashchange", () => abrirLinkBuild());
 // Gancho de QA (só com a marca dos roteiros de teste no localStorage): expõe o estado para o checador visual.
 try { if (localStorage.getItem("calc9d__qa")) window.__qa = { get cat() { return cat; }, get estado() { return estado; }, salvar, render, Catalogo, Motor3, toast, t, linkDaBuild, statsEmTexto }; } catch {}

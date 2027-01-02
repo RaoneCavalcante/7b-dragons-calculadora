@@ -717,5 +717,7 @@
  "win.ocultarNC": "Ocultar as {n} linhas que o motor não calcula",
  "win.notaDmg": "Damage com “≈” é estimativa; com “*” falta a parte da arma (toque ou passe o mouse no valor para ver o motivo).",
  "win.destaque": "Destaque da build",
- "win.maxTip": "No teto do jogo (MÁX)"
+ "win.maxTip": "No teto do jogo (MÁX)",
+ "lp.limpo": "A página foi zerada para a nova versão.",
+ "lp.recuperar": "Recuperar minha build"
 }

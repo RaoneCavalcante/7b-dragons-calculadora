@@ -5,7 +5,7 @@ const LS = {
 // Tamanho da grade das bags: colunas (múltiplo de 5, como no jogo) e linhas mínimas de cada bag.
 // Migração por versão: nunca apaga pacotes, itens personalizados (calc9d_pacotes / calc9d_custom) nem miniaturas.
 // Builds antigas não precisam ser apagadas: passam por Motor3.sanearBuild ao carregar.
-const VERSAO_DADOS = 9;
+const VERSAO_DADOS = 10;
 (function migrarDadosAntigos() { try {
   const v = +localStorage.getItem("calc9d_versao_dados") || 0;
   localStorage.removeItem("calc9d_elixmax3");                       // coluna Max editável removida (máximos fixos do jogo)
@@ -13,6 +13,12 @@ const VERSAO_DADOS = 9;
     const p = localStorage.getItem("calc9d_pelado");                 // Tela C antiga (só valores) → formato com foto (feita ao carregar)
     if (p && !localStorage.getItem("calc9d_telac")) localStorage.setItem("calc9d_telac_antiga", p);
     localStorage.removeItem("calc9d_pelado");
+  }
+  if (v > 0 && v < 10) {                                            // jan/2027: página zerada uma vez para quem já usava o site.
+    const chaves = ["atual", "sim", "telac"], copia = {};            // Cópia guardada no próprio navegador para "Recuperar".
+    for (const k of chaves) { const x = localStorage.getItem("calc9d_" + k); if (x) copia[k] = x; }
+    if (Object.keys(copia).length) { localStorage.setItem("calc9d_copia_2027", JSON.stringify({ ...copia, quando:Date.now() })); localStorage.setItem("calc9d_aviso_limpo", "1"); }
+    for (const k of chaves) localStorage.removeItem("calc9d_" + k);
   }
   localStorage.setItem("calc9d_versao_dados", String(VERSAO_DADOS));
 } catch {} })();

@@ -717,5 +717,7 @@
  "win.ocultarNC": "Hide the {n} lines the engine doesn't calculate",
  "win.notaDmg": "Damage with “≈” is an estimate; with “*” the weapon part is missing (tap or hover the value for the reason).",
  "win.destaque": "Build highlights",
- "win.maxTip": "At the game cap (MAX)"
+ "win.maxTip": "At the game cap (MAX)",
+ "lp.limpo": "The page was reset for the new version.",
+ "lp.recuperar": "Restore my build"
 }
