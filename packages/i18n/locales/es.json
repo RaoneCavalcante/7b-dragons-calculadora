@@ -715,5 +715,7 @@
  "bag.ganhoSemArma": "Equipa un arma para ver el % que suma cada objeto: sin ella, la comparación no tiene con qué medir.",
  "win.mostrarNC": "Mostrar {n} líneas que el motor aún no calcula",
  "win.ocultarNC": "Ocultar las {n} líneas que el motor no calcula",
- "win.notaDmg": "Damage con “≈” es una estimación; con “*” falta la parte del arma (toca o pasa el ratón por el valor para ver el motivo)."
+ "win.notaDmg": "Damage con “≈” es una estimación; con “*” falta la parte del arma (toca o pasa el ratón por el valor para ver el motivo).",
+ "win.destaque": "Resumen de la build",
+ "win.maxTip": "En el tope del juego (MÁX)"
 }

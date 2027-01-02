@@ -12,6 +12,18 @@ const LINHAS_JOGO = [
 ];
 // Percentuais como no jogo (3690%, 43%), sem separador de milhar.
 const dC = (a, b, pct) => { const d = (b || 0) - (a || 0); if (Math.abs(d) < 0.005) return "<i></i>"; return `<span class="d ${d > 0 ? "up" : "dn"}" title="${t("win.dif")}">${d > 0 ? "▲" : "▼"}${pct ? fmtP(Math.abs(d)) : fmt(Math.abs(d))}</span>`; };
+// Faixa de destaque: Damage e Life em evidência, com a variação da simulação (só quando muda).
+// Variação pequena em %; se a build salva é quase vazia (% gigante), mostra o ganho absoluto.
+const pctMud = (a, b) => { a = a || 0; b = b || 0; const d = b - a; if (Math.abs(d) < 0.5) return ""; const p = a ? d / a * 100 : Infinity;
+  const txt = Math.abs(p) <= 300 ? `${fmtP(Math.abs(p))}%` : fmt(Math.abs(d));
+  return `<em class="hv ${d > 0 ? "up" : "dn"}">${d > 0 ? "+" : "−"}${txt}</em>`; };
+function heroJanela(A, B) {
+  const mn = B.r.Dmg, mx = B.r.DmgMax, dmg = Math.round(mn) === Math.round(mx) ? fmt(mn) : `${fmt(mn)}<span class="hx">~${fmt(mx)}</span>`;
+  const est = estado.sim.slots?.arma && !B.r.DmgArmaSemDados && !B.r.DmgArmaCK;
+  return `<div class="hero pane" aria-label="${esc(t("win.destaque"))}">
+    <div class="hc hd"><small>Damage</small><b>${est ? "≈" : ""}${dmg}</b>${pctMud(A.r.Dmg, mn)}</div>
+    <div class="hc hl"><small>Life</small><b>${fmt(B.r.Life)}</b>${pctMud(A.r.Life, B.r.Life)}</div></div>`;
+}
 function renderJanela(A, B) {
   const ep = cat.epithet(estado.sim.epithet);
   const linha = l => {
@@ -27,14 +39,15 @@ function renderJanela(A, B) {
     const val = suf ? fmtP(v) + "%" : fmt(v);
     const fl = k === "WD" && B.r.WDflat ? ` <small>(+${fmt(B.r.WDflat)})</small>` : "";
     const exc = B.r.Excesso?.[k];
-    return `<div class="sr ${max ? "cap1" : ""}"${exc ? ` title="${esc(t("win.excesso", { v:fmtP(exc) + "%" }))}"` : ""}><span>${nm}${max ? `<span class="mx">${t("win.max")}</span>` : ""}${exc ? `<span class="exc">+${fmtP(exc)}%</span>` : ""}</span>${dC(A.r[k], v, !!suf)}<b>${val}${fl}</b></div>`;
+    const tit = exc ? t("win.excesso", { v:fmtP(exc) + "%" }) : max ? t("win.maxTip") : "";
+    return `<div class="sr ${max ? "cap1" : ""}"${tit ? ` title="${esc(tit)}"` : ""}><span class="nmw"><span class="nm">${nm}</span>${max ? `<i class="mx" aria-label="${esc(t("win.maxTip"))}"></i>` : ""}${exc ? `<i class="exc" aria-label="${esc(t("win.excesso", { v:fmtP(exc) + "%" }))}"></i>` : ""}</span>${dC(A.r[k], v, !!suf)}<b>${val}${fl}</b></div>`;
   };
   const nRel = RELICS.filter(r => estado.sim.slots?.[r]).length;
   $("#janela").innerHTML = `<div class="jan">
     <div class="jtit"><i class="dia"></i><b>${t("win.pers")}</b><span>${esc(nomeBuild())} · ${nivelOk() ? `Level ${fmt(+(estado.sim.nivel ?? 0))}${nivelEstimado(estado.sim.nivel ?? 0) ? ` <button class="est" data-act="nivel" title="${t("win.estTitle")}">${t("win.estimado")}</button>` : ""}` : `<button class="nivw" data-act="nivel">${t("win.informeNivel")}</button>`}</span><kbd>C</kbd></div>
     <div class="epbar"><button class="epban" data-act="epithet" aria-label="${t("win.trocarEp")}"><small>Epithet</small><b>${esc(ep ? ep.nome : t("comum.nenhum"))}</b><i>▾</i></button></div>
     <div class="jbody">
-      <div class="lcol"><div class="stats pane" aria-label="${t("win.atributos")}">${LINHAS_JOGO.map(linha).join("")}<button class="lnk ncb" data-act="naocalc" aria-expanded="${!!ui.naoCalc}">${t(ui.naoCalc ? "win.ocultarNC" : "win.mostrarNC", { n:LINHAS_JOGO.filter(l => l !== "|" && !l[0]).length })}</button></div>
+      <div class="lcol">${heroJanela(A, B)}<div class="stats pane" aria-label="${t("win.atributos")}">${LINHAS_JOGO.map(linha).join("")}<button class="lnk ncb" data-act="naocalc" aria-expanded="${!!ui.naoCalc}">${t(ui.naoCalc ? "win.ocultarNC" : "win.mostrarNC", { n:LINHAS_JOGO.filter(l => l !== "|" && !l[0]).length })}</button></div>
       <div class="util pane">${[["Drop","Item Drop"],["Exp","EXP"],["Gold","Gold Drop"],["Refine",t("win.refino")],["Create",t("win.criacao")]].map(([k, n]) => `<span>${n} <b>${fmtP(B.r.util[k])}%</b></span>`).join("")}<span>${t("win.bonusRes")} <b>${fmtP(B.r.ResPct)}%</b></span>
         ${estado.sim.slots?.arma ? `<p>${t("win.notaDmg")}</p>` : ""}</div>${blocoCombate(A, B)}</div>
       <div class="eq">

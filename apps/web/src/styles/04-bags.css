@@ -95,3 +95,6 @@
 .ordsel select{max-width:none}
 @media (max-width:760px){.bord{flex-wrap:wrap}.bord .busca.bs{flex:1 1 100%}.ordsel{flex:1 1 100%;justify-content:space-between}}
 #tip.sheet .tb{position:sticky;bottom:-10px;margin:8px -14px -10px;padding:10px 14px;background:linear-gradient(180deg,rgba(18,16,13,.92),#12100d);border-top:1px solid #3a3020;backdrop-filter:blur(8px)}
+/* Sub-abas da bag em tom neutro (o laranja fica com o rail e com a ação principal). */
+.btabs button.on{background:var(--s3);border-color:var(--gold);color:var(--tx);box-shadow:inset 0 0 0 1px var(--gold)}
+.btabs button.on .bi{border-color:var(--gold)}

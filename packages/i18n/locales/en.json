@@ -715,5 +715,7 @@
  "bag.ganhoSemArma": "Equip a weapon to see the % each item adds: without one, the comparison has nothing to measure against.",
  "win.mostrarNC": "Show {n} lines the engine doesn't calculate yet",
  "win.ocultarNC": "Hide the {n} lines the engine doesn't calculate",
- "win.notaDmg": "Damage with “≈” is an estimate; with “*” the weapon part is missing (tap or hover the value for the reason)."
+ "win.notaDmg": "Damage with “≈” is an estimate; with “*” the weapon part is missing (tap or hover the value for the reason).",
+ "win.destaque": "Build highlights",
+ "win.maxTip": "At the game cap (MAX)"
 }

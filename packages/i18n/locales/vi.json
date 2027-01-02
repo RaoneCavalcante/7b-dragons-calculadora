@@ -715,5 +715,7 @@
  "bag.ganhoSemArma": "Hãy trang bị vũ khí để xem % mỗi vật phẩm thêm vào: không có vũ khí thì không có gì để so sánh.",
  "win.mostrarNC": "Hiện {n} dòng mà công cụ chưa tính",
  "win.ocultarNC": "Ẩn {n} dòng mà công cụ chưa tính",
- "win.notaDmg": "Damage có “≈” là ước tính; có “*” là thiếu phần vũ khí (chạm hoặc rê chuột vào giá trị để xem lý do)."
+ "win.notaDmg": "Damage có “≈” là ước tính; có “*” là thiếu phần vũ khí (chạm hoặc rê chuột vào giá trị để xem lý do).",
+ "win.destaque": "Chỉ số nổi bật",
+ "win.maxTip": "Đã đạt giới hạn (MAX)"
 }
