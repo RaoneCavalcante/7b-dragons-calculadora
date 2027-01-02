@@ -91,6 +91,11 @@ const Catalogo = (() => {
         refN(c + ".scroll_ref", x.scroll_ref, 2);
         if (x.scroll_ref !== undefined && x.scroll_ref !== null && !SCROLL_VALORES.includes(x.scroll_ref)) E(c + ".scroll_ref", "Scroll só pode ser 0, 1 ou 2.");
       } else if (x.subtipo !== undefined && typeof x.subtipo !== "string") E(c + ".subtipo", "Deve ser texto.");
+      if (x.aceita_scroll !== undefined && typeof x.aceita_scroll !== "boolean") E(c + ".aceita_scroll", "Deve ser true ou false.");
+      if (x.tipo !== "arma" && x.scroll_ref !== undefined && x.scroll_ref !== null) {
+        if (!x.aceita_scroll) A(c + ".scroll_ref", "Roupa sem aceita_scroll: scroll ignorado.");
+        else if (!SCROLL_VALORES.includes(x.scroll_ref)) E(c + ".scroll_ref", "Scroll só pode ser 0, 1 ou 2.");
+      }
       if (x.tipo === "arma" || GRUPO_DO_TIPO[x.tipo] === "roupa") refN(c + ".refino_ref", x.refino_ref, x.tipo === "arma" ? REFINO_MAX : REFINO_MAX_ROUPA);
       else if (x.refino_ref !== undefined) A(c + ".refino_ref", "Só arma e roupas têm refino; campo ignorado.");
       if (x.tipo === "Bag" && x.par !== undefined && !PARES_BAG.includes(x.par)) E(c + ".par", 'Par de bag deve ser "12" (Bag 1/2) ou "34" (Bag 3/4).');

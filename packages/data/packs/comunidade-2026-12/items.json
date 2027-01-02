@@ -1194,8 +1194,9 @@
    "Res": 4000,
    "CC": 20
   },
-  "nota": "Print do jogo enviado pelo dono em 27/12/2026 (+0). Vagabond Shirt Female, 4 Pocket(s), requer 12 of Heavenly Immortal, combinável (2/4). Faltam as outras 4 peças (Hat, Pants, Wristbands, Boot) e a versão (M).",
-  "thumb": "thumbs/47f9aff7e820b2ef.webp"
+  "nota": "Print do jogo enviado pelo dono em 27/12/2026 (+0). Vagabond Shirt Female, 4 Pocket(s), requer 12 of Heavenly Immortal, combinável (2/4). Faltam as outras 4 peças (Hat, Pants, Wristbands, Boot) e a versão (M). Aceita Scroll +1/+2 como todo o set Soaring Dark Dragon (informado pelo dono em 02/01/2027).",
+  "thumb": "thumbs/47f9aff7e820b2ef.webp",
+  "aceita_scroll": true
  },
  {
   "id": "cm_ultimate_hwagog_badge",
@@ -1501,13 +1502,15 @@
     "CKAR": 50,
     "CKDmgPct2": 1
    },
-   "fonte": "print Soaring Dark Dragon Hat (M) Refine +15 +2 (02/01/2027): Chi Kung Defense 255, Chi Kung Attack Rating 850, Chi Kung Damage 17% ÷ 17 (15 + 2)"
+   "fonte": "print Soaring Dark Dragon Hat (M) Refine +15 +2 (02/01/2027): Chi Kung Defense 255, Chi Kung Attack Rating 850, Chi Kung Damage 17% ÷ 17 (refino 15 + scroll 2)"
   },
   "high_end": {
    "PvpDef": 1.5
   },
-  "nota": "Print do jogo enviado pelo dono em 02/01/2027 (Refine +15 +2). Tipo no jogo: Vagabond Hat Male. Requer 12 of Heavenly Immortal. Not combinable. Durability 259/260. Linhas rosa: 60/1000 of Damage absorbed into Life; All Resistance increases by 4000; Physical/Chi Kung Damage reflection 60% increase; Physical/Chi Kung Damage increases by 12000; Physical/Chi Kung Damage 50% increase; Dodge +10. [Chi Kung] no +15 +2: Chi Kung Defense 255, Chi Kung Attack Rating 850, Chi Kung Damage 17% (já somadas no ef; variam com o refino). [Addition] do print (Chi Kung Dodge 10%, Yin Resistance 90) não entram no item: cada jogador escolhe as suas. [High End] (PVP) 150/10000 dmg decrease → PvpDef 1.5 no +15.",
-  "thumb": "thumbs/fc2eddba01fb3aac.webp"
+  "nota": "Print do jogo enviado pelo dono em 02/01/2027 (Refine +15 +2). Tipo no jogo: Vagabond Hat Male. Requer 12 of Heavenly Immortal. Not combinable. Único set de roupa que aceita Scroll +1/+2 (informado pelo dono em 02/01/2027). Durability 259/260. Linhas rosa: 60/1000 of Damage absorbed into Life; All Resistance increases by 4000; Physical/Chi Kung Damage reflection 60% increase; Physical/Chi Kung Damage increases by 12000; Physical/Chi Kung Damage 50% increase; Dodge +10. [Chi Kung] no +15 +2: Chi Kung Defense 255, Chi Kung Attack Rating 850, Chi Kung Damage 17% (já somadas no ef; variam com o refino). [Addition] do print (Chi Kung Dodge 10%, Yin Resistance 90) não entram no item: cada jogador escolhe as suas. [High End] (PVP) 150/10000 dmg decrease → PvpDef 1.5 no +15.",
+  "thumb": "thumbs/fc2eddba01fb3aac.webp",
+  "aceita_scroll": true,
+  "scroll_ref": 2
  },
  {
   "id": "cm_soaring_dark_dragon_armor_m",
@@ -1536,13 +1539,15 @@
     "VitalPct": 1,
     "CritDodge": 1
    },
-   "fonte": "print Soaring Dark Dragon Armor (M) Refine +15 +2 (02/01/2027): Chi Kung Defense 850, Max. Vital Energy 17%, Critical Dodge Rate 1700/10000 ÷ 17 (15 + 2)"
+   "fonte": "print Soaring Dark Dragon Armor (M) Refine +15 +2 (02/01/2027): Chi Kung Defense 850, Max. Vital Energy 17%, Critical Dodge Rate 1700/10000 ÷ 17 (refino 15 + scroll 2)"
   },
   "high_end": {
    "PvpDef": 1.5
   },
-  "nota": "Print do jogo enviado pelo dono em 02/01/2027 (Refine +15 +2). Tipo no jogo: Vagabond Shirt Male, 4 Pocket(s). Requer 12 of Heavenly Immortal. Not combinable. Durability 308/310. Linhas rosa: Critical Defense increases by 250%; Damage increases by 80% on Critical Hit; Physical/CK Defense increases by 12000; All Resistance increases by 4000; Resists the occurrence of one or more crowd control effects at a 20% chance. [Chi Kung] no +15 +2: Chi Kung Defense 850, Max. Vital Energy 17%, Critical Dodge Rate 1700/10000 (já somadas no ef; variam com o refino). [Addition] do print (Chi Kung Dodge 10%, Soul Resistance 90) não entram no item: cada jogador escolhe as suas. [High End] (PVP) 150/10000 dmg decrease → PvpDef 1.5 no +15.",
-  "thumb": "thumbs/d25e2f0bab7c2ced.webp"
+  "nota": "Print do jogo enviado pelo dono em 02/01/2027 (Refine +15 +2). Tipo no jogo: Vagabond Shirt Male, 4 Pocket(s). Requer 12 of Heavenly Immortal. Not combinable. Único set de roupa que aceita Scroll +1/+2 (informado pelo dono em 02/01/2027). Durability 308/310. Linhas rosa: Critical Defense increases by 250%; Damage increases by 80% on Critical Hit; Physical/CK Defense increases by 12000; All Resistance increases by 4000; Resists the occurrence of one or more crowd control effects at a 20% chance. [Chi Kung] no +15 +2: Chi Kung Defense 850, Max. Vital Energy 17%, Critical Dodge Rate 1700/10000 (já somadas no ef; variam com o refino). [Addition] do print (Chi Kung Dodge 10%, Soul Resistance 90) não entram no item: cada jogador escolhe as suas. [High End] (PVP) 150/10000 dmg decrease → PvpDef 1.5 no +15.",
+  "thumb": "thumbs/d25e2f0bab7c2ced.webp",
+  "aceita_scroll": true,
+  "scroll_ref": 2
  },
  {
   "id": "cm_soaring_dark_dragon_pants_m",
@@ -1573,13 +1578,15 @@
     "Vital": 100,
     "CritDodge": 1
    },
-   "fonte": "print Soaring Dark Dragon Pants (M) Refine +15 +2 (02/01/2027): Chi Kung Defense 680, Maximum Life 1700, Maximum Vital Energy 1700, Critical Dodge Rate 1700/10000 ÷ 17 (15 + 2)"
+   "fonte": "print Soaring Dark Dragon Pants (M) Refine +15 +2 (02/01/2027): Chi Kung Defense 680, Maximum Life 1700, Maximum Vital Energy 1700, Critical Dodge Rate 1700/10000 ÷ 17 (refino 15 + scroll 2)"
   },
   "high_end": {
    "PvpDef": 1.5
   },
-  "nota": "Print do jogo enviado pelo dono em 02/01/2027 (Refine +15 +2). Tipo no jogo: Vagabond Pants Male, 4 Pocket(s). Requer 12 of Heavenly Immortal. Not combinable. Durability 310/310. Linhas rosa: All Resistance increases by 4000; (PVP) 4000/10000 dmg decrease; Physical/CK Defense increases by 18000; Damage increases by 100% on Critical Hit; Critical Rate increases by 10000/10000. [Chi Kung] no +15 +2: Chi Kung Defense 680, Maximum Life 1700, Maximum Vital Energy 1700, Critical Dodge Rate 1700/10000 (já somadas no ef; variam com o refino). [Addition] do print (Attack Rate 10%, Weapon Damage 220) não entram no item: cada jogador escolhe as suas. [High End] (PVP) 150/10000 dmg decrease → PvpDef 1.5 no +15.",
-  "thumb": "thumbs/e7b40d60868b11c9.webp"
+  "nota": "Print do jogo enviado pelo dono em 02/01/2027 (Refine +15 +2). Tipo no jogo: Vagabond Pants Male, 4 Pocket(s). Requer 12 of Heavenly Immortal. Not combinable. Único set de roupa que aceita Scroll +1/+2 (informado pelo dono em 02/01/2027). Durability 310/310. Linhas rosa: All Resistance increases by 4000; (PVP) 4000/10000 dmg decrease; Physical/CK Defense increases by 18000; Damage increases by 100% on Critical Hit; Critical Rate increases by 10000/10000. [Chi Kung] no +15 +2: Chi Kung Defense 680, Maximum Life 1700, Maximum Vital Energy 1700, Critical Dodge Rate 1700/10000 (já somadas no ef; variam com o refino). [Addition] do print (Attack Rate 10%, Weapon Damage 220) não entram no item: cada jogador escolhe as suas. [High End] (PVP) 150/10000 dmg decrease → PvpDef 1.5 no +15.",
+  "thumb": "thumbs/e7b40d60868b11c9.webp",
+  "aceita_scroll": true,
+  "scroll_ref": 2
  },
  {
   "id": "cm_soaring_dark_dragon_boot_m",
@@ -1607,13 +1614,15 @@
     "MoveSpd": 1,
     "CKDodge": 100
    },
-   "fonte": "print Soaring Dark Dragon Boot (M) Refine +15 +2 (02/01/2027): Chi Kung Defense 425, Movement Speed 17%, Chi Kung Dodge 1700 ÷ 17 (15 + 2)"
+   "fonte": "print Soaring Dark Dragon Boot (M) Refine +15 +2 (02/01/2027): Chi Kung Defense 425, Movement Speed 17%, Chi Kung Dodge 1700 ÷ 17 (refino 15 + scroll 2)"
   },
   "high_end": {
    "PvpDef": 1.5
   },
-  "nota": "Print do jogo enviado pelo dono em 02/01/2027 (Refine +15 +2). Tipo no jogo: Vagabond Shoes Male. Requer 12 of Heavenly Immortal. Not combinable. Durability 259/260. Linhas rosa: Weapon Damage increased by 70%; All Resistance increases by 4000; Critical Defense increases by 200%; Movement Speed +150% → MoveSpd 150; Physical/CK Dodge +25000 → Dodge 25000 + CKDodge 25000. [Chi Kung] no +15 +2: Chi Kung Defense 425, Movement Speed 17%, Chi Kung Dodge 1700 (já somadas no ef; variam com o refino). [Addition] do print (Constitution 20, Body Resistance 90) não entram no item: cada jogador escolhe as suas. [High End] (PVP) 150/10000 dmg decrease → PvpDef 1.5 no +15.",
-  "thumb": "thumbs/f7e3bc976cd2d7de.webp"
+  "nota": "Print do jogo enviado pelo dono em 02/01/2027 (Refine +15 +2). Tipo no jogo: Vagabond Shoes Male. Requer 12 of Heavenly Immortal. Not combinable. Único set de roupa que aceita Scroll +1/+2 (informado pelo dono em 02/01/2027). Durability 259/260. Linhas rosa: Weapon Damage increased by 70%; All Resistance increases by 4000; Critical Defense increases by 200%; Movement Speed +150% → MoveSpd 150; Physical/CK Dodge +25000 → Dodge 25000 + CKDodge 25000. [Chi Kung] no +15 +2: Chi Kung Defense 425, Movement Speed 17%, Chi Kung Dodge 1700 (já somadas no ef; variam com o refino). [Addition] do print (Constitution 20, Body Resistance 90) não entram no item: cada jogador escolhe as suas. [High End] (PVP) 150/10000 dmg decrease → PvpDef 1.5 no +15.",
+  "thumb": "thumbs/f7e3bc976cd2d7de.webp",
+  "aceita_scroll": true,
+  "scroll_ref": 2
  },
  {
   "id": "cm_soaring_dark_dragon_wristbands_m",
@@ -1642,13 +1651,15 @@
     "Crit": 1,
     "Wis": 1
    },
-   "fonte": "print Soaring Dark Dragon Wristbands (M) Refine +15 +2 (02/01/2027): Chi Kung Defense 170, Critical Rate 1700/10000, Wisdom 17 ÷ 17 (15 + 2)"
+   "fonte": "print Soaring Dark Dragon Wristbands (M) Refine +15 +2 (02/01/2027): Chi Kung Defense 170, Critical Rate 1700/10000, Wisdom 17 ÷ 17 (refino 15 + scroll 2)"
   },
   "high_end": {
    "PvpDef": 1.5
   },
-  "nota": "Print do jogo enviado pelo dono em 02/01/2027 (Refine +15 +2). Tipo no jogo: Vagabond Wrists Male. Requer 12 of Heavenly Immortal. Not combinable. Durability 259/260. Linhas rosa: Physical/Chi Kung Damage increases by 8000; Weapon Damage increased by 100%; All Resistance increases by 4000; Offset Total Damage Reduce Amount 4500/10000 (PvP) → PvpOffset 45; Offset Physical/Chi Kung damage reflect 60% → CKReflDown 60. [Chi Kung] no +15 +2: Chi Kung Defense 170, Critical Rate 1700/10000, Wisdom 17 (já somadas no ef; variam com o refino). [Addition] do print (Chi Kung Dodge 10%, Soul Damage 90) não entram no item: cada jogador escolhe as suas. [High End] (PVP) 150/10000 dmg decrease → PvpDef 1.5 no +15.",
-  "thumb": "thumbs/2c72cb8c1891d9b5.webp"
+  "nota": "Print do jogo enviado pelo dono em 02/01/2027 (Refine +15 +2). Tipo no jogo: Vagabond Wrists Male. Requer 12 of Heavenly Immortal. Not combinable. Único set de roupa que aceita Scroll +1/+2 (informado pelo dono em 02/01/2027). Durability 259/260. Linhas rosa: Physical/Chi Kung Damage increases by 8000; Weapon Damage increased by 100%; All Resistance increases by 4000; Offset Total Damage Reduce Amount 4500/10000 (PvP) → PvpOffset 45; Offset Physical/Chi Kung damage reflect 60% → CKReflDown 60. [Chi Kung] no +15 +2: Chi Kung Defense 170, Critical Rate 1700/10000, Wisdom 17 (já somadas no ef; variam com o refino). [Addition] do print (Chi Kung Dodge 10%, Soul Damage 90) não entram no item: cada jogador escolhe as suas. [High End] (PVP) 150/10000 dmg decrease → PvpDef 1.5 no +15.",
+  "thumb": "thumbs/2c72cb8c1891d9b5.webp",
+  "aceita_scroll": true,
+  "scroll_ref": 2
  },
  {
   "id": "cm_red_santa_underwear_top",

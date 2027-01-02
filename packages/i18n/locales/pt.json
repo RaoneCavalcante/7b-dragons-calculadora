@@ -719,5 +719,6 @@
  "win.destaque": "Destaque da build",
  "win.maxTip": "No teto do jogo (MÁX)",
  "lp.limpo": "A página foi zerada para a nova versão.",
- "lp.recuperar": "Recuperar minha build"
+ "lp.recuperar": "Recuperar minha build",
+ "gc.scrollLimR": "Scroll +1 → +16, Scroll +2 → +17"
 }

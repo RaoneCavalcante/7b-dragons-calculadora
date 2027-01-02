@@ -11,6 +11,8 @@ const Motor3 = (() => {
   const ELIXIR_MAX = [2, 3, 4, 5, 6, 6, 6, 6, 7, 10], ELIXIR_MIN = -99, PREMIUM_MAX = 500;
   const NIVEL_MAX = 255, CHI_MIN = 8, CHI_MAX = 9999, COMRADE_MAX = 999999;
   const REFINAVEIS = ["arma", "Hat", "Jacket", "Pants", "Wristbands", "Boots"];
+  // Scroll +1/+2: toda arma; roupa só se o item tiver aceita_scroll (ex.: set Soaring Dark Dragon).
+  const aceitaScroll = (slot, it) => slot === "arma" || !!(it && it.aceita_scroll && REFINAVEIS.includes(slot));
   const ORN_QTD = { arma:4, Hat:4, Jacket:4, Pants:4, Wristbands:4, Boots:4, Deco:4 };
   const PCT_DIRETOS = ["Crit", "CritDmg", "CritDef", "WD", "AbsHP", "AbsVE", "AtkSpd", "CastTime", "Cooldown", "PhysRefl", "CKRefl", "CKReflDown", "CC", "MoveSpd", "PvpDef", "BlockC"];
 
@@ -185,13 +187,18 @@ const Motor3 = (() => {
       e.delta = deltaNivel(tabelaRefino(cat, it), nivel, ref, it.nome, e.avisos);
       if (slot !== "arma" && it.refino_linhas && ref !== null) {
         const rl = it.refino_linhas, tipo = build.refTipo?.[slot] || rl.tipo;
-        e.delta = sub(vezes(trocarTipo(rl.por_nivel, rl.tipo, tipo), nivel), vezes(rl.por_nivel, ref));
+        // Roupa com scroll: as linhas [Chi Kung] contam refino + scroll (ex.: +15 +2 = 17 níveis).
+        const scR = aceitaScroll(slot, it) ? it.scroll_ref ?? 0 : 0, sc = aceitaScroll(slot, it) ? clampScroll(build.scroll?.[slot] ?? scR) : 0;
+        e.delta = sub(vezes(trocarTipo(rl.por_nivel, rl.tipo, tipo), nivel + sc), vezes(rl.por_nivel, ref + scR));
         e.temTabela = true; e.tipo = tipo; e.tipoRef = rl.tipo; e.estimado = tipo !== rl.tipo; e.avisos = [];
       }
       if (slot === "arma") {
         e.scrollRef = it.scroll_ref ?? 0; e.scroll = clampScroll(build.scroll?.arma ?? e.scrollRef);
         e.temTabelaScroll = !!tabelaScroll(cat, it);
         somar(e.delta, deltaNivel(tabelaScroll(cat, it), e.scroll, e.scrollRef, it.nome + " (scroll)", e.avisos));
+        e.total = (nivel ?? 0) + e.scroll;
+      } else if (aceitaScroll(slot, it)) {
+        e.scrollRef = it.scroll_ref ?? 0; e.scroll = clampScroll(build.scroll?.[slot] ?? e.scrollRef); e.temTabelaScroll = !!it.refino_linhas;
         e.total = (nivel ?? 0) + e.scroll;
       } else e.total = nivel ?? 0;
       out.push(e);
@@ -224,7 +231,7 @@ const Motor3 = (() => {
     const refino = estadoRefino(build, cat);
     // [High End]: linha da roupa que só existe com refino +15.
     for (const e of refino) { if (e.slot === "arma") continue; const it = cat.item(slots[e.slot]); if (it && it.high_end && (e.nivel ?? 0) >= 15) add(`[High End] ${it.nome}`, it.high_end, 1, e.slot, { k:"high_end", nome:it.nome, slot:e.slot }); }
-    for (const e of refino) { avisos.push(...e.avisos); add(`Refino ${e.slot} (+${e.ref ?? "?"} → +${e.nivel ?? "?"}${e.slot === "arma" ? `, scroll +${e.scroll}` : ""})`, e.delta, 1, e.slot, { k:"ref", slot:e.slot, ref:e.ref, nivel:e.nivel, scroll:e.slot === "arma" ? e.scroll : null }); }
+    for (const e of refino) { avisos.push(...e.avisos); add(`Refino ${e.slot} (+${e.ref ?? "?"} → +${e.nivel ?? "?"}${e.scroll !== undefined ? `, scroll +${e.scroll}` : ""})`, e.delta, 1, e.slot, { k:"ref", slot:e.slot, ref:e.ref, nivel:e.nivel, scroll:e.scroll ?? null }); }
     const setsAtivos = [];
     for (const sid in contagem) {
       const set = cat.set(sid); if (!set) continue;
@@ -356,7 +363,7 @@ const Motor3 = (() => {
       else if (it && CAT && CAT.SLOT[s] && !CAT.slotAceita(s, it)) { avisos.push(`Slot ${s}: "${it.nome}" não cabe; removido.`); delete b.slots[s]; }
     }
     for (const s in b.refino) { if (!REFINAVEIS.includes(s)) { delete b.refino[s]; continue; } const n = clampRef(b.refino[s], refMax(s)); if (n !== b.refino[s]) avisos.push(`Refino de ${s} ajustado para +${n}.`); b.refino[s] = n; }
-    for (const s in b.scroll) { if (s !== "arma") { delete b.scroll[s]; continue; } b.scroll[s] = clampScroll(b.scroll[s]); }
+    for (const s in b.scroll) { if (!aceitaScroll(s, cat.item(b.slots[s]))) { delete b.scroll[s]; continue; } b.scroll[s] = clampScroll(b.scroll[s]); }
     for (const s in b.orn) { const q = ORN_QTD[s] || 0; if (b.orn[s].length > q) { b.orn[s] = b.orn[s].slice(0, q); avisos.push(`Ornamentos de ${s} limitados a ${q}.`); } }
     if (b.guardian?.skills?.length > 2) { b.guardian.skills = b.guardian.skills.slice(0, 2); avisos.push("Pet: só 2 skills ativas."); }
     sanearSelado(b, cat, avisos); sanearLinhas(b, cat, avisos);
@@ -367,11 +374,11 @@ const Motor3 = (() => {
     const b = JSON.parse(JSON.stringify(build));
     b.slots ||= {}; b.orn ||= {}; b.refino ||= {}; b.scroll ||= {};
     const semLinhas = () => { for (const c in LINHAS_CAMPO) { if (b[c]) { delete b[c][slot]; if (!Object.keys(b[c]).length) delete b[c]; } } };
-    if (!itemId) { delete b.slots[slot]; delete b.orn[slot]; delete b.refino[slot]; if (b.sealed) delete b.sealed[slot]; semLinhas(); if (slot === "arma") delete b.scroll.arma; return { ok:true, build:b }; }
+    if (!itemId) { delete b.slots[slot]; delete b.orn[slot]; delete b.refino[slot]; if (b.sealed) delete b.sealed[slot]; semLinhas(); delete b.scroll[slot]; return { ok:true, build:b }; }
     const it = cat.item(itemId);
     if (!it) return { ok:false, msg:`Item "${itemId}" não existe.`, build };
     if (CAT && !CAT.slotAceita(slot, it)) return { ok:false, msg:`"${it.nome}" não cabe no slot ${slot}.`, build };
-    if (b.slots[slot] !== itemId) { delete b.orn[slot]; delete b.refino[slot]; if (b.refTipo) delete b.refTipo[slot]; if (b.sealed) delete b.sealed[slot]; semLinhas(); if (slot === "arma") delete b.scroll.arma; }
+    if (b.slots[slot] !== itemId) { delete b.orn[slot]; delete b.refino[slot]; if (b.refTipo) delete b.refTipo[slot]; if (b.sealed) delete b.sealed[slot]; semLinhas(); delete b.scroll[slot]; }
     b.slots[slot] = itemId;
     return { ok:true, build:b };
   }
@@ -418,7 +425,7 @@ const Motor3 = (() => {
     const b = JSON.parse(JSON.stringify(build)); b.refino ||= {}; b.scroll ||= {};
     if (!REFINAVEIS.includes(slot)) return b;
     if (nivel !== undefined && nivel !== null) b.refino[slot] = clampRef(nivel, refMax(slot));
-    if (slot === "arma" && scroll !== undefined && scroll !== null) b.scroll.arma = clampScroll(scroll);
+    if (scroll !== undefined && scroll !== null) b.scroll[slot] = clampScroll(scroll);
     return b;
   }
   // Lê número digitado em qualquer idioma da interface, sempre com o MESMO resultado (trocar de idioma nunca muda o valor lido):
@@ -545,7 +552,7 @@ const Motor3 = (() => {
     b.comrade = { ...com, Res:[0, 1, 2, 3].map(i => intEm(res[i], 0, COMRADE_MAX, 0)) };
     for (const k in b.band) { const q = intEm(b.band[k], 0, 5, 0); if (q) b.band[k] = q; else delete b.band[k]; }
     for (const s in b.refino) { if (!REFINAVEIS.includes(s)) { delete b.refino[s]; continue; } const n = lerInt(b.refino[s]); if (n === null) delete b.refino[s]; else b.refino[s] = clampRef(n, refMax(s)); }
-    for (const s in b.scroll) { if (s !== "arma") { delete b.scroll[s]; continue; } const n = lerInt(b.scroll[s]); if (n === null) delete b.scroll[s]; else b.scroll[s] = clampScroll(n); }
+    for (const s in b.scroll) { if (!REFINAVEIS.includes(s)) { delete b.scroll[s]; continue; } const n = lerInt(b.scroll[s]); if (n === null) delete b.scroll[s]; else b.scroll[s] = clampScroll(n); }
     for (const s in b.slots) if (typeof b.slots[s] !== "string" || !b.slots[s]) delete b.slots[s];
     for (const s in b.orn) b.orn[s] = Array.isArray(b.orn[s]) ? b.orn[s].map(x => typeof x === "string" ? x : "") : [];
     if (b.refTipo !== undefined && !obj(b.refTipo)) delete b.refTipo;
@@ -664,7 +671,7 @@ const Motor3 = (() => {
   function temParaLimpar(build, grupo) { try { return JSON.stringify(limparBuild(build, grupo)) !== JSON.stringify(sanearBuild(build).build); } catch { return false; } }
 
   return { SEM_SELADO, temSelado, REF_MAX_ARMA, REF_MAX_ROUPA, SCROLL_MAX, refMax, SELADO_CONHECIDO, SELADO, SELADO_LISTA, SELADO_GRAUS, SELADO_MAX, COMBATE_CHAVES, seladoMax, sanearSelado, chiTotalNivel, ELIXIR_MAX, ELIXIR_MIN, PREMIUM_MAX, NIVEL_MAX, CHI_MIN, CHI_MAX, COMRADE_MAX, REF_ARMA_DANO, lerNumero, lerInt, sanearBuild, sanearLinhas, efLinhas, OPCOES, OPCOES_LISTA, RUNA_MAX, ADICAO_MAX, RUNA_CONHECIDO, RUNA_OPCOES, RUNA_NIVEL_MAX, ADICAO_VISTO, ADICAO_OPCOES, temRunas, temAdicao, limparBuild, temParaLimpar, forcaItem, FORCA_TOPO, LIMPAR_SLOTS, LIMPAR_GRUPOS, TELAC_CHAVES, TELAC_MAX, sanearTelaC, fotoDe, baseComTelaC, distribuirTotal, TOTAL_MIN, TOTAL_MAX,
-    ATRIBUTOS, RES, LIMITES, REFINAVEIS, ORN_QTD, EFEITOS, CONV, CONV_N0, convPara, efOrn, linhasAtivas, valorTabela,
+    ATRIBUTOS, RES, LIMITES, REFINAVEIS, aceitaScroll, ORN_QTD, EFEITOS, CONV, CONV_N0, convPara, efOrn, linhasAtivas, valorTabela,
     coletar, calcular, calibrar, calibrarCatalogo, estadoRefino, normalizarBuild, equipar, slotsDoItem, escolherSlot, proximoVazio, moverSlot, definirRefino, diferenca, simularTroca, contribuicoes };
 })();
 

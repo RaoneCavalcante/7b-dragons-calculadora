@@ -63,7 +63,7 @@ console.log("\n[5] Motor portado (ES module) × motor original da v4 (src/v3/cat
   ok(JSON.stringify(MotO.calcular(bO, catO, base)) === JSON.stringify(semNovos(Motor3.calcular(bN, catSemHE, base))), "Motor3.calcular original = portado (fora [High End], runas e [Addition], que o legado não tem)");
   // O site pode ganhar funções novas (ex.: limparBuild); nada da API da v4 pode sumir.
   const NOVAS_SITE = ["limparBuild", "temParaLimpar", "LIMPAR_SLOTS", "LIMPAR_GRUPOS", "forcaItem", "FORCA_TOPO",
-    "sanearLinhas", "efLinhas", "OPCOES", "OPCOES_LISTA", "RUNA_MAX", "ADICAO_MAX", "RUNA_CONHECIDO", "RUNA_OPCOES", "RUNA_NIVEL_MAX", "ADICAO_VISTO", "ADICAO_OPCOES", "temRunas", "temAdicao"];
+    "sanearLinhas", "efLinhas", "OPCOES", "OPCOES_LISTA", "RUNA_MAX", "ADICAO_MAX", "RUNA_CONHECIDO", "RUNA_OPCOES", "RUNA_NIVEL_MAX", "ADICAO_VISTO", "ADICAO_OPCOES", "temRunas", "temAdicao", "aceitaScroll"];
   const mot = Object.keys(Motor3).filter(k => !NOVAS_SITE.includes(k)).sort();
   ok(JSON.stringify(Object.keys(MotO).sort()) === JSON.stringify(mot) && JSON.stringify(Object.keys(CatO).sort()) === JSON.stringify(Object.keys(Catalogo).sort()), "mesma API pública da v4 (Motor3 e Catalogo; o site só acrescenta)");
 }

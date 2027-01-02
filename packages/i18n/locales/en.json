@@ -719,5 +719,6 @@
  "win.destaque": "Build highlights",
  "win.maxTip": "At the game cap (MAX)",
  "lp.limpo": "The page was reset for the new version.",
- "lp.recuperar": "Restore my build"
+ "lp.recuperar": "Restore my build",
+ "gc.scrollLimR": "Scroll +1 → +16, Scroll +2 → +17"
 }

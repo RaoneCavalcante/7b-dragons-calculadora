@@ -719,5 +719,6 @@
  "win.destaque": "Chỉ số nổi bật",
  "win.maxTip": "Đã đạt giới hạn (MAX)",
  "lp.limpo": "Trang đã được đặt lại cho phiên bản mới.",
- "lp.recuperar": "Khôi phục build của tôi"
+ "lp.recuperar": "Khôi phục build của tôi",
+ "gc.scrollLimR": "Scroll +1 → +16, Scroll +2 → +17"
 }

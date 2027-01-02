@@ -39,7 +39,7 @@ let rfEd = null;   // slot com o atalho de refino aberto no cartão do item equi
 function gRefino(it, slotEq) {
   if (!(it.tipo === "arma" || Catalogo.ORDEM_ROUPAS.includes(it.tipo))) return null;
   const er = slotEq && Catalogo.SLOT[slotEq]?.refino ? Motor3.estadoRefino(estado.sim, cat).find(e => e.slot === slotEq) : null;
-  const nv = er ? er.nivel ?? 0 : it.refino_ref ?? 0, sc = it.tipo === "arma" ? (er ? er.scroll ?? 0 : it.scroll_ref ?? 0) : 0;
+  const nv = er ? er.nivel ?? 0 : it.refino_ref ?? 0, sc = (it.tipo === "arma" || it.aceita_scroll) ? (er ? er.scroll ?? 0 : it.scroll_ref ?? 0) : 0;
   return { er, nv, sc, txt:`Refine +${nv}${sc ? ` +${sc}` : ""}`, total:nv + sc };
 }
 // Conjunto: linhas verdes (ativas) / apagadas (inativas), linhas [Set] ciano e a lista de peças (equipadas em amarelo).
@@ -82,9 +82,9 @@ function gOrnamentos(it, slotEq, edita) {
 function gRefEditor(slot, rf) {
   const it = cat.item(estado.sim.slots?.[slot]); const mx = Motor3.refMax(slot), er = rf.er;
   const chips = Array.from({ length:mx + 1 }, (_, i) => `<button class="rfc ${i === rf.nv ? "on" : ""}" data-rfset="${slot}" data-v="${i}" aria-pressed="${i === rf.nv}">+${i}</button>`).join("");
-  const scroll = slot === "arma" ? `<div class="rfsc" role="group" aria-label="Scroll"><span>Scroll</span>${[0, 1, 2].map(v => `<button class="rfc ${v === rf.sc ? "on" : ""}" data-rfsc="${slot}" data-v="${v}" aria-pressed="${v === rf.sc}">${v ? "+" + v : "0"}</button>`).join("")}<b class="tot">= +${rf.total}</b></div>` : "";
+  const comSc = Motor3.aceitaScroll(slot, it), scroll = comSc ? `<div class="rfsc" role="group" aria-label="Scroll"><span>Scroll</span>${[0, 1, 2].map(v => `<button class="rfc ${v === rf.sc ? "on" : ""}" data-rfsc="${slot}" data-v="${v}" aria-pressed="${v === rf.sc}">${v ? "+" + v : "0"}</button>`).join("")}<b class="tot">= +${rf.total}</b></div>` : "";
   const tipo = slot !== "arma" && er?.tipo ? `<span class="seg" role="group" aria-label="${t("ref.tipo")}">${[["ck","Chi Kung"],["phys","Physical"]].map(([k, nm]) => `<button class="${er.tipo === k ? "on" : ""}" data-rt="${slot}" data-v="${k}" aria-pressed="${er.tipo === k}">${nm}</button>`).join("")}</span>` : "";
-  return `<div class="gre" role="group" aria-label="${esc(t("win.refino") + " " + NOME_SLOT[slot])}"><div class="greh"><b>Refine</b><small>${t("gc.refLim", { max:mx })}${slot === "arma" ? " · " + t("gc.scrollLim") : ""}</small><button class="x sm" data-rfopen="${slot}" aria-label="${t("comum.fechar")}">×</button></div>
+  return `<div class="gre" role="group" aria-label="${esc(t("win.refino") + " " + NOME_SLOT[slot])}"><div class="greh"><b>Refine</b><small>${t("gc.refLim", { max:mx })}${comSc ? " · " + t(slot === "arma" ? "gc.scrollLim" : "gc.scrollLimR") : ""}</small><button class="x sm" data-rfopen="${slot}" aria-label="${t("comum.fechar")}">×</button></div>
     <div class="rfcs">${chips}</div>${scroll}${tipo}${er?.estimado ? `<p class="hint">${t("ref.physEst")}</p>` : ""}${it && !er?.temTabela && slot !== "arma" ? "" : ""}</div>`;
 }
 // Cartão completo. ctx: { slotEq: slot onde o item está (ou null), edita: partes interativas (detalhe do equipado), fechar: ação do × }
@@ -96,9 +96,12 @@ function cartaoItem(it, ctx = {}) {
   const dano = it.tipo === "arma" && it.dano_max ? `<p class="gcd">Damage ${gN(it.dano_min || it.dano_max)} to ${gN(it.dano_max)} +${gN(danoRefino(it.dano_max, rf ? rf.total : 0))}</p>` : "";
   // Roupa: as linhas do refino ([Chi Kung]/[Physical], "valor × nível") ficam depois da linha do tipo, como no jogo.
   const rl = Catalogo.ORDEM_ROUPAS.includes(it.tipo) && it.refino_linhas && it.refino_linhas.por_nivel ? it.refino_linhas : null;
-  const efP = rl ? Object.fromEntries(Object.entries(it.ef || {}).filter(([k]) => !(k in rl.por_nivel))) : it.ef;
+  // Níveis já somados no ef do catálogo (refino + scroll de referência): a parte [Chi Kung] sai das linhas rosa e vai para as [Chi Kung];
+  // o que sobra na mesma chave é linha fixa do item (ex.: Movement Speed 150% + [Chi Kung] Movement Speed 17%).
+  const niv0 = rl ? (it.refino_ref || 0) + (it.aceita_scroll ? it.scroll_ref || 0 : 0) : 0;
+  const efP = rl ? Object.fromEntries(Object.entries(it.ef || {}).map(([k, v]) => [k, k in rl.por_nivel ? (niv0 ? Math.round((v - rl.por_nivel[k] * niv0) * 1e6) / 1e6 : 0) : v]).filter(([, v]) => v)) : it.ef;
   const rotRl = rl ? ((rf?.er?.tipo || rl.tipo) === "phys" ? "[Physical]" : "[Chi Kung]") : "";
-  const linRef = rl ? Object.keys(rl.por_nivel).filter(k => k in (it.ef || {})).map(k => { const v = rf && rf.er ? rl.por_nivel[k] * rf.nv : it.ef[k]; const l = v ? gLinha(k, v) : null; return l ? `<li class="gy">${rotRl} ${esc(l)}</li>` : ""; }).join("") : "";
+  const linRef = rl ? Object.keys(rl.por_nivel).filter(k => k in (it.ef || {})).map(k => { const v = rf && rf.er ? rl.por_nivel[k] * rf.total : niv0 ? rl.por_nivel[k] * niv0 : it.ef[k]; const l = v ? gLinha(k, v) : null; return l ? `<li class="gy">${rotRl} ${esc(l)}</li>` : ""; }).join("") : "";
   const proprio = `<ul class="gcl">${gLis(efP, cor)}</ul>`;
   // [High End]: linha do +15 (amarela quando o refino chega a +15; cinza antes).
   const heOn = rf ? (rf.er ? rf.nv : it.refino_ref ?? 0) >= 15 : false;

@@ -67,7 +67,7 @@ function celula(s) {
   if (!s) return `<div class="cell void"></div>`;
   const it = cat.item(estado.sim.slots?.[s]); const def = Catalogo.SLOT[s];
   const mud = (estado.atual.slots?.[s] || "") !== (estado.sim.slots?.[s] || "") || JSON.stringify(estado.atual.orn?.[s] || []) !== JSON.stringify(estado.sim.orn?.[s] || []);
-  const rf = def.refino && it ? (estado.sim.refino?.[s] ?? it.refino_ref ?? 0) + (s === "arma" ? (estado.sim.scroll?.arma ?? it.scroll_ref ?? 0) : 0) : null;
+  const rf = def.refino && it ? (estado.sim.refino?.[s] ?? it.refino_ref ?? 0) + (Motor3.aceitaScroll(s, it) ? (estado.sim.scroll?.[s] ?? it.scroll_ref ?? 0) : 0) : null;
   const furos = def.orn && it ? (estado.sim.orn?.[s] || []).filter(Boolean).length : null;
   return `<button class="cell ${it ? (it.thumb ? "img" : "") : "empty"} ${sel === s ? "sel" : ""} ${mud ? "mud" : ""}" data-slot="${s}" style="--c:${it ? corItem(it) : "#3a3d44"}" aria-label="${esc(NOME_SLOT[s] + ": " + (it ? it.nome : t("comum.vazio")))}">
     ${it ? (it.thumb ? `<img src="${esc(it.thumb)}" alt="">` : `<span class="sg">${esc(SIGLA(it))}</span>`) : `<span class="pl">+</span>`}
