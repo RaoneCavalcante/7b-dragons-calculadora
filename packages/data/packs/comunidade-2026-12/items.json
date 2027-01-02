@@ -1470,5 +1470,216 @@
   "id": "ds9_wrist",
   "_mesclar": true,
   "nome": "[Divine Star] 9th Anniversary White Dragon Belt (M/F)"
+ },
+ {
+  "id": "cm_soaring_dark_dragon_hat_m",
+  "nome": "Soaring Dark Dragon Hat (M)",
+  "tipo": "Hat",
+  "set": "cm_set_soaring_dark_dragon_m",
+  "classes": [
+   "vagabond"
+  ],
+  "refino_ref": 15,
+  "orn": "roupa",
+  "ef": {
+   "AbsHP": 6,
+   "Res": 4000,
+   "PhysRefl": 60,
+   "CKRefl": 60,
+   "PCKDmg": 12000,
+   "PhysDmgPct": 50,
+   "CKDmgPct": 50,
+   "Dodge": 10,
+   "CKDef": 255,
+   "CKAR": 850,
+   "CKDmgPct2": 17
+  },
+  "refino_linhas": {
+   "tipo": "ck",
+   "por_nivel": {
+    "CKDef": 15,
+    "CKAR": 50,
+    "CKDmgPct2": 1
+   },
+   "fonte": "print Soaring Dark Dragon Hat (M) Refine +15 +2 (02/01/2027): Chi Kung Defense 255, Chi Kung Attack Rating 850, Chi Kung Damage 17% ÷ 17 (15 + 2)"
+  },
+  "high_end": {
+   "PvpDef": 1.5
+  },
+  "nota": "Print do jogo enviado pelo dono em 02/01/2027 (Refine +15 +2). Tipo no jogo: Vagabond Hat Male. Requer 12 of Heavenly Immortal. Not combinable. Durability 259/260. Linhas rosa: 60/1000 of Damage absorbed into Life; All Resistance increases by 4000; Physical/Chi Kung Damage reflection 60% increase; Physical/Chi Kung Damage increases by 12000; Physical/Chi Kung Damage 50% increase; Dodge +10. [Chi Kung] no +15 +2: Chi Kung Defense 255, Chi Kung Attack Rating 850, Chi Kung Damage 17% (já somadas no ef; variam com o refino). [Addition] do print (Chi Kung Dodge 10%, Yin Resistance 90) não entram no item: cada jogador escolhe as suas. [High End] (PVP) 150/10000 dmg decrease → PvpDef 1.5 no +15.",
+  "thumb": "thumbs/fc2eddba01fb3aac.webp"
+ },
+ {
+  "id": "cm_soaring_dark_dragon_armor_m",
+  "nome": "Soaring Dark Dragon Armor (M)",
+  "tipo": "Jacket",
+  "set": "cm_set_soaring_dark_dragon_m",
+  "classes": [
+   "vagabond"
+  ],
+  "refino_ref": 15,
+  "orn": "roupa",
+  "ef": {
+   "CritDef": 250,
+   "CritDmg": 80,
+   "PCKDef": 12000,
+   "Res": 4000,
+   "CC": 20,
+   "CKDef": 850,
+   "VitalPct": 17,
+   "CritDodge": 17
+  },
+  "refino_linhas": {
+   "tipo": "ck",
+   "por_nivel": {
+    "CKDef": 50,
+    "VitalPct": 1,
+    "CritDodge": 1
+   },
+   "fonte": "print Soaring Dark Dragon Armor (M) Refine +15 +2 (02/01/2027): Chi Kung Defense 850, Max. Vital Energy 17%, Critical Dodge Rate 1700/10000 ÷ 17 (15 + 2)"
+  },
+  "high_end": {
+   "PvpDef": 1.5
+  },
+  "nota": "Print do jogo enviado pelo dono em 02/01/2027 (Refine +15 +2). Tipo no jogo: Vagabond Shirt Male, 4 Pocket(s). Requer 12 of Heavenly Immortal. Not combinable. Durability 308/310. Linhas rosa: Critical Defense increases by 250%; Damage increases by 80% on Critical Hit; Physical/CK Defense increases by 12000; All Resistance increases by 4000; Resists the occurrence of one or more crowd control effects at a 20% chance. [Chi Kung] no +15 +2: Chi Kung Defense 850, Max. Vital Energy 17%, Critical Dodge Rate 1700/10000 (já somadas no ef; variam com o refino). [Addition] do print (Chi Kung Dodge 10%, Soul Resistance 90) não entram no item: cada jogador escolhe as suas. [High End] (PVP) 150/10000 dmg decrease → PvpDef 1.5 no +15.",
+  "thumb": "thumbs/d25e2f0bab7c2ced.webp"
+ },
+ {
+  "id": "cm_soaring_dark_dragon_pants_m",
+  "nome": "Soaring Dark Dragon Pants (M)",
+  "tipo": "Pants",
+  "set": "cm_set_soaring_dark_dragon_m",
+  "classes": [
+   "vagabond"
+  ],
+  "refino_ref": 15,
+  "orn": "roupa",
+  "ef": {
+   "Res": 4000,
+   "PvpDmgDown": 40,
+   "PCKDef": 18000,
+   "CritDmg": 100,
+   "Crit": 100,
+   "CKDef": 680,
+   "Life": 1700,
+   "Vital": 1700,
+   "CritDodge": 17
+  },
+  "refino_linhas": {
+   "tipo": "ck",
+   "por_nivel": {
+    "CKDef": 40,
+    "Life": 100,
+    "Vital": 100,
+    "CritDodge": 1
+   },
+   "fonte": "print Soaring Dark Dragon Pants (M) Refine +15 +2 (02/01/2027): Chi Kung Defense 680, Maximum Life 1700, Maximum Vital Energy 1700, Critical Dodge Rate 1700/10000 ÷ 17 (15 + 2)"
+  },
+  "high_end": {
+   "PvpDef": 1.5
+  },
+  "nota": "Print do jogo enviado pelo dono em 02/01/2027 (Refine +15 +2). Tipo no jogo: Vagabond Pants Male, 4 Pocket(s). Requer 12 of Heavenly Immortal. Not combinable. Durability 310/310. Linhas rosa: All Resistance increases by 4000; (PVP) 4000/10000 dmg decrease; Physical/CK Defense increases by 18000; Damage increases by 100% on Critical Hit; Critical Rate increases by 10000/10000. [Chi Kung] no +15 +2: Chi Kung Defense 680, Maximum Life 1700, Maximum Vital Energy 1700, Critical Dodge Rate 1700/10000 (já somadas no ef; variam com o refino). [Addition] do print (Attack Rate 10%, Weapon Damage 220) não entram no item: cada jogador escolhe as suas. [High End] (PVP) 150/10000 dmg decrease → PvpDef 1.5 no +15.",
+  "thumb": "thumbs/e7b40d60868b11c9.webp"
+ },
+ {
+  "id": "cm_soaring_dark_dragon_boot_m",
+  "nome": "Soaring Dark Dragon Boot (M)",
+  "tipo": "Boots",
+  "set": "cm_set_soaring_dark_dragon_m",
+  "classes": [
+   "vagabond"
+  ],
+  "refino_ref": 15,
+  "orn": "roupa",
+  "ef": {
+   "WD": 70,
+   "Res": 4000,
+   "CritDef": 200,
+   "MoveSpd": 167,
+   "Dodge": 25000,
+   "CKDodge": 26700,
+   "CKDef": 425
+  },
+  "refino_linhas": {
+   "tipo": "ck",
+   "por_nivel": {
+    "CKDef": 25,
+    "MoveSpd": 1,
+    "CKDodge": 100
+   },
+   "fonte": "print Soaring Dark Dragon Boot (M) Refine +15 +2 (02/01/2027): Chi Kung Defense 425, Movement Speed 17%, Chi Kung Dodge 1700 ÷ 17 (15 + 2)"
+  },
+  "high_end": {
+   "PvpDef": 1.5
+  },
+  "nota": "Print do jogo enviado pelo dono em 02/01/2027 (Refine +15 +2). Tipo no jogo: Vagabond Shoes Male. Requer 12 of Heavenly Immortal. Not combinable. Durability 259/260. Linhas rosa: Weapon Damage increased by 70%; All Resistance increases by 4000; Critical Defense increases by 200%; Movement Speed +150% → MoveSpd 150; Physical/CK Dodge +25000 → Dodge 25000 + CKDodge 25000. [Chi Kung] no +15 +2: Chi Kung Defense 425, Movement Speed 17%, Chi Kung Dodge 1700 (já somadas no ef; variam com o refino). [Addition] do print (Constitution 20, Body Resistance 90) não entram no item: cada jogador escolhe as suas. [High End] (PVP) 150/10000 dmg decrease → PvpDef 1.5 no +15.",
+  "thumb": "thumbs/f7e3bc976cd2d7de.webp"
+ },
+ {
+  "id": "cm_soaring_dark_dragon_wristbands_m",
+  "nome": "Soaring Dark Dragon Wristbands (M)",
+  "tipo": "Wristbands",
+  "set": "cm_set_soaring_dark_dragon_m",
+  "classes": [
+   "vagabond"
+  ],
+  "refino_ref": 15,
+  "orn": "roupa",
+  "ef": {
+   "PCKDmg": 8000,
+   "WD": 100,
+   "Res": 4000,
+   "PvpOffset": 45,
+   "CKReflDown": 60,
+   "CKDef": 170,
+   "Crit": 17,
+   "Wis": 17
+  },
+  "refino_linhas": {
+   "tipo": "ck",
+   "por_nivel": {
+    "CKDef": 10,
+    "Crit": 1,
+    "Wis": 1
+   },
+   "fonte": "print Soaring Dark Dragon Wristbands (M) Refine +15 +2 (02/01/2027): Chi Kung Defense 170, Critical Rate 1700/10000, Wisdom 17 ÷ 17 (15 + 2)"
+  },
+  "high_end": {
+   "PvpDef": 1.5
+  },
+  "nota": "Print do jogo enviado pelo dono em 02/01/2027 (Refine +15 +2). Tipo no jogo: Vagabond Wrists Male. Requer 12 of Heavenly Immortal. Not combinable. Durability 259/260. Linhas rosa: Physical/Chi Kung Damage increases by 8000; Weapon Damage increased by 100%; All Resistance increases by 4000; Offset Total Damage Reduce Amount 4500/10000 (PvP) → PvpOffset 45; Offset Physical/Chi Kung damage reflect 60% → CKReflDown 60. [Chi Kung] no +15 +2: Chi Kung Defense 170, Critical Rate 1700/10000, Wisdom 17 (já somadas no ef; variam com o refino). [Addition] do print (Chi Kung Dodge 10%, Soul Damage 90) não entram no item: cada jogador escolhe as suas. [High End] (PVP) 150/10000 dmg decrease → PvpDef 1.5 no +15.",
+  "thumb": "thumbs/2c72cb8c1891d9b5.webp"
+ },
+ {
+  "id": "cm_red_santa_underwear_top",
+  "nome": "Red Santa Underwear Top",
+  "tipo": "Belonging",
+  "set": "cm_set_red_santa_underwear",
+  "ef": {
+   "Vital": 32000,
+   "CritDef": 210,
+   "YinDmg": 11000,
+   "AbsHP": 5.2,
+   "AtkSpd": 72
+  },
+  "sealed_max": 6,
+  "nota": "Print do jogo enviado pelo dono em 02/01/2027. Belonging Items (Cash). Requer 12 of Dissolved Body. Linhas: Maximum Vital Energy increased by 32000; Critical Defense increases by 210%; Yin Damage increases by 11000; 52/1000 of Damage absorbed into Life; Attack Speed increases by 72.0%. Sealed Extension (6/6): as opções abertas no print ([Highest]/[High] Yang Damage 5–7%) são do jogador e não entram no item.",
+  "thumb": "thumbs/e1b4a90a63c28bc2.webp"
+ },
+ {
+  "id": "cm_red_santa_underwear_bottoms",
+  "nome": "Red Santa Underwear Bottoms",
+  "tipo": "Belonging",
+  "set": "cm_set_red_santa_underwear",
+  "ef": {
+   "Life": 32000,
+   "CritDef": 210,
+   "SoulDmg": 11000,
+   "PCKDef": 18000,
+   "Cooldown": 72
+  },
+  "sealed_max": 6,
+  "nota": "Print do jogo enviado pelo dono em 02/01/2027. Belonging Items (Cash). Requer 12 of Dissolved Body. Linhas: Maximum Life increases by 32000; Critical Defense increases by 210%; Soul Damage increases by 11000; Physical/CK Defense increases by 18000; Reduce Skill Cooldown/Recast by 72.0%. Sealed Extension (6/6): as opções abertas no print ([Highest]/[High] Yang Damage 5–7%) são do jogador e não entram no item.",
+  "thumb": "thumbs/a1c850e4ec989428.webp"
  }
 ]

@@ -875,5 +875,86 @@
  "set_scorching_flame_demon": {
   "_mesclar": true,
   "ativacao_pendente": true
+ },
+ "cm_set_soaring_dark_dragon_m": {
+  "nome": "Soaring Dark Dragon (M)",
+  "categoria": "roupa",
+  "ativacao": {
+   "5": 11
+  },
+  "linhas": [
+   {
+    "AtkSpd": 100
+   },
+   {
+    "Cooldown": 50
+   },
+   {
+    "Res": 4000
+   },
+   {
+    "Crit": 200
+   },
+   {
+    "CritDmg": 70
+   },
+   {
+    "ResPct": 5
+   },
+   {
+    "PCKDmg": 20000
+   },
+   {
+    "Res": 5000
+   },
+   {
+    "CritDmg": 120
+   },
+   {
+    "WD": 100
+   },
+   {
+    "ResPct": 10
+   }
+  ],
+  "nota": "Prints das 5 peças (M) +15 +2 enviados pelo dono em 02/01/2027, com o conjunto completo equipado: as 11 linhas acesas. Mesmas linhas do conjunto (F). Quantas peças acendem cada linha com o conjunto incompleto ainda não foi visto."
+ },
+ "cm_set_red_santa_underwear": {
+  "nome": "Red Santa Underwear (Top + Bottoms)",
+  "categoria": "belonging",
+  "ativacao": {
+   "2": 9
+  },
+  "ativacao_pendente": true,
+  "linhas": [
+   {
+    "Drop": 32
+   },
+   {
+    "Attr": 1100
+   },
+   {
+    "Res": 3300
+   },
+   {
+    "CritDmg": 250
+   },
+   {
+    "Crit": 185
+   },
+   {
+    "PCKDmg": 11000
+   },
+   {
+    "WD": 130
+   },
+   {
+    "YYSB": 21000
+   },
+   {
+    "CC": 20
+   }
+  ],
+  "nota": "Caixa igual nas duas peças (prints de 02/01/2027, as duas equipadas, 9 linhas acesas). Com só uma peça ainda não foi visto quantas linhas acendem."
  }
 }
